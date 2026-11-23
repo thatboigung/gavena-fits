@@ -33,11 +33,12 @@ export const setSize = (id, size) => save(items.map(i => i.id === id ? { ...i, s
 export const removeItem = id => save(items.filter(i => i.id !== id))
 export const clearBag = () => save(NONE)
 
-export function whatsappLink(list, { name, area, note }) {
+export function whatsappLink(list, { name, area, note }, seller) {
+  const productLink = item => new URL('#/shop?piece=' + encodeURIComponent(item.id), window.location.href).href
   const lines = [
-    'Hi Gavena Fits! I’d like to order these pieces:',
+    `Hi ${seller?.name ?? 'Gavena Fits'}! I found your shop through Gavena Fits and I’m interested in these pieces:`,
     '',
-    ...list.map((i, n) => `${n + 1}. ${i.name} (${i.type}${i.colors?.length ? ', ' + i.colors.join('/') : ''}) — from the "${i.look}" look ×${i.qty}${i.size ? ' — size ' + i.size : ''}`),
+    ...list.map((i, n) => `${n + 1}. ${i.name} (${i.type}${i.colors?.length ? ', ' + i.colors.join('/') : ''}) — from the "${i.look}" look ×${i.qty}${i.size ? ' — size ' + i.size : ''}\n${productLink(i)}`),
     '',
     `Total pieces: ${list.reduce((a, i) => a + i.qty, 0)}`,
     name ? `Name: ${name}` : null,
@@ -46,6 +47,6 @@ export function whatsappLink(list, { name, area, note }) {
     '',
     'Please confirm prices and availability. Thank you!'
   ].filter(l => l !== null)
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`
+  return `https://wa.me/${seller?.phone ?? WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`
 }
 export const plainLink = text => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`

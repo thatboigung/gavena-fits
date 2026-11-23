@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { DEVELOPER } from './config.js'
 import { POLICY_LINKS } from './legal.js'
+import { sellerRequest } from './seller-client.js'
 import { modelAsset, pieceAsset, pieceById, cleanDescription, outfitStudio } from './data.js'
 import { ModelModeSwitch, useModelMode } from './model-mode.jsx'
 import { useBag, useBagOpen, bagHasPiece, setBagOpen, addToBag, addLook, setQty, setSize, removeItem, clearBag, whatsappLink } from './cart.js'
@@ -76,10 +77,10 @@ export function Header({ links = [] }) {
     <div className="wrap header-inner">
       <Logo showMark={false} />
       <nav className={'nav' + (menu ? ' open' : '')} aria-label="Main">
-        {[...links, ['#/legal', 'Policies'], ['#/legal/contact', 'Contact']].map(([href, label, onClick]) => <a key={label} href={href} onClick={e => { onClick?.(e); setMenu(false) }}>{label}</a>)}
+        {[...links, ['#/sellers', 'For Sellers'], ['#/legal/contact', 'Contact']].map(([href, label, onClick]) => <a key={label} href={href} onClick={e => { onClick?.(e); setMenu(false) }}>{label}</a>)}
       </nav>
       <div className="header-actions">
-        <a className="btn btn-small hide-sm" href="#/shop">Shop the edit</a>
+        <a className="btn btn-small hide-sm" href="#/shop">Shop</a>
         <button className="bag-btn" onClick={() => setBagOpen(true)} aria-label={`Open bag, ${count} items`}>
           <Icon name="bag" size={22} />{count > 0 && <span className="bag-count">{count}</span>}
         </button>
@@ -93,8 +94,8 @@ export function Footer() {
   return <footer className="footer">
     <div className="wrap footer-top">
       <div className="footer-brand"><Logo /><p>Clothes with character, picked for people who want to look good every day. Sourced from the best dealers in town.</p></div>
-      <div><h4>Visit</h4><a href="#/">Home</a><a href="#/shop">The shop</a><a href="#/shop?view=looks">Full looks</a></div>
-      <div><h4>Order</h4><span>Add pieces to your bag</span><span>DM the bag on WhatsApp</span><span>We confirm and deliver</span></div>
+      <div><h4>Visit</h4><a href="#/">Home</a><a href="#/shop">The shop</a><a href="#/shop?view=looks">Full looks</a><a href="#/sellers">For Sellers</a></div>
+      <div><h4>Order</h4><span>Add pieces to your bag</span><span>Choose a matching seller</span><span>Message the seller on WhatsApp</span></div>
       <div><h4>Policies</h4>{POLICY_LINKS.map(([href, label]) => <a key={href} href={href}>{label}</a>)}</div>
       <div><h4>Developer</h4><DeveloperLinks /></div>
     </div>
@@ -213,6 +214,37 @@ export function LookModal({ look, onClose, onOpenPiece }) {
 }
 
 /* ---------- Bag drawer ---------- */
+function SellerCheckout({ bag, info }) {
+  const [matches, setMatches] = useState(null)
+  const [selected, setSelected] = useState('')
+  const [error, setError] = useState('')
+  const [retry, setRetry] = useState(0)
+  const itemIds = JSON.stringify([...new Set(bag.map(item => item.id))].sort())
+  useEffect(() => {
+    const controller = new AbortController()
+    setMatches(null)
+    setSelected('')
+    setError('')
+    sellerRequest('matches', { items: JSON.parse(itemIds) }, controller.signal)
+      .then(setMatches)
+      .catch(error => { if (!controller.signal.aborted) setError(error.message) })
+    return () => controller.abort()
+  }, [itemIds, retry])
+  const seller = matches?.find(s => s.id === selected)
+  return <div className="seller-checkout">
+    {error ? <><p role="alert">{error}</p><button className="link" onClick={() => setRetry(n => n + 1)}>Retry seller search</button></>
+      : !matches ? <p role="status">Finding sellers with your items…</p>
+      : !matches.length ? <p role="status">No seller currently lists every item in this bag. Try removing an item and checking again.</p>
+      : <label>Choose a seller
+        <select value={selected} onChange={event => setSelected(event.target.value)}>
+          <option value="">Select a seller</option>
+          {matches.map(s => <option key={s.id} value={s.id}>{s.name} · +{s.phone}</option>)}
+        </select>
+      </label>}
+    {seller && <a className="btn btn-wa btn-block" href={whatsappLink(bag, info, seller)} target="_blank" rel="noreferrer"><WhatsAppIcon /> Message {seller.name} on WhatsApp</a>}
+  </div>
+}
+
 export function BagDrawer() {
   const open = useBagOpen()
   const bag = useBag()
@@ -231,7 +263,7 @@ export function BagDrawer() {
       {bag.length === 0 ? <div className="drawer-empty">
         <Mark size={84} />
         <p className="hand big">nothing in here yet…</p>
-        <p className="muted">Add pieces or a whole look, then send the bag to us on WhatsApp. No account needed.</p>
+        <p className="muted">Add pieces or a whole look, then choose a seller to contact on WhatsApp. No buyer account needed.</p>
         <a className="btn" href="#/shop" onClick={() => setBagOpen(false)}>Browse the shop</a>
       </div> : <>
         <ul className="bag-list">{bag.map(i => { const p = pieceById(i.id); return <li key={i.id}>
@@ -249,8 +281,8 @@ export function BagDrawer() {
             <input placeholder="Your area, e.g. Avondale (optional)" value={info.area} onChange={e => setInfo({ ...info, area: e.target.value })} aria-label="Your area" />
             <textarea rows="2" placeholder="Anything we should know? (optional)" value={info.note} onChange={e => setInfo({ ...info, note: e.target.value })} aria-label="Note" />
           </div>
-          <a className="btn btn-wa btn-block" href={whatsappLink(bag, info)} target="_blank" rel="noreferrer"><WhatsAppIcon /> Send my bag on WhatsApp</a>
-          <p className="fine">We’ll reply with prices, sizes and delivery or pickup options. Nothing is charged here.</p>
+          {open && <SellerCheckout key={bag.map(item => item.id).join('|')} bag={bag} info={info} />}
+          <p className="fine">Confirm prices, sizes and delivery with your seller on WhatsApp.</p>
           <button className="link danger" onClick={clearBag}>Empty the bag</button>
         </div>
       </>}

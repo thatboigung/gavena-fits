@@ -159,7 +159,6 @@ p { text-wrap: pretty }
   height: 64%;
   bottom: 17%;
   left: 62%;
-  opacity: var(--model-opacity, 1);
   transform: translate(calc(-50% + var(--exit, 0vw)), var(--stride, 0px));
   animation: runway-arrival .9s var(--ease) both;
 }
@@ -173,9 +172,7 @@ p { text-wrap: pretty }
   justify-items: center;
   gap: .45rem;
   text-align: center;
-  opacity: calc(1 - var(--scene-exit, 0));
 }
-.runway-caption:focus-within { opacity: 1 }
 .runway-caption p { font: 700 clamp(1.2rem, 2.8vw, 2rem)/1 var(--display); text-transform: uppercase }
 @keyframes runway-arrival { from { opacity: 0; translate: 0 1.5rem } }
 @keyframes runway-letter { from { opacity: 0; transform: translateY(.48em) rotate(8deg) } }
@@ -227,11 +224,33 @@ p { text-wrap: pretty }
 .story-grid {
   display: grid;
   grid-template-columns: minmax(0, .6fr) minmax(0, 1.4fr);
-  align-items: baseline;
+  align-items: start;
   gap: .65rem 2.5rem;
 }
 .story h2 { font-size: clamp(1.8rem, 4vw, 3.1rem) }
 .story p { color: var(--ink-2); max-width: 42rem }
+.story-copy { padding-top: .2rem }
+.story-details { margin-top: 1rem }
+.story-details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding-inline: .9rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+.story-details summary::-webkit-details-marker { display: none }
+.story-details:not([open]) .story-less, .story-details[open] .story-more { display: none }
+.story-details summary .icon { transition: transform .24s var(--ease) }
+.story-details[open] summary .icon { transform: rotate(45deg) }
+.story-extra { margin-top: 1rem }
+.story-extra h3 { font-size: 1.05rem; margin-bottom: .3rem }
+.story-extra p + h3 { margin-top: 1.1rem }
 .edit { padding-top: clamp(1.7rem, 3.8vw, 3.2rem); background: #fff }
 .edit .section-head { margin-bottom: 1.3rem; align-items: center }
 .mood-picker { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: clamp(1.3rem, 3vw, 2.4rem) }
@@ -405,6 +424,28 @@ p { text-wrap: pretty }
 .finale-art img { animation: breathe 5s ease-in-out infinite; transform-origin: bottom; filter: drop-shadow(0 18px 20px rgb(30 30 30 / .25)) }
 
 /* footer */
+.seller-page { padding-block: clamp(2rem, 6vw, 5rem); min-height: 55vh }
+.seller-page h1 { font-size: clamp(2.5rem, 7vw, 5.5rem); margin-block: .5rem 1rem }
+.seller-hero { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: clamp(1rem, 5vw, 4rem) }
+.seller-hero .lead { max-width: 42ch; margin-bottom: 1.4rem }
+.seller-art { display: grid; justify-items: center; height: clamp(250px, 48vw, 460px); padding: 1rem; border-radius: 1.5rem; background: var(--graph), var(--accent-soft); background-size: 24px 24px }
+.seller-art img { height: 100%; width: 100%; object-fit: contain; min-height: 0 }
+.seller-benefits { margin-top: clamp(2rem, 6vw, 5rem) }
+.seller-benefits > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem }
+.seller-benefits article, .seller-form { background: var(--accent-soft); border-radius: 1.25rem; padding: clamp(1rem, 3vw, 2rem) }
+.seller-benefits h3 { margin-bottom: .5rem }
+.seller-form { display: grid; gap: 1rem; max-width: 32rem }
+.seller-form label, .seller-checkout label { display: grid; gap: .35rem }
+.seller-form .seller-consent { grid-template-columns: auto 1fr; align-items: start }
+.seller-consent input { margin-top: .3rem; accent-color: var(--accent) }
+.seller-form input:not([type='checkbox']), .seller-checkout select { min-height: 44px; border: 0; border-radius: .8rem; padding: .5rem .75rem; background: var(--paper-2); color: var(--ink); width: 100% }
+.seller-error { margin-block: .75rem; color: #842d24 }
+.seller-stock-tools { margin-block: 1rem }
+.seller-checkout { display: grid; gap: .5rem }
+.drawer-foot:has(.seller-checkout) { overflow-y: auto; max-height: 56%; }
+@media (max-width: 700px) {
+  .seller-hero, .seller-benefits > div { grid-template-columns: 1fr }
+}
 .footer { padding: 4rem 0 2rem; border-top: 1.5px solid var(--line) }
 .footer-top { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr 1.25fr; gap: 2rem }
 .footer-top > div { display: grid; gap: .5rem; align-content: start }
@@ -822,14 +863,10 @@ h1 em, h2 em { color: inherit; font-style: normal }
 .eyebrow, .kicker { font-family: var(--hand); letter-spacing: .12em; font-size: .75rem }
 .eyebrow::before { width: .5rem; height: .5rem; background: currentColor; border-radius: 0 }
 .hand { font-size: .9em }
-.header, .header.scrolled { background: var(--paper); border-bottom: 1px solid var(--ink); box-shadow: none }
+.header { background: var(--paper) }
+.header.scrolled { background: var(--paper); box-shadow: 0 8px 28px rgb(30 30 30 / .07) }
 .header-inner { min-height: 68px }
 .nav a { font-weight: 600 }
-.btn, .chip, .model-mode, .model-mode button, .mood-choice, .add, .shop-tools, .switch, .switch button,
-.search, .tools-row select, .modal, .cast li, .cast-art, .bag-art, .order-fields input,
-.order-fields textarea, .size-input, .qty, .faq details, .faq-plus, .finale, .icon-btn, .bag-btn {
-  border-radius: 0 !important;
-}
 .btn:hover { transform: none; box-shadow: none; background: #373737; color: #fff }
 .btn-ghost { background: transparent }
 .btn :is(.icon):last-child { display: none }
@@ -887,14 +924,15 @@ h1 em, h2 em { color: inherit; font-style: normal }
 .section { padding-block: clamp(2.8rem, 6vw, 5.5rem); border-top: 1px solid var(--line) }
 .section-head { margin-bottom: 1.65rem }
 .edit { background: var(--paper-2) }
-.mood-feature, .look, .piece, .character, .finale { border: 1px solid var(--line) !important; border-radius: 0; background: var(--card); box-shadow: none }
+.mood-feature, .finale { background: var(--card) }
+.look, .piece, .character { background: transparent; box-shadow: none }
 .mood-feature { overflow: hidden }
 .mood-portrait, .look-art, .piece-art, .mood-piece-image, .character-art,
 .pm-art, .lm-stage, .finale-art {
   background-color: var(--card);
   background-image: var(--graph);
   background-size: 22px 22px;
-  border-radius: 0;
+  border-radius: 1rem;
 }
 .mood-portrait { border-right: 1px solid var(--line) }
 .mood-portrait::before { display: none }
@@ -908,9 +946,8 @@ h1 em, h2 em { color: inherit; font-style: normal }
 :is(.piece-blob, .look-blob, .character-blob, .pm-blob, .lm-blob, .lm-tag) { display: none }
 :is(.character-art, .piece-art, .look-art, .finale-art) .cutout { animation: none; transform: none }
 .shop-hero { padding-block: 2rem 2.5rem }
-.shop-tools { border: 1px solid var(--line) !important; box-shadow: none; top: 68px }
-.footer { border-top: 1px solid var(--ink) !important; background: var(--paper-2) }
-.footer-base { border-top: 1px solid var(--line) !important }
+.shop-tools { top: 68px }
+.footer { background: var(--paper-2) }
 .lm-sub { font-size: 1.6rem; font-weight: 750 }
 .lm-stage { position: relative }
 .order-n, .check-stamp { border-radius: 0; animation: none; font-style: normal }
@@ -1125,7 +1162,6 @@ h1 em, h2 em { color: inherit; font-style: normal }
   text-align: left;
   cursor: pointer;
 }
-.staple-group[aria-expanded='true'], .staple-group:hover { outline: 1px solid var(--accent) }
 .staple-group-name {
   display: flex;
   align-items: center;
@@ -1259,6 +1295,69 @@ h1 em, h2 em { color: inherit; font-style: normal }
 .weekly-wardrobe { grid-area: staples; min-width: 0 }
 .weekly-wardrobe > h3 { margin-bottom: .6rem }
 .weekly-post { grid-area: post }
+
+/* Rounded surfaces and interaction states */
+.editorial-board, .weekly-post, .mood-feature {
+  border-radius: 1.5rem;
+  overflow: clip;
+}
+.editorial-board, .weekly-post, .shop-tools {
+  box-shadow: 0 10px 34px rgb(30 30 30 / .07);
+}
+.btn, .chip, .model-mode, .mood-choice, .bag-btn, .add, .switch,
+.search, .tools-row select, .order-fields input, .order-fields textarea,
+.size-input, .qty, .faq details, .cast li, .checks li, .modal, .modal-close,
+.drawer, .editorial-board, .board-heading, .board-pieces, .board-pieces > li + li,
+.board-slideshow-controls,
+.board-shop, .section, .mood-portrait, .mood-piece-image, .piece, .shop-tools,
+.finale-art, .weekly-post, .weekly-post-header, .weekly-post-caption, .weekly-alternatives,
+.staple-group-name, .staple-details, .staple-item-image, .legal-nav a {
+  border: 0;
+}
+.model-mode, .qty, .legal-nav a { border-radius: 999px; background: var(--accent-soft) }
+.model-mode button { border-radius: inherit }
+.legal-nav a[aria-current="page"] { background: var(--accent); color: white }
+.search, .tools-row select, .size-input, .bag-btn { background: var(--paper-2) }
+.order-n, .check-stamp { border-radius: 50% }
+.check-stamp { border: 0; background: var(--accent-soft) }
+.staple-group, .staple-item-image, .staple-details { border-radius: 1rem }
+.staple-group { overflow: clip }
+.staple-group:is(:hover, [aria-expanded='true']) { outline: 0; background: var(--accent-soft) }
+.staple-group:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px }
+.editorial-board :focus-visible, .weekly-post :focus-visible { outline-offset: -3px }
+.weekly-alternatives summary .icon { transition: transform .24s var(--ease) }
+.nav a, .legal-nav a, .board-shop, .board-pieces button, .model-mode button,
+.switch button, .mood-choice, .staple-group, .staple-item-image, .faq details {
+  transition: background-color .22s ease, color .22s ease;
+}
+@media (hover: hover) {
+  .piece:hover, .checks li:hover { transform: translateY(-3px) }
+  .piece:hover { box-shadow: none }
+  :is(.piece:hover, .look:hover) .cutout { transform: scale(1.035) }
+  .legal-nav a:hover:not([aria-current]) { background: var(--paper-2) }
+  .modal-close:hover { transform: none }
+}
+@media (max-width: 880px) {
+  .nav {
+    top: calc(68px + env(safe-area-inset-top));
+    inset-inline: .75rem;
+    border: 0;
+    border-radius: 1.25rem;
+    box-shadow: var(--shadow-lg);
+    max-height: calc(100dvh - 80px - env(safe-area-inset-top));
+    overflow-y: auto;
+    visibility: hidden;
+    transition: opacity .24s ease, transform .3s var(--ease), visibility .24s;
+  }
+  .nav.open { visibility: visible }
+  .nav a { border: 0; padding-block: .65rem }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-in, .bag-count { animation: none }
+  :is(.nav, .nav a, .legal-nav a, .board-shop, .board-pieces button, .model-mode button,
+    .switch button, .mood-choice, .staple-group, .staple-item-image, .faq details,
+    .weekly-alternatives summary .icon) { transition: none }
+}
 @media (min-width: 701px) {
   .weekly-lookbook { grid-template-columns: minmax(0, 1fr) minmax(0, 400px) }
   .weekly-post .outfit-carousel {

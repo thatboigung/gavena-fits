@@ -5,3 +5,5 @@ node_modules/
 !.env.example
 .runtime/
 dist/
+.wrangler/
+.dev.vars*

@@ -13,7 +13,7 @@ function initialSelections() {
   return Object.fromEntries(edits.map(({ id, collections: [first] }) => [id, { mood: first.id, look: first.looks[0].id }]))
 }
 
-export default function MoodShop({ onOpenLook, onOpenPiece }) {
+export default function MoodShop({ onOpenLook, onOpenPiece, stock }) {
   const [audience, setAudience] = useState('unisex')
   const [selections, setSelections] = useState(initialSelections)
   const edit = edits.find(option => option.id === audience)
@@ -21,6 +21,7 @@ export default function MoodShop({ onOpenLook, onOpenPiece }) {
   const mood = edit.collections.find(collection => collection.id === selection.mood)
   const look = lookById(selection.look)
   const pieces = look.pieces.map(piece => pieceById(piece.id))
+  const fullFitSelected = stock && pieces.every(stock.has)
 
   function choose(moodId, lookId) {
     setSelections(current => ({ ...current, [audience]: { mood: moodId, look: lookId } }))
@@ -34,11 +35,11 @@ export default function MoodShop({ onOpenLook, onOpenPiece }) {
     event.currentTarget.parentElement.children[next].focus()
   }
 
-  return <section id="edit" className="section edit" aria-labelledby="mood-title">
+  return <section id={stock ? 'stock-edit' : 'edit'} className="section edit" aria-labelledby="mood-title">
     <div className="wrap">
       <div className="section-head split">
-        <h2 id="mood-title">Shop by <em>mood.</em></h2>
-        <a className="btn btn-ghost" href={'#/shop?view=looks&fit=' + audience}>Shop {audience} looks</a>
+        <h2 id="mood-title">{stock ? 'Choose stock by' : 'Shop by'} <em>mood.</em></h2>
+        {!stock && <a className="btn btn-ghost" href={'#/shop?view=looks&fit=' + audience}>Shop {audience} looks</a>}
       </div>
       <div className="switch mood-edit-tabs" role="tablist" aria-label="Outfit edit">
         {edits.map(({ id, label }, index) => <button key={id} type="button" role="tab"
@@ -74,13 +75,20 @@ export default function MoodShop({ onOpenLook, onOpenPiece }) {
               <h5 className="mood-pieces-label">In this outfit</h5>
               <ul className="mood-pieces" key={look.id} aria-label="Pieces in this outfit">
                 {pieces.map(piece => <li key={piece.id}>
-                  <button type="button" aria-haspopup="dialog" onClick={() => onOpenPiece(piece)}>
+                  <button type="button" aria-haspopup={stock ? undefined : 'dialog'}
+                    aria-pressed={stock ? stock.has(piece) : undefined}
+                    aria-label={stock ? (stock.has(piece) ? 'Remove from profile: ' : 'Add to profile: ') + piece.name : undefined}
+                    disabled={stock?.pending} onClick={() => stock ? stock.toggle(piece) : onOpenPiece(piece)}>
                     <span className="mood-piece-image"><Cutout src={pieceAsset(piece)} /></span>
-                    <span className="mood-piece-name">{piece.name}<span className="kicker">{piece.type}</span><BagItemStatus piece={piece} /></span>
+                    <span className="mood-piece-name">{piece.name}<span className="kicker">{piece.type}</span>
+                      {stock ? <span className={stock.has(piece) ? 'item-in-bag' : 'muted'}>{stock.has(piece) ? 'In profile' : 'Add to profile'}</span> : <BagItemStatus piece={piece} />}
+                    </span>
                   </button>
                 </li>)}
               </ul>
-              <button type="button" className="btn" aria-haspopup="dialog" onClick={() => onOpenLook(look)}>Shop this outfit</button>
+              {stock ? <button type="button" className="btn" disabled={fullFitSelected || stock.pending} onClick={() => stock.add(pieces)}>
+                {fullFitSelected ? 'Full fit in profile' : 'Add full fit to profile'}
+              </button> : <button type="button" className="btn" aria-haspopup="dialog" onClick={() => onOpenLook(look)}>Shop this outfit</button>}
             </div>
           </article>
         </div>

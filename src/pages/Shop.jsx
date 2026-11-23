@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { Header, Footer, Icon, PieceCard, LookCard, PieceModal, LookModal, swatch } from '../ui.jsx'
-import { collections, looks, pieces, pieceTypes, pieceColors, collectionById } from '../data.js'
+import { collections, looks, pieces, pieceTypes, pieceColors, collectionById, pieceById } from '../data.js'
 
 import { ModelModeSwitch } from '../model-mode.jsx'
 
@@ -16,6 +16,8 @@ export default function Shop({ params }) {
   const [shown, setShown] = useState(STEP)
   const [look, setLook] = useState(null)
   const [piece, setPiece] = useState(null)
+  const linkedPiece = params.get('piece')
+  useEffect(() => { if (linkedPiece) setPiece(pieceById(linkedPiece) ?? null) }, [linkedPiece])
   useEffect(() => { setCol(params.get('c') || ''); setFit(params.get('fit') || ''); if (params.get('view')) setView(params.get('view')) }, [params.toString()])
   useEffect(() => setShown(STEP), [view, col, q, type, color, fit])
 
@@ -37,8 +39,8 @@ export default function Shop({ params }) {
     <main className="shop">
       <section className="shop-hero wrap">
         <a className="back" href="#/"><Icon name="back" size={18} /> Back home</a>
-        <h1>{c ? <>{c.title} <em>edit.</em></> : fit === 'female' ? 'Shop the Female edit.' : 'Shop the edit.'}</h1>
-        <p className="lead">{c ? c.mood : 'Every piece below is part of an approved look. Add what you love to your bag, then send it to us on WhatsApp.'}</p>
+        <h1>{c ? <>{c.title} <em>edit.</em></> : fit === 'female' ? 'Shop the Female edit.' : 'Shop'}</h1>
+        <p className="lead">{c ? c.mood : 'Add pieces to your bag, choose a seller who stocks them, and send an enquiry directly on WhatsApp.'}</p>
       </section>
 
       <section className="wrap shop-tools" aria-label="Filters">

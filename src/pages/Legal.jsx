@@ -5,13 +5,14 @@ import { DeveloperLinks, Footer, Header } from '../ui.jsx'
 const CONTACT_LINK = ['#/legal/contact', 'Contact']
 const sections = {
   '/legal/privacy': [
-    ['Browsing and your bag', 'The site saves your bag and mannequin preference in your browser so they are available when you return. The storefront has no account or on-site payment form.'],
+    ['Browsing and your bag', 'The site saves your bag and mannequin preference in your browser so they are available when you return. Buyers can browse and contact sellers without an account or on-site payment form. Checkout uses your selected catalogue item IDs to find sellers who list those items.'],
+    ['Seller accounts', 'We store your shop name, WhatsApp number, password hash and catalogue selections to operate your seller profile. Buyers with a matching bag can see your shop name and WhatsApp number. Contact website support for help correcting or removing your profile.'],
     ['WhatsApp enquiries', 'If you choose to open WhatsApp from your bag, the link passes your selected products, sizes, quantities and any name, area or note you entered to WhatsApp to prepare a draft. Review the draft and recipient before sending. If you send the message, the recipient can use those details to answer your enquiry and arrange the order.'],
     ['Site delivery and external services', 'The hosting service receives standard connection information, such as your IP address, to serve the site. Google receives connection information when your browser requests its fonts. WhatsApp and any other external sites you open handle information under their own policies.'],
     ['Your information', 'Remove items through the bag or clear this site’s browser data. For help with access, correction or deletion requests about the website, use the developer contact below. For messages or order details you already sent, contact the recipient through the same order chat.']
   ],
   '/legal/cookies': [
-    ['Cookies on this storefront', 'The storefront code does not set cookies or include advertising or analytics scripts. It uses local storage to remember two things in your browser.'],
+    ['Cookies on this storefront', 'Seller sign-in sets a session cookie that lasts up to one day. Signing out clears it from your browser. Buyers can shop without signing in. The storefront does not include advertising or analytics scripts.'],
     ['Shopping bag', 'gavena-fits:bag stores your selected products, sizes and quantities so the bag stays available between visits on the same browser.'],
     ['Mannequin preference', 'gavena-model-mode remembers which model view you selected.'],
     ['Manage browser storage', 'You can clear the bag from the bag drawer. To reset both the bag and your model preference, clear this site’s data in your browser settings and reload the page. You can also block site storage in your browser. External services such as WhatsApp may use their own cookies when you visit them.']

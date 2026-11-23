@@ -43,18 +43,16 @@ export default function Runway({ onBrowse }) {
     function draw() {
       frame = 0
       const { top, height } = stage.getBoundingClientRect()
-      const progress = motion.matches ? 0 : clamp(-top / (height * .64))
+      const progress = motion.matches || !height ? 0 : clamp(-top / height)
 
       models.forEach((model, index) => {
-        const walk = clamp((progress - .18 - index * .055) / .65)
-        model.style.setProperty('--exit', (index === 0 ? -1 : 1) * walk * 66 + 'vw')
-        model.style.setProperty('--stride', Math.sin(walk * Math.PI * 12) * 8 + 'px')
-        model.style.setProperty('--model-opacity', 1 - clamp((walk - .76) / .24))
+        const walk = clamp((progress - .18 - index * .055) / .82)
+        model.style.setProperty('--exit', (index === 0 ? -1 : 1) * walk * 12 + 'vw')
+        model.style.setProperty('--stride', Math.sin(walk * Math.PI * 6) * 4 + 'px')
       })
       letters.forEach((letter, index) => {
-        letter.style.setProperty('--shift', clamp((progress - .24 - index * .033) / .25))
+        letter.style.setProperty('--shift', clamp((progress - .7 - index * .01) / .3) * .2)
       })
-      stage.style.setProperty('--scene-exit', clamp((progress - .32) / .45))
     }
 
     function schedule() {

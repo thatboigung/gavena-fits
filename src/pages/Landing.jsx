@@ -17,8 +17,25 @@ function Story() {
     <div className="wrap story-grid">
       <h2>About</h2>
       <div className="story-copy">
-        <p>We style complete looks with pieces from trusted local dealers. Shop the whole fit or pick the pieces that make it yours.</p>
-        <p>Start with a mood or a piece you already own. Use the lookbook to see how different cuts, colours and shoes work together, then adapt the fit to what you wear day to day.</p>
+        <p>Gavena Fits is a guide to building a wardrobe you’ll actually wear. We style complete looks with pieces from trusted local dealers, so you can see how the clothes, shoes and accessories work together before you decide what to buy.</p>
+        <p>Start with a mood, an occasion or a piece you already own. The lookbook helps you put an outfit together, and Wardrobe Staples helps you spot the pieces you’ll reach for again and again.</p>
+        <details className="story-details">
+          <summary>
+            <span className="story-more">Read more</span>
+            <span className="story-less">Read less</span>
+            <Icon name="plus" size={16} />
+          </summary>
+          <div className="story-extra">
+            <h3>Build around the clothes you already wear</h3>
+            <p>Think about a typical week. What do you wear to class, to work, on weekends or when you go out? A black or white T-shirt, jeans you like the fit of and shoes you can comfortably wear all day are a good place to start. Add the pieces that make sense for your plans, like a smarter shirt, a skirt you can style a few ways or a layer you can throw on when it gets cool.</p>
+            <h3>Figure out what’s worth buying</h3>
+            <p>Shopping gets tiring when every piece looks good on its own and you still have to figure out what goes with it. Use the outfit breakdown to compare each look with what’s already in your wardrobe. If you already own the trousers and shoes, you might only need the top. Seeing the whole outfit first saves you the effort of guessing how a new piece will fit into your week.</p>
+            <h3>Try different looks for the same week</h3>
+            <p>Flip through Outfits for the Week to see ideas for everyday plans and dressier occasions. Switch to an alternative week for a different mix, then open the wardrobe groups to compare similar pieces. You can borrow a colour combination, try a new silhouette or see how a different pair of shoes changes a fit you already wear.</p>
+            <h3>Make shopping feel easier and more fun</h3>
+            <p>Browse by mood when you’re looking for inspiration, or start with a specific occasion when you need something soon. Save what you like to your bag as you go, then look at your picks together. Keep the pieces you’re excited to wear and that go with what you already own. You can shop a full fit or use it as a guide for your next shopping trip.</p>
+          </div>
+        </details>
       </div>
     </div>
   </section>
@@ -42,8 +59,8 @@ function Standard() {
 function Order() {
   const steps = [
     ['Pick your pieces', 'Browse looks and add single pieces — or the whole outfit — to your bag.'],
-    ['Send us your bag', 'Tap “Send my bag on WhatsApp”. Your list arrives in our DMs, ready to go.'],
-    ['We confirm everything', 'We reply with prices, sizes and availability, straight from our dealers.'],
+    ['Choose a seller', 'Open your bag and select a seller who lists all your items. WhatsApp opens with the pieces and their links already filled in.'],
+    ['Confirm with your seller', 'Send the draft to ask the seller about prices, sizes, availability and delivery.'],
     ['Look good', 'Pick up or get it delivered. Then go out and enjoy the compliments.']
   ]
   return <section id="order" className="section order">
@@ -60,8 +77,8 @@ function Order() {
 
 function FAQ() {
   const qs = [
-    ['Do I need an account?', 'No. Add pieces to your bag and send it to us on WhatsApp. That’s it — your bag is simply saved on your phone or computer until you send it.'],
-    ['Why can’t I pay on the site?', 'Every order is confirmed personally. We check stock, sizes and the best price with our dealers first, then agree payment and delivery with you on WhatsApp.'],
+    ['Do I need an account?', 'Only sellers need an account. Shoppers can add pieces to their bag, pick a matching seller and message them on WhatsApp.'],
+    ['Why can’t I pay on the site?', 'Your seller confirms stock, sizes, payment and delivery directly with you on WhatsApp.'],
     ['What does “approved” mean?', 'Every look is styled and checked: it has to work as a whole outfit, fit real life, be wearable now, and use pieces we can source from trusted dealers.'],
     ['Where do the clothes come from?', 'From the best dealers in town — shops we’ve vetted for quality, fair prices and good service. We bring their best pieces into one place.'],
     ['Do you deliver?', 'Yes, around town, or you can collect. We’ll agree what works best when we confirm your bag.'],
@@ -82,7 +99,7 @@ function Finale() {
 
         <div className="finale-copy">
           <h2>Your next favourite outfit <em>is waiting to meet you.</em></h2>
-          <div className="hero-ctas"><a className="btn btn-lg btn-light" href="#/shop">Shop the edit <Icon name="arrow" size={18} /></a></div>
+          <div className="hero-ctas"><a className="btn btn-lg btn-light" href="#/shop">Shop <Icon name="arrow" size={18} /></a></div>
         </div>
         <div className="finale-art"><Cutout className="mannequin mannequin-flat" src={closingMannequin} alt="Faceless mannequin in a black skirt and boots" /></div>
       </div>
