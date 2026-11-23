@@ -1,0 +1,24 @@
+{
+  "name": "gavena-fits",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite preview",
+    "build": "vite build",
+    "catalog:scan": "node scripts/catalog.mjs",
+    "preview": "vite preview",
+    "test": "node --test test/exhibition.test.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8"
+  }
+}

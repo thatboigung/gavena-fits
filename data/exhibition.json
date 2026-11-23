@@ -1,0 +1,4603 @@
+{
+  "collections": [
+    {
+      "id": "casual",
+      "title": "Casual Outfits for Men",
+      "short": "Casual",
+      "categoryReferences": [
+        79
+      ],
+      "looks": [
+        {
+          "id": "casual",
+          "title": "Casual Outfits for Men",
+          "name": "Brown & Chalk",
+          "reference": 76,
+          "sourceReferences": [
+            76
+          ],
+          "description": "Brown open-collar shirt, white wide trousers and brown casual shoes. Necklace, bracelet and dark wristwatch shown.",
+          "pieces": [
+            {
+              "id": "casual-top",
+              "shape": "shirt",
+              "type": "Shirts",
+              "colors": [
+                "brown"
+              ],
+              "name": "Open-collar shirt",
+              "description": "Open-collar shirt in brown. The image illustrates this style."
+            },
+            {
+              "id": "casual-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "white"
+              ],
+              "name": "Wide white trousers",
+              "description": "Wide white trousers in white. The image illustrates this style."
+            },
+            {
+              "id": "casual-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "brown"
+              ],
+              "name": "Brown shoes",
+              "description": "Brown shoes in brown. The image illustrates this style."
+            },
+            {
+              "id": "casual-piece-4",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "casual-piece-5",
+              "shape": "bracelet",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Bracelet",
+              "description": "Bracelet in silver. The image illustrates this style."
+            },
+            {
+              "id": "casual-piece-6",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "black"
+              ],
+              "name": "Dark wristwatch",
+              "description": "Dark wristwatch in black. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-77",
+          "title": "Casual Outfits for Men",
+          "name": "Contrast-Collar Black Polo",
+          "reference": 77,
+          "sourceReferences": [
+            77
+          ],
+          "description": "Black polo with contrast collar, washed black baggy denim and dark stripe sneakers. Watch, chain and belt shown.",
+          "pieces": [
+            {
+              "id": "look-77-top",
+              "shape": "polo",
+              "type": "Polo shirts",
+              "colors": [
+                "black",
+                "cream"
+              ],
+              "name": "Contrast-collar polo",
+              "description": "Contrast-collar polo in black and cream. The image illustrates this style."
+            },
+            {
+              "id": "look-77-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "washedblack"
+              ],
+              "name": "Washed baggy denim",
+              "description": "Washed baggy denim in washedblack. The image illustrates this style."
+            },
+            {
+              "id": "look-77-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Dark stripe sneakers",
+              "description": "Dark stripe sneakers in black and white. The image illustrates this style."
+            },
+            {
+              "id": "look-77-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-77-piece-5",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Chain",
+              "description": "Chain in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-77-piece-6",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Belt",
+              "description": "Belt in black. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-78",
+          "title": "Casual Outfits for Men",
+          "name": "Triple Black Casual",
+          "reference": 78,
+          "sourceReferences": [
+            78
+          ],
+          "description": "Open-collar shirt, Baggy wide-leg jeans and two-tone sneakers.",
+          "pieces": [
+            {
+              "id": "look-78-top",
+              "shape": "shirt",
+              "type": "Shirts",
+              "colors": [
+                "black"
+              ],
+              "name": "Open-collar shirt",
+              "description": "Open-collar shirt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-78-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "black"
+              ],
+              "name": "Baggy wide-leg jeans",
+              "description": "Baggy wide-leg jeans in black. The image illustrates this style."
+            },
+            {
+              "id": "look-78-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Two-tone sneakers",
+              "description": "Two-tone sneakers in black and white. The image illustrates this style."
+            },
+            {
+              "id": "look-78-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-78-piece-6",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Belt",
+              "description": "Belt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-78-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-80",
+          "title": "Casual Outfits for Men",
+          "name": "Black & Light-Wash Denim",
+          "reference": 80,
+          "sourceReferences": [
+            80
+          ],
+          "description": "Black open-collar shirt, light blue baggy jeans and light stripe sneakers. Necklace and watch illustrated.",
+          "pieces": [
+            {
+              "id": "look-80-top",
+              "shape": "shirt",
+              "type": "Shirts",
+              "colors": [
+                "black"
+              ],
+              "name": "Open-collar shirt",
+              "description": "Open-collar shirt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-80-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Baggy light-blue jeans",
+              "description": "Baggy light-blue jeans in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "look-80-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Light stripe sneakers",
+              "description": "Light stripe sneakers in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-80-piece-4",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-80-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-30",
+          "title": "Casual Outfits for Men",
+          "name": "Striped Navy Polo",
+          "reference": 30,
+          "sourceReferences": [
+            30
+          ],
+          "description": "Striped navy polo, Roomy dark denim and black loafers.",
+          "pieces": [
+            {
+              "id": "look-30-top",
+              "shape": "stripedpolo",
+              "type": "Polo shirts",
+              "colors": [
+                "navy",
+                "grey"
+              ],
+              "name": "Striped navy polo",
+              "description": "Striped navy polo in navy and grey. The image illustrates this style."
+            },
+            {
+              "id": "look-30-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "indigo"
+              ],
+              "name": "Roomy dark denim",
+              "description": "Roomy dark denim in indigo. The image illustrates this style."
+            },
+            {
+              "id": "look-30-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Black loafers",
+              "description": "Black loafers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-30-piece-5",
+              "shape": "wallet",
+              "type": "Wallets",
+              "colors": [
+                "black"
+              ],
+              "name": "Wallet",
+              "description": "Wallet in black. The image illustrates this style."
+            },
+            {
+              "id": "look-30-piece-6",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-30-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-56",
+          "title": "Casual Outfits for Men",
+          "name": "Cropped Polo & Vintage Denim",
+          "reference": 56,
+          "sourceReferences": [
+            56
+          ],
+          "description": "Cropped striped polo, Vintage-wash jeans and navy low-top sneakers.",
+          "pieces": [
+            {
+              "id": "look-56-top",
+              "shape": "stripedpolo",
+              "type": "Polo shirts",
+              "colors": [
+                "navy",
+                "grey"
+              ],
+              "name": "Cropped striped polo",
+              "description": "Cropped striped polo in navy and grey. The image illustrates this style."
+            },
+            {
+              "id": "look-56-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Vintage-wash jeans",
+              "description": "Vintage-wash jeans in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "look-56-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "navy",
+                "white"
+              ],
+              "name": "Navy low-top sneakers",
+              "description": "Navy low-top sneakers in navy and white. The image illustrates this style."
+            },
+            {
+              "id": "look-56-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-56-piece-6",
+              "shape": "bracelet",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Jewellery",
+              "description": "Jewellery in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-56-piece-7",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Belt",
+              "description": "Belt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-56-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-58",
+          "title": "Casual Outfits for Men",
+          "name": "White & Dark Brown",
+          "reference": 58,
+          "sourceReferences": [
+            58
+          ],
+          "description": "Cropped white tee, Wide pleated trousers and brown loafers.",
+          "pieces": [
+            {
+              "id": "look-58-top",
+              "shape": "croptop",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "Cropped white tee",
+              "description": "Cropped white tee in white. The image illustrates this style."
+            },
+            {
+              "id": "look-58-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "brown"
+              ],
+              "name": "Wide pleated trousers",
+              "description": "Wide pleated trousers in brown. The image illustrates this style."
+            },
+            {
+              "id": "look-58-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "brown"
+              ],
+              "name": "Brown loafers",
+              "description": "Brown loafers in brown. The image illustrates this style."
+            },
+            {
+              "id": "look-58-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-58-piece-6",
+              "shape": "bracelet",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Jewellery",
+              "description": "Jewellery in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-58-piece-7",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Belt",
+              "description": "Belt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-58-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-59",
+          "title": "Casual Outfits for Men",
+          "name": "Ringer Tee & Pinstripes",
+          "reference": 59,
+          "sourceReferences": [
+            59
+          ],
+          "description": "Contrast-trim tee, Striped pleated trousers and dark loafers.",
+          "pieces": [
+            {
+              "id": "look-59-top",
+              "shape": "ringer",
+              "type": "T-shirts",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Contrast-trim tee",
+              "description": "Contrast-trim tee in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-59-bottom",
+              "shape": "pinstripe",
+              "type": "Trousers",
+              "colors": [
+                "charcoal",
+                "grey"
+              ],
+              "name": "Striped pleated trousers",
+              "description": "Striped pleated trousers in charcoal and grey. The image illustrates this style."
+            },
+            {
+              "id": "look-59-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Dark loafers",
+              "description": "Dark loafers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-59-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-59-piece-7",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Belt",
+              "description": "Belt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-59-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-60",
+          "title": "Casual Outfits for Men",
+          "name": "Grey Button Neck & Denim",
+          "reference": 60,
+          "sourceReferences": [
+            60
+          ],
+          "description": "Short-sleeve button-neck top, Charcoal denim and dark loafers.",
+          "pieces": [
+            {
+              "id": "look-60-top",
+              "shape": "henley",
+              "type": "Shirts",
+              "colors": [
+                "grey"
+              ],
+              "name": "Short-sleeve button-neck top",
+              "description": "Short-sleeve button-neck top in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-60-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "charcoal"
+              ],
+              "name": "Charcoal denim",
+              "description": "Charcoal denim in charcoal. The image illustrates this style."
+            },
+            {
+              "id": "look-60-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Dark loafers",
+              "description": "Dark loafers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-60-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-60-piece-7",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Belt",
+              "description": "Belt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-60-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-62",
+          "title": "Casual Outfits for Men",
+          "name": "Green Raglan & Denim",
+          "reference": 62,
+          "sourceReferences": [
+            62
+          ],
+          "description": "Green-sleeve raglan tee, Wide blue jeans and black loafers.",
+          "pieces": [
+            {
+              "id": "look-62-top",
+              "shape": "raglan",
+              "type": "T-shirts",
+              "colors": [
+                "white",
+                "forest"
+              ],
+              "name": "Green-sleeve raglan tee",
+              "description": "Green-sleeve raglan tee in white and forest. The image illustrates this style."
+            },
+            {
+              "id": "look-62-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Wide blue jeans",
+              "description": "Wide blue jeans in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "look-62-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Black loafers",
+              "description": "Black loafers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-62-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-62-piece-7",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Belt",
+              "description": "Belt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-62-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweats",
+      "title": "Sweatpants Fits",
+      "short": "Sweatpants",
+      "categoryReferences": [
+        73
+      ],
+      "looks": [
+        {
+          "id": "sweats",
+          "title": "Sweatpants Fits",
+          "name": "White & Heather Grey",
+          "reference": 70,
+          "sourceReferences": [
+            70
+          ],
+          "description": "Ribbed white tank, Wide grey sweatpants and black-and-white low-tops.",
+          "pieces": [
+            {
+              "id": "sweats-top",
+              "shape": "tank",
+              "type": "Tank tops",
+              "colors": [
+                "white"
+              ],
+              "name": "Ribbed white tank",
+              "description": "Ribbed white tank in white. The image illustrates this style."
+            },
+            {
+              "id": "sweats-bottom",
+              "shape": "sweat",
+              "type": "Sweatpants",
+              "colors": [
+                "grey"
+              ],
+              "name": "Wide grey sweatpants",
+              "description": "Wide grey sweatpants in grey. The image illustrates this style."
+            },
+            {
+              "id": "sweats-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Black-and-white low-tops",
+              "description": "Black-and-white low-tops in black and white. The image illustrates this style."
+            },
+            {
+              "id": "sweats-piece-5",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            },
+            {
+              "id": "sweats-piece-7",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-67",
+          "title": "Sweatpants Fits",
+          "name": "Numbered Jersey & Grey",
+          "reference": 67,
+          "sourceReferences": [
+            67
+          ],
+          "description": "Numbered jersey, Grey sweatpants and dark sneakers.",
+          "pieces": [
+            {
+              "id": "look-67-top",
+              "shape": "numberjersey",
+              "type": "Jerseys",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Numbered jersey",
+              "description": "Numbered jersey in black and white. The image illustrates this style."
+            },
+            {
+              "id": "look-67-bottom",
+              "shape": "sweat",
+              "type": "Sweatpants",
+              "colors": [
+                "grey"
+              ],
+              "name": "Grey sweatpants",
+              "description": "Grey sweatpants in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-67-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black"
+              ],
+              "name": "Dark sneakers",
+              "description": "Dark sneakers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-67-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-67-piece-6",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Layered necklaces",
+              "description": "Layered necklaces in silver. The image illustrates this style.",
+              "artworkKey": "chain-layered"
+            }
+          ]
+        },
+        {
+          "id": "look-71",
+          "title": "Sweatpants Fits",
+          "name": "Grey Sweats & Tan Boots",
+          "reference": 71,
+          "sourceReferences": [
+            71
+          ],
+          "description": "White tank, Wide grey sweatpants and tan boots.",
+          "pieces": [
+            {
+              "id": "look-71-top",
+              "shape": "tank",
+              "type": "Tank tops",
+              "colors": [
+                "white"
+              ],
+              "name": "White tank",
+              "description": "White tank in white. The image illustrates this style."
+            },
+            {
+              "id": "look-71-bottom",
+              "shape": "sweat",
+              "type": "Sweatpants",
+              "colors": [
+                "grey"
+              ],
+              "name": "Wide grey sweatpants",
+              "description": "Wide grey sweatpants in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-71-shoes",
+              "shape": "boot",
+              "type": "Boots",
+              "colors": [
+                "tan"
+              ],
+              "name": "Tan boots",
+              "description": "Tan boots in tan. The image illustrates this style."
+            },
+            {
+              "id": "look-71-piece-7",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-71-piece-8",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-72",
+          "title": "Sweatpants Fits",
+          "name": "Piped White & Grey",
+          "reference": 72,
+          "sourceReferences": [
+            72,
+            75
+          ],
+          "description": "Piped white short-sleeve top, Grey sweatpants and chunky white sneakers.",
+          "pieces": [
+            {
+              "id": "look-72-top",
+              "shape": "stripejersey",
+              "type": "Jerseys",
+              "colors": [
+                "white",
+                "red"
+              ],
+              "name": "Piped white short-sleeve top",
+              "description": "Piped white short-sleeve top in white and red. The image illustrates this style."
+            },
+            {
+              "id": "look-72-bottom",
+              "shape": "sweat",
+              "type": "Sweatpants",
+              "colors": [
+                "grey"
+              ],
+              "name": "Grey sweatpants",
+              "description": "Grey sweatpants in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-72-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "Chunky white sneakers",
+              "description": "Chunky white sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-72-piece-5",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Layered necklaces",
+              "description": "Layered necklaces in silver. The image illustrates this style.",
+              "artworkKey": "chain-layered"
+            },
+            {
+              "id": "look-72-piece-6",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-72-piece-7",
+              "shape": "bracelet",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Bracelet",
+              "description": "Bracelet in silver. The image illustrates this style."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minimal",
+      "title": "Minimal Streetwear Fits",
+      "short": "Minimal Streetwear",
+      "categoryReferences": [
+        13,
+        15,
+        16,
+        17
+      ],
+      "looks": [
+        {
+          "id": "minimal",
+          "title": "Minimal Streetwear Fits",
+          "name": "Forest & Stone",
+          "reference": 13,
+          "sourceReferences": [
+            13
+          ],
+          "description": "Titled mannequin board. Dark green contrast-trim polo, beige pleated trousers, black loafers and green-faced watch.",
+          "pieces": [
+            {
+              "id": "minimal-top",
+              "shape": "polo",
+              "type": "Polo shirts",
+              "colors": [
+                "forest",
+                "white"
+              ],
+              "name": "Contrast-trim polo",
+              "description": "Contrast-trim polo in forest and white. The image illustrates this style."
+            },
+            {
+              "id": "minimal-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "beige"
+              ],
+              "name": "Pleated trousers",
+              "description": "Pleated trousers in beige. The image illustrates this style."
+            },
+            {
+              "id": "minimal-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Loafers",
+              "description": "Loafers in black. The image illustrates this style."
+            },
+            {
+              "id": "minimal-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "forest"
+              ],
+              "name": "Green-faced watch",
+              "description": "Green-faced watch in forest. The image illustrates this style."
+            },
+            {
+              "id": "minimal-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-15",
+          "title": "Minimal Streetwear Fits",
+          "name": "Ash & Charcoal",
+          "reference": 15,
+          "sourceReferences": [
+            15
+          ],
+          "description": "Titled mannequin board. Light-grey collared knit with vertical texture, dark wide-leg trousers, black loafers and silver watch.",
+          "pieces": [
+            {
+              "id": "look-15-top",
+              "shape": "polo",
+              "type": "Polo shirts",
+              "colors": [
+                "grey"
+              ],
+              "name": "Collared knit",
+              "description": "Collared knit in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-15-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "charcoal"
+              ],
+              "name": "Wide-leg trousers",
+              "description": "Wide-leg trousers in charcoal. The image illustrates this style."
+            },
+            {
+              "id": "look-15-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Loafers",
+              "description": "Loafers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-15-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver watch",
+              "description": "Silver watch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-15-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "streetwear",
+          "title": "Minimal Streetwear Fits",
+          "name": "Burgundy & Charcoal",
+          "reference": 16,
+          "sourceReferences": [
+            16
+          ],
+          "description": "Titled board. Dark brown/burgundy collared short-sleeve top, charcoal pleated trousers, black boots. Separate fragrance bottle.",
+          "pieces": [
+            {
+              "id": "streetwear-top",
+              "shape": "polo",
+              "type": "Polo shirts",
+              "colors": [
+                "burgundy"
+              ],
+              "name": "Collared short-sleeve top",
+              "description": "Collared short-sleeve top in burgundy. The image illustrates this style."
+            },
+            {
+              "id": "streetwear-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "charcoal"
+              ],
+              "name": "Pleated trousers",
+              "description": "Pleated trousers in charcoal. The image illustrates this style."
+            },
+            {
+              "id": "streetwear-shoes",
+              "shape": "boot",
+              "type": "Boots",
+              "colors": [
+                "black"
+              ],
+              "name": "Black boots",
+              "description": "Black boots in black. The image illustrates this style."
+            },
+            {
+              "id": "streetwear-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "streetwear-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-17",
+          "title": "Minimal Streetwear Fits",
+          "name": "Navy & Chalk",
+          "reference": 17,
+          "sourceReferences": [
+            17
+          ],
+          "description": "Titled mannequin board. Navy polo, dark striped/pleated trousers, white sneakers and silver watch; separate bottle.",
+          "pieces": [
+            {
+              "id": "look-17-top",
+              "shape": "polo",
+              "type": "Polo shirts",
+              "colors": [
+                "navy"
+              ],
+              "name": "Navy polo",
+              "description": "Navy polo in navy. The image illustrates this style."
+            },
+            {
+              "id": "look-17-bottom",
+              "shape": "pinstripe",
+              "type": "Trousers",
+              "colors": [
+                "charcoal",
+                "grey"
+              ],
+              "name": "Striped pleated trousers",
+              "description": "Striped pleated trousers in charcoal and grey. The image illustrates this style."
+            },
+            {
+              "id": "look-17-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White sneakers",
+              "description": "White sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-17-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver watch",
+              "description": "Silver watch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-17-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clean",
+      "title": "Clean Outfits for Men",
+      "short": "Clean for Men",
+      "categoryReferences": [
+        63
+      ],
+      "looks": [
+        {
+          "id": "clean",
+          "title": "Clean Outfits for Men",
+          "name": "Ivory & Ink",
+          "reference": 1,
+          "sourceReferences": [
+            1
+          ],
+          "description": "Standing three-quarter figure on grey; ivory open collar, wide black pants, white low-tops and a wristwatch.",
+          "pieces": [
+            {
+              "id": "clean-top",
+              "shape": "shirt",
+              "type": "Shirts",
+              "colors": [
+                "ivory"
+              ],
+              "name": "Open-collar shirt",
+              "description": "Open-collar shirt in ivory. The image illustrates this style."
+            },
+            {
+              "id": "clean-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "black"
+              ],
+              "name": "Baggy trousers",
+              "description": "Baggy trousers in black. The image illustrates this style."
+            },
+            {
+              "id": "clean-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "Low-top sneakers",
+              "description": "Low-top sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "clean-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "clean-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-4",
+          "title": "Clean Outfits for Men",
+          "name": "Olive & Chalk",
+          "reference": 4,
+          "sourceReferences": [
+            4
+          ],
+          "description": "Olive button-front camp shirt over a white tee, wide cream trousers and grey/black sneakers.",
+          "pieces": [
+            {
+              "id": "look-4-top",
+              "shape": "shirt",
+              "type": "Shirts",
+              "colors": [
+                "olive"
+              ],
+              "name": "Camp-collar shirt",
+              "description": "Camp-collar shirt in olive. The image illustrates this style."
+            },
+            {
+              "id": "look-4-piece-2",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "Underlayer tee",
+              "description": "Underlayer tee in white. The image illustrates this style."
+            },
+            {
+              "id": "look-4-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "cream"
+              ],
+              "name": "Wide trousers",
+              "description": "Wide trousers in cream. The image illustrates this style."
+            },
+            {
+              "id": "look-4-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "grey",
+                "black"
+              ],
+              "name": "Low-top sneakers",
+              "description": "Low-top sneakers in grey and black. The image illustrates this style."
+            },
+            {
+              "id": "look-4-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-4-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-64",
+          "title": "Clean Outfits for Men",
+          "name": "Black Crewneck & White Layer",
+          "reference": 64,
+          "sourceReferences": [
+            64
+          ],
+          "description": "Black crewneck, White button shirt, Relaxed dark jeans and white sneakers.",
+          "pieces": [
+            {
+              "id": "look-64-top",
+              "shape": "knit",
+              "type": "Knitwear",
+              "colors": [
+                "black"
+              ],
+              "name": "Black crewneck",
+              "description": "Black crewneck in black. The image illustrates this style."
+            },
+            {
+              "id": "look-64-piece-2",
+              "shape": "longshirt",
+              "type": "Shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "White button shirt",
+              "description": "White button shirt in white. The image illustrates this style."
+            },
+            {
+              "id": "look-64-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "black"
+              ],
+              "name": "Relaxed dark jeans",
+              "description": "Relaxed dark jeans in black. The image illustrates this style."
+            },
+            {
+              "id": "look-64-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White sneakers",
+              "description": "White sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-64-piece-6",
+              "shape": "headphones",
+              "type": "Headphones",
+              "colors": [
+                "silver"
+              ],
+              "name": "Headphones",
+              "description": "Headphones in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-64-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-64-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-65",
+          "title": "Clean Outfits for Men",
+          "name": "Light Utility",
+          "reference": 65,
+          "sourceReferences": [
+            65
+          ],
+          "description": "Utility vest, T-shirt, Cargo shorts, Crew socks and off-white sneakers.",
+          "pieces": [
+            {
+              "id": "look-65-top",
+              "shape": "vest",
+              "type": "Vests",
+              "colors": [
+                "cream"
+              ],
+              "name": "Utility vest",
+              "description": "Utility vest in cream. The image illustrates this style."
+            },
+            {
+              "id": "look-65-piece-2",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "ivory"
+              ],
+              "name": "T-shirt",
+              "description": "T-shirt in ivory. The image illustrates this style."
+            },
+            {
+              "id": "look-65-bottom",
+              "shape": "shorts",
+              "type": "Shorts",
+              "colors": [
+                "beige"
+              ],
+              "name": "Cargo shorts",
+              "description": "Cargo shorts in beige. The image illustrates this style."
+            },
+            {
+              "id": "look-65-piece-4",
+              "shape": "socks",
+              "type": "Socks",
+              "colors": [
+                "white"
+              ],
+              "name": "Crew socks",
+              "description": "Crew socks in white. The image illustrates this style."
+            },
+            {
+              "id": "look-65-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "cream"
+              ],
+              "name": "Off-white sneakers",
+              "description": "Off-white sneakers in cream. The image illustrates this style."
+            },
+            {
+              "id": "look-65-piece-7",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-65-piece-8",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-66",
+          "title": "Clean Outfits for Men",
+          "name": "White Tank & Brown Trousers",
+          "reference": 66,
+          "sourceReferences": [
+            66
+          ],
+          "description": "Screenshot of white sleeveless top, brown wide trousers and white sneakers; tote, sunglasses and silver-toned jewellery shown.",
+          "pieces": [
+            {
+              "id": "look-66-top",
+              "shape": "tank",
+              "type": "Tank tops",
+              "colors": [
+                "white"
+              ],
+              "name": "White sleeveless top",
+              "description": "White sleeveless top in white. The image illustrates this style."
+            },
+            {
+              "id": "look-66-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "brown"
+              ],
+              "name": "Wide brown trousers",
+              "description": "Wide brown trousers in brown. The image illustrates this style."
+            },
+            {
+              "id": "look-66-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White sneakers",
+              "description": "White sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-66-piece-4",
+              "shape": "tote",
+              "type": "Bags",
+              "colors": [
+                "brown"
+              ],
+              "name": "Tote",
+              "description": "Tote in brown. The image illustrates this style."
+            },
+            {
+              "id": "look-66-piece-5",
+              "shape": "glasses",
+              "type": "Eyewear",
+              "colors": [
+                "black"
+              ],
+              "name": "Sunglasses",
+              "description": "Sunglasses in black. The image illustrates this style.",
+              "artworkKey": "sunglasses-black"
+            },
+            {
+              "id": "look-66-piece-6",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-66-piece-7",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-66-piece-8",
+              "shape": "bracelet",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Bracelet",
+              "description": "Bracelet in silver. The image illustrates this style."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jorts",
+      "title": "Jorts Outfits",
+      "short": "Jorts",
+      "categoryReferences": [
+        46,
+        57
+      ],
+      "looks": [
+        {
+          "id": "jorts",
+          "title": "Jorts Outfits",
+          "name": "Pale Tee & Denim",
+          "reference": 47,
+          "sourceReferences": [
+            47
+          ],
+          "description": "Pale khaki/grey tee, blue denim Bermuda jorts and tan work-style boots. Small watch and key hardware separately pictured.",
+          "pieces": [
+            {
+              "id": "jorts-top",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "taupe"
+              ],
+              "name": "Relaxed pale tee",
+              "description": "Relaxed pale tee in taupe. The image illustrates this style."
+            },
+            {
+              "id": "jorts-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "blue"
+              ],
+              "name": "Denim Bermuda shorts",
+              "description": "Denim Bermuda shorts in blue. The image illustrates this style."
+            },
+            {
+              "id": "jorts-shoes",
+              "shape": "boot",
+              "type": "Boots",
+              "colors": [
+                "tan"
+              ],
+              "name": "Work-style boots",
+              "description": "Work-style boots in tan. The image illustrates this style."
+            },
+            {
+              "id": "jorts-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style.",
+              "artworkKey": "watch-small"
+            },
+            {
+              "id": "jorts-piece-5",
+              "shape": "keyring",
+              "type": "Accessories",
+              "colors": [
+                "silver"
+              ],
+              "name": "Key hardware",
+              "description": "Key hardware in silver. The image illustrates this style."
+            },
+            {
+              "id": "jorts-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-43",
+          "title": "Jorts Outfits",
+          "name": "Plaid & Charcoal Jorts",
+          "reference": 43,
+          "sourceReferences": [
+            43
+          ],
+          "description": "Tilted mannequin, grey/brown plaid overshirt with pale inner layer, charcoal denim Bermuda shorts, white/black sneakers, watch and key hardware.",
+          "pieces": [
+            {
+              "id": "look-43-top",
+              "shape": "plaidshirt",
+              "type": "Shirts",
+              "colors": [
+                "taupe",
+                "charcoal"
+              ],
+              "name": "Plaid overshirt",
+              "description": "Plaid overshirt in taupe and charcoal. The image illustrates this style."
+            },
+            {
+              "id": "look-43-piece-2",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "ivory"
+              ],
+              "name": "Pale inner tee",
+              "description": "Pale inner tee in ivory. The image illustrates this style."
+            },
+            {
+              "id": "look-43-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "charcoal"
+              ],
+              "name": "Denim Bermuda shorts",
+              "description": "Denim Bermuda shorts in charcoal. The image illustrates this style."
+            },
+            {
+              "id": "look-43-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Two-tone sneakers",
+              "description": "Two-tone sneakers in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-43-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-43-piece-6",
+              "shape": "keyring",
+              "type": "Accessories",
+              "colors": [
+                "silver"
+              ],
+              "name": "Key hardware",
+              "description": "Key hardware in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-43-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-45",
+          "title": "Jorts Outfits",
+          "name": "Black Tank & Dark Jorts",
+          "reference": 45,
+          "sourceReferences": [
+            45
+          ],
+          "description": "Black tank, dark denim jorts, dark stripe sneakers, and illustrated watch, necklace and key hardware.",
+          "pieces": [
+            {
+              "id": "look-45-top",
+              "shape": "tank",
+              "type": "Tank tops",
+              "colors": [
+                "black"
+              ],
+              "name": "Black tank",
+              "description": "Black tank in black. The image illustrates this style."
+            },
+            {
+              "id": "look-45-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "washedblack"
+              ],
+              "name": "Dark denim jorts",
+              "description": "Dark denim jorts in washedblack. The image illustrates this style."
+            },
+            {
+              "id": "look-45-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Stripe sneakers",
+              "description": "Stripe sneakers in black and white. The image illustrates this style."
+            },
+            {
+              "id": "look-45-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-45-piece-5",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-45-piece-6",
+              "shape": "keyring",
+              "type": "Accessories",
+              "colors": [
+                "silver"
+              ],
+              "name": "Key hardware",
+              "description": "Key hardware in silver. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-48",
+          "title": "Jorts Outfits",
+          "name": "Vintage Tee & Pale Jorts",
+          "reference": 48,
+          "sourceReferences": [
+            48
+          ],
+          "description": "White vintage-print tee, light-blue denim jorts, white/black sneakers and small wrist/key accessories.",
+          "pieces": [
+            {
+              "id": "look-48-top",
+              "shape": "graphictee",
+              "type": "T-shirts",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Vintage-print tee",
+              "description": "Vintage-print tee in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-48-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Light denim jorts",
+              "description": "Light denim jorts in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "look-48-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Two-tone sneakers",
+              "description": "Two-tone sneakers in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-48-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-48-piece-5",
+              "shape": "keyring",
+              "type": "Accessories",
+              "colors": [
+                "silver"
+              ],
+              "name": "Key hardware",
+              "description": "Key hardware in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-48-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-49",
+          "title": "Jorts Outfits",
+          "name": "Yellow Jersey & Denim Jorts",
+          "reference": 49,
+          "sourceReferences": [
+            49
+          ],
+          "description": "Yellow/green football jersey, blue denim jorts and yellow/dark sneakers. Key and watch details shown.",
+          "pieces": [
+            {
+              "id": "look-49-top",
+              "shape": "jersey",
+              "type": "Jerseys",
+              "colors": [
+                "yellow",
+                "forest"
+              ],
+              "name": "Yellow-and-green jersey",
+              "description": "Yellow-and-green jersey in yellow and forest. The image illustrates this style."
+            },
+            {
+              "id": "look-49-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "blue"
+              ],
+              "name": "Blue denim jorts",
+              "description": "Blue denim jorts in blue. The image illustrates this style."
+            },
+            {
+              "id": "look-49-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "yellow",
+                "black"
+              ],
+              "name": "Two-tone sneakers",
+              "description": "Two-tone sneakers in yellow and black. The image illustrates this style."
+            },
+            {
+              "id": "look-49-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-49-piece-5",
+              "shape": "keyring",
+              "type": "Accessories",
+              "colors": [
+                "silver"
+              ],
+              "name": "Key hardware",
+              "description": "Key hardware in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-49-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-50",
+          "title": "Jorts Outfits",
+          "name": "White Graphic & Yellow Shoes",
+          "reference": 50,
+          "sourceReferences": [
+            50
+          ],
+          "description": "White graphic tee, light-blue denim jorts and yellow retro low-tops; small watch shown.",
+          "pieces": [
+            {
+              "id": "look-50-top",
+              "shape": "graphictee",
+              "type": "T-shirts",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "White graphic tee",
+              "description": "White graphic tee in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-50-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Light denim jorts",
+              "description": "Light denim jorts in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "look-50-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "yellow",
+                "black"
+              ],
+              "name": "Yellow low-tops",
+              "description": "Yellow low-tops in yellow and black. The image illustrates this style."
+            },
+            {
+              "id": "look-50-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style.",
+              "artworkKey": "watch-small"
+            },
+            {
+              "id": "look-50-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-51",
+          "title": "Jorts Outfits",
+          "name": "Red Racing & Blue Jorts",
+          "reference": 51,
+          "sourceReferences": [
+            51
+          ],
+          "description": "Red racing-style jersey, blue denim jorts and black stripe sneakers; small necklace and watch shown.",
+          "pieces": [
+            {
+              "id": "look-51-top",
+              "shape": "stripejersey",
+              "type": "Jerseys",
+              "colors": [
+                "red",
+                "white"
+              ],
+              "name": "Racing-style jersey",
+              "description": "Racing-style jersey in red and white. The image illustrates this style."
+            },
+            {
+              "id": "look-51-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "blue"
+              ],
+              "name": "Blue denim jorts",
+              "description": "Blue denim jorts in blue. The image illustrates this style."
+            },
+            {
+              "id": "look-51-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Black stripe sneakers",
+              "description": "Black stripe sneakers in black and white. The image illustrates this style."
+            },
+            {
+              "id": "look-51-piece-4",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-51-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-53",
+          "title": "Jorts Outfits",
+          "name": "White Graphic & Grey Jorts",
+          "reference": 53,
+          "sourceReferences": [
+            53
+          ],
+          "description": "White graphic tee, grey denim Bermuda jorts, white/black sneakers and illustrated watch.",
+          "pieces": [
+            {
+              "id": "look-53-top",
+              "shape": "graphictee",
+              "type": "T-shirts",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "White graphic tee",
+              "description": "White graphic tee in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-53-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "washedgrey"
+              ],
+              "name": "Grey denim Bermudas",
+              "description": "Grey denim Bermudas in washedgrey. The image illustrates this style."
+            },
+            {
+              "id": "look-53-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Two-tone sneakers",
+              "description": "Two-tone sneakers in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-53-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-53-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-54",
+          "title": "Jorts Outfits",
+          "name": "Blue Boxy Tee & Jorts",
+          "reference": 54,
+          "sourceReferences": [
+            54
+          ],
+          "description": "Blue graphic boxy tee, blue denim Bermuda jorts, black stripe sneakers and illustrated watch/necklace.",
+          "pieces": [
+            {
+              "id": "look-54-top",
+              "shape": "graphictee",
+              "type": "T-shirts",
+              "colors": [
+                "cobalt",
+                "white"
+              ],
+              "name": "Blue graphic tee",
+              "description": "Blue graphic tee in cobalt and white. The image illustrates this style."
+            },
+            {
+              "id": "look-54-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "blue"
+              ],
+              "name": "Denim Bermuda shorts",
+              "description": "Denim Bermuda shorts in blue. The image illustrates this style."
+            },
+            {
+              "id": "look-54-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Black stripe sneakers",
+              "description": "Black stripe sneakers in black and white. The image illustrates this style."
+            },
+            {
+              "id": "look-54-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-54-piece-5",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            }
+          ]
+        },
+        {
+          "id": "look-55",
+          "title": "Jorts Outfits",
+          "name": "Dark Plaid & Work Boots",
+          "reference": 55,
+          "sourceReferences": [
+            55
+          ],
+          "description": "Black/grey plaid boxy polo, black denim Bermuda jorts and tan work-style boots; watch shown.",
+          "pieces": [
+            {
+              "id": "look-55-top",
+              "shape": "plaidpolo",
+              "type": "Polo shirts",
+              "colors": [
+                "charcoal",
+                "grey"
+              ],
+              "name": "Boxy plaid polo",
+              "description": "Boxy plaid polo in charcoal and grey. The image illustrates this style."
+            },
+            {
+              "id": "look-55-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "washedblack"
+              ],
+              "name": "Black Bermuda jorts",
+              "description": "Black Bermuda jorts in washedblack. The image illustrates this style."
+            },
+            {
+              "id": "look-55-shoes",
+              "shape": "boot",
+              "type": "Boots",
+              "colors": [
+                "tan"
+              ],
+              "name": "Tan work-style boots",
+              "description": "Tan work-style boots in tan. The image illustrates this style."
+            },
+            {
+              "id": "look-55-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-55-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jersey",
+      "title": "Jersey Outfits",
+      "short": "Jerseys",
+      "categoryReferences": [
+        37
+      ],
+      "looks": [
+        {
+          "id": "jersey",
+          "title": "Jersey Outfits",
+          "name": "Cobalt & Wash",
+          "reference": 36,
+          "sourceReferences": [
+            36
+          ],
+          "description": "Cobalt blue football jersey with white collar, pale blue baggy jeans and blue/white low-tops.",
+          "pieces": [
+            {
+              "id": "jersey-top",
+              "shape": "jersey",
+              "type": "Jerseys",
+              "colors": [
+                "cobalt",
+                "white"
+              ],
+              "name": "Cobalt football jersey",
+              "description": "Cobalt football jersey in cobalt and white. The image illustrates this style."
+            },
+            {
+              "id": "jersey-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Pale-blue baggy jeans",
+              "description": "Pale-blue baggy jeans in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "jersey-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "cobalt",
+                "white"
+              ],
+              "name": "Blue-and-white sneakers",
+              "description": "Blue-and-white sneakers in cobalt and white. The image illustrates this style."
+            },
+            {
+              "id": "jersey-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "jersey-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-31",
+          "title": "Jersey Outfits",
+          "name": "Colour-Band Jersey",
+          "reference": 31,
+          "sourceReferences": [
+            31
+          ],
+          "description": "White football-style jersey with black/red/yellow chest stripes, black baggy denim and yellow/black low-tops.",
+          "pieces": [
+            {
+              "id": "look-31-top",
+              "shape": "stripejersey",
+              "type": "Jerseys",
+              "colors": [
+                "white",
+                "red",
+                "yellow"
+              ],
+              "name": "Chest-stripe football jersey",
+              "description": "Chest-stripe football jersey in white and red and yellow. The image illustrates this style."
+            },
+            {
+              "id": "look-31-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "black"
+              ],
+              "name": "Baggy black denim",
+              "description": "Baggy black denim in black. The image illustrates this style."
+            },
+            {
+              "id": "look-31-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "yellow",
+                "black"
+              ],
+              "name": "Two-tone low-tops",
+              "description": "Two-tone low-tops in yellow and black. The image illustrates this style."
+            },
+            {
+              "id": "look-31-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-31-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-34",
+          "title": "Jersey Outfits",
+          "name": "Red Jersey & Jorts",
+          "reference": 34,
+          "sourceReferences": [
+            34
+          ],
+          "description": "Red football jersey, Blue denim jorts and red sneakers.",
+          "pieces": [
+            {
+              "id": "look-34-top",
+              "shape": "jersey",
+              "type": "Jerseys",
+              "colors": [
+                "red",
+                "yellow"
+              ],
+              "name": "Red football jersey",
+              "description": "Red football jersey in red and yellow. The image illustrates this style."
+            },
+            {
+              "id": "look-34-bottom",
+              "shape": "jorts",
+              "type": "Jorts",
+              "colors": [
+                "blue"
+              ],
+              "name": "Blue denim jorts",
+              "description": "Blue denim jorts in blue. The image illustrates this style."
+            },
+            {
+              "id": "look-34-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "red"
+              ],
+              "name": "Red sneakers",
+              "description": "Red sneakers in red. The image illustrates this style."
+            },
+            {
+              "id": "look-34-piece-5",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Pendant",
+              "description": "Pendant in silver. The image illustrates this style.",
+              "artworkKey": "chain-pendant"
+            },
+            {
+              "id": "look-34-piece-6",
+              "shape": "keyring",
+              "type": "Accessories",
+              "colors": [
+                "silver"
+              ],
+              "name": "Hanging keys",
+              "description": "Hanging keys in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-34-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-35",
+          "title": "Jersey Outfits",
+          "name": "White Jersey & Red Stripe",
+          "reference": 35,
+          "sourceReferences": [
+            35
+          ],
+          "description": "White football jersey with red front stripe, light-wash baggy jeans and white low-tops.",
+          "pieces": [
+            {
+              "id": "look-35-top",
+              "shape": "verticaljersey",
+              "type": "Jerseys",
+              "colors": [
+                "white",
+                "red"
+              ],
+              "name": "Front-stripe football jersey",
+              "description": "Front-stripe football jersey in white and red. The image illustrates this style."
+            },
+            {
+              "id": "look-35-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Light-wash jeans",
+              "description": "Light-wash jeans in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "look-35-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White low-top sneakers",
+              "description": "White low-top sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-35-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-35-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "jersey-white",
+          "title": "Jersey Outfits",
+          "name": "White & Piping",
+          "reference": 38,
+          "sourceReferences": [
+            38
+          ],
+          "description": "White patterned football jersey with red/blue accents, loose black trousers and white low-tops.",
+          "pieces": [
+            {
+              "id": "jersey-white-top",
+              "shape": "stripejersey",
+              "type": "Jerseys",
+              "colors": [
+                "white",
+                "red",
+                "cobalt"
+              ],
+              "name": "Red-and-blue trimmed jersey",
+              "description": "Red-and-blue trimmed jersey in white and red and cobalt. The image illustrates this style."
+            },
+            {
+              "id": "jersey-white-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "black"
+              ],
+              "name": "Loose black trousers",
+              "description": "Loose black trousers in black. The image illustrates this style."
+            },
+            {
+              "id": "jersey-white-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White low-top sneakers",
+              "description": "White low-top sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "jersey-white-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "jersey-white-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-23",
+          "title": "Jersey Outfits",
+          "name": "Yellow Jersey & Dark Jeans",
+          "reference": 23,
+          "sourceReferences": [
+            23
+          ],
+          "description": "Yellow football jersey, dark baggy jeans, white sneakers and socks; illustrated bracelet and digital watch.",
+          "pieces": [
+            {
+              "id": "look-23-top",
+              "shape": "jersey",
+              "type": "Jerseys",
+              "colors": [
+                "yellow",
+                "forest"
+              ],
+              "name": "Yellow football jersey",
+              "description": "Yellow football jersey in yellow and forest. The image illustrates this style."
+            },
+            {
+              "id": "look-23-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "indigo"
+              ],
+              "name": "Dark baggy denim",
+              "description": "Dark baggy denim in indigo. The image illustrates this style."
+            },
+            {
+              "id": "look-23-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White sneakers",
+              "description": "White sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-23-piece-4",
+              "shape": "socks",
+              "type": "Socks",
+              "colors": [
+                "white"
+              ],
+              "name": "Crew socks",
+              "description": "Crew socks in white. The image illustrates this style."
+            },
+            {
+              "id": "look-23-piece-5",
+              "shape": "bracelet",
+              "type": "Jewellery",
+              "colors": [
+                "black"
+              ],
+              "name": "Bracelet",
+              "description": "Bracelet in black. The image illustrates this style."
+            },
+            {
+              "id": "look-23-piece-6",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Digital watch",
+              "description": "Digital watch in silver. The image illustrates this style.",
+              "artworkKey": "watch-digital"
+            },
+            {
+              "id": "look-23-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clean-outfits",
+      "title": "Clean Outfits",
+      "short": "Clean Outfits",
+      "categoryReferences": [
+        44
+      ],
+      "looks": [
+        {
+          "id": "look-33",
+          "title": "Clean Outfits",
+          "name": "Black Graphic & Green",
+          "reference": 33,
+          "sourceReferences": [
+            33
+          ],
+          "description": "Flat-lay screenshot. Black graphic tee, washed grey baggy pants, green-striped sneakers, cap and jewellery. Interface obscures some pieces.",
+          "pieces": [
+            {
+              "id": "look-33-top",
+              "shape": "graphictee",
+              "type": "T-shirts",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Black graphic tee",
+              "description": "Black graphic tee in black and white. The image illustrates this style."
+            },
+            {
+              "id": "look-33-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "washedgrey"
+              ],
+              "name": "Washed-grey pants",
+              "description": "Washed-grey pants in washedgrey. The image illustrates this style."
+            },
+            {
+              "id": "look-33-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "forest",
+                "white"
+              ],
+              "name": "Green-striped sneakers",
+              "description": "Green-striped sneakers in forest and white. The image illustrates this style."
+            },
+            {
+              "id": "look-33-piece-4",
+              "shape": "cap",
+              "type": "Hats",
+              "colors": [
+                "forest"
+              ],
+              "name": "Cap",
+              "description": "Cap in forest. The image illustrates this style."
+            },
+            {
+              "id": "look-33-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-33-piece-6",
+              "shape": "bracelet",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Bracelet",
+              "description": "Bracelet in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-33-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-39",
+          "title": "Clean Outfits",
+          "name": "White Tee & Washed Grey",
+          "reference": 39,
+          "sourceReferences": [
+            39
+          ],
+          "description": "Screenshot of white tee, washed-grey wide jeans and black/white sneakers, with glasses, watch, cap and wallet.",
+          "pieces": [
+            {
+              "id": "look-39-top",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "White tee",
+              "description": "White tee in white. The image illustrates this style."
+            },
+            {
+              "id": "look-39-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "washedgrey"
+              ],
+              "name": "Washed-grey wide jeans",
+              "description": "Washed-grey wide jeans in washedgrey. The image illustrates this style."
+            },
+            {
+              "id": "look-39-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Two-tone sneakers",
+              "description": "Two-tone sneakers in black and white. The image illustrates this style."
+            },
+            {
+              "id": "look-39-piece-4",
+              "shape": "glasses",
+              "type": "Eyewear",
+              "colors": [
+                "black"
+              ],
+              "name": "Black sunglasses",
+              "description": "Dark lenses in a black frame.",
+              "artworkKey": "sunglasses-black"
+            },
+            {
+              "id": "look-39-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-39-piece-6",
+              "shape": "cap",
+              "type": "Hats",
+              "colors": [
+                "black"
+              ],
+              "name": "Cap",
+              "description": "Cap in black. The image illustrates this style."
+            },
+            {
+              "id": "look-39-piece-7",
+              "shape": "wallet",
+              "type": "Wallets",
+              "colors": [
+                "black"
+              ],
+              "name": "Wallet",
+              "description": "Wallet in black. The image illustrates this style."
+            },
+            {
+              "id": "look-39-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-41",
+          "title": "Clean Outfits",
+          "name": "Burgundy Cropped Shirt",
+          "reference": 41,
+          "sourceReferences": [
+            41
+          ],
+          "description": "Cropped button shirt, Roomy black jeans and two-tone loafers.",
+          "pieces": [
+            {
+              "id": "look-41-top",
+              "shape": "shirt",
+              "type": "Shirts",
+              "colors": [
+                "burgundy"
+              ],
+              "name": "Cropped button shirt",
+              "description": "Cropped button shirt in burgundy. The image illustrates this style."
+            },
+            {
+              "id": "look-41-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "black"
+              ],
+              "name": "Roomy black jeans",
+              "description": "Roomy black jeans in black. The image illustrates this style."
+            },
+            {
+              "id": "look-41-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black",
+                "brown"
+              ],
+              "name": "Two-tone loafers",
+              "description": "Two-tone loafers in black and brown. The image illustrates this style."
+            },
+            {
+              "id": "look-41-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-41-piece-6",
+              "shape": "wallet",
+              "type": "Wallets",
+              "colors": [
+                "black"
+              ],
+              "name": "Wallet",
+              "description": "Wallet in black. The image illustrates this style."
+            },
+            {
+              "id": "look-41-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-42",
+          "title": "Clean Outfits",
+          "name": "Black Hoodie & Pale Denim",
+          "reference": 42,
+          "sourceReferences": [
+            42
+          ],
+          "description": "Boxy hoodie, Light-wash wide denim and white sneakers.",
+          "pieces": [
+            {
+              "id": "look-42-top",
+              "shape": "hoodie",
+              "type": "Hoodies",
+              "colors": [
+                "black"
+              ],
+              "name": "Boxy hoodie",
+              "description": "Boxy hoodie in black. The image illustrates this style."
+            },
+            {
+              "id": "look-42-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Light-wash wide denim",
+              "description": "Light-wash wide denim in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "look-42-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White sneakers",
+              "description": "White sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-42-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-42-piece-6",
+              "shape": "bracelet",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Bracelet",
+              "description": "Bracelet in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-42-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-61",
+          "title": "Clean Outfits",
+          "name": "Grey on Grey",
+          "reference": 61,
+          "sourceReferences": [
+            61
+          ],
+          "description": "Grey overshirt, Sweatshirt, Wide grey trousers and white sneakers.",
+          "pieces": [
+            {
+              "id": "look-61-top",
+              "shape": "jacket",
+              "type": "Jackets",
+              "colors": [
+                "grey"
+              ],
+              "name": "Grey overshirt",
+              "description": "Grey overshirt in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-61-piece-2",
+              "shape": "knit",
+              "type": "Knitwear",
+              "colors": [
+                "grey"
+              ],
+              "name": "Sweatshirt",
+              "description": "Sweatshirt in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-61-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "charcoal"
+              ],
+              "name": "Wide grey trousers",
+              "description": "Wide grey trousers in charcoal. The image illustrates this style."
+            },
+            {
+              "id": "look-61-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White sneakers",
+              "description": "White sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-61-piece-6",
+              "shape": "headphones",
+              "type": "Headphones",
+              "colors": [
+                "silver"
+              ],
+              "name": "Headphones",
+              "description": "Headphones in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-61-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-61-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-68",
+          "title": "Clean Outfits",
+          "name": "Black Tee & Green Detail",
+          "reference": 68,
+          "sourceReferences": [
+            68
+          ],
+          "description": "Oversized black tee, Black shorts, White crew socks and white-and-green sneakers.",
+          "pieces": [
+            {
+              "id": "look-68-top",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "black"
+              ],
+              "name": "Oversized black tee",
+              "description": "Oversized black tee in black. The image illustrates this style."
+            },
+            {
+              "id": "look-68-bottom",
+              "shape": "shorts",
+              "type": "Shorts",
+              "colors": [
+                "black"
+              ],
+              "name": "Black shorts",
+              "description": "Black shorts in black. The image illustrates this style."
+            },
+            {
+              "id": "look-68-piece-3",
+              "shape": "socks",
+              "type": "Socks",
+              "colors": [
+                "white"
+              ],
+              "name": "White crew socks",
+              "description": "White crew socks in white. The image illustrates this style."
+            },
+            {
+              "id": "look-68-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "forest"
+              ],
+              "name": "White-and-green sneakers",
+              "description": "White-and-green sneakers in white and forest. The image illustrates this style."
+            },
+            {
+              "id": "look-68-piece-7",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-68-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-69",
+          "title": "Clean Outfits",
+          "name": "White Tee & Grey Shorts",
+          "reference": 69,
+          "sourceReferences": [
+            69
+          ],
+          "description": "Oversized white tee, Wide grey shorts, White crew socks and white sneakers.",
+          "pieces": [
+            {
+              "id": "look-69-top",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "Oversized white tee",
+              "description": "Oversized white tee in white. The image illustrates this style."
+            },
+            {
+              "id": "look-69-bottom",
+              "shape": "shorts",
+              "type": "Shorts",
+              "colors": [
+                "grey"
+              ],
+              "name": "Wide grey shorts",
+              "description": "Wide grey shorts in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-69-piece-3",
+              "shape": "socks",
+              "type": "Socks",
+              "colors": [
+                "white"
+              ],
+              "name": "White crew socks",
+              "description": "White crew socks in white. The image illustrates this style."
+            },
+            {
+              "id": "look-69-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White sneakers",
+              "description": "White sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-69-piece-7",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "black"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in black. The image illustrates this style."
+            },
+            {
+              "id": "look-69-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "black-trousers",
+      "title": "Clean Black Trousers Outfits",
+      "short": "Black Trousers",
+      "categoryReferences": [
+        32
+      ],
+      "looks": [
+        {
+          "id": "black-trousers",
+          "title": "Clean Black Trousers Outfits",
+          "name": "White on Black",
+          "reference": 28,
+          "sourceReferences": [
+            28
+          ],
+          "description": "Oversized white tee, black wide dress trousers, white/black low-tops and wristwatch.",
+          "pieces": [
+            {
+              "id": "black-trousers-top",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "Oversized white tee",
+              "description": "Oversized white tee in white. The image illustrates this style."
+            },
+            {
+              "id": "black-trousers-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "black"
+              ],
+              "name": "Wide dress trousers",
+              "description": "Wide dress trousers in black. The image illustrates this style."
+            },
+            {
+              "id": "black-trousers-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Two-tone low-tops",
+              "description": "Two-tone low-tops in white and black. The image illustrates this style."
+            },
+            {
+              "id": "black-trousers-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "black-trousers-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-25",
+          "title": "Clean Black Trousers Outfits",
+          "name": "Charcoal Knit & Black",
+          "reference": 25,
+          "sourceReferences": [
+            25
+          ],
+          "description": "Charcoal knit over visible white hem, black wide trousers and dark dress shoes.",
+          "pieces": [
+            {
+              "id": "look-25-top",
+              "shape": "knit",
+              "type": "Knitwear",
+              "colors": [
+                "charcoal"
+              ],
+              "name": "Crewneck knit",
+              "description": "Crewneck knit in charcoal. The image illustrates this style."
+            },
+            {
+              "id": "look-25-piece-2",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "White underlayer",
+              "description": "White underlayer in white. The image illustrates this style."
+            },
+            {
+              "id": "look-25-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "black"
+              ],
+              "name": "Wide trousers",
+              "description": "Wide trousers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-25-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Dress shoes",
+              "description": "Dress shoes in black. The image illustrates this style."
+            },
+            {
+              "id": "look-25-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-25-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-26",
+          "title": "Clean Black Trousers Outfits",
+          "name": "Black Button Neck",
+          "reference": 26,
+          "sourceReferences": [
+            26
+          ],
+          "description": "Black long-sleeve button-neck top, black wide dress trousers and black loafers.",
+          "pieces": [
+            {
+              "id": "look-26-top",
+              "shape": "longshirt",
+              "type": "Shirts",
+              "colors": [
+                "black"
+              ],
+              "name": "Button-neck top",
+              "description": "Button-neck top in black. The image illustrates this style."
+            },
+            {
+              "id": "look-26-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "black"
+              ],
+              "name": "Wide dress trousers",
+              "description": "Wide dress trousers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-26-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Black loafers",
+              "description": "Black loafers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-26-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-26-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-29",
+          "title": "Clean Black Trousers Outfits",
+          "name": "Black Tee & Two-Tone Shoes",
+          "reference": 29,
+          "sourceReferences": [
+            29
+          ],
+          "description": "Oversized black tee, black wide dress trousers and white/black low-tops.",
+          "pieces": [
+            {
+              "id": "look-29-top",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "black"
+              ],
+              "name": "Oversized black tee",
+              "description": "Oversized black tee in black. The image illustrates this style."
+            },
+            {
+              "id": "look-29-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "black"
+              ],
+              "name": "Wide dress trousers",
+              "description": "Wide dress trousers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-29-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Two-tone low-tops",
+              "description": "Two-tone low-tops in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-29-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-29-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polo",
+      "title": "Polo Shirts × Baggy Jeans",
+      "short": "Polo × Baggy Jeans",
+      "categoryReferences": [
+        24
+      ],
+      "looks": [
+        {
+          "id": "plain",
+          "title": "Polo Shirts × Baggy Jeans",
+          "name": "Grey Polo & Indigo",
+          "reference": 19,
+          "sourceReferences": [
+            19
+          ],
+          "description": "Light-grey polo, dark blue baggy denim, black-and-white skate-style sneakers, silver watch and dark belt.",
+          "pieces": [
+            {
+              "id": "plain-top",
+              "shape": "polo",
+              "type": "Polo shirts",
+              "colors": [
+                "grey"
+              ],
+              "name": "Short-sleeve polo",
+              "description": "Short-sleeve polo in grey. The image illustrates this style."
+            },
+            {
+              "id": "plain-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "indigo"
+              ],
+              "name": "Baggy denim",
+              "description": "Baggy denim in indigo. The image illustrates this style."
+            },
+            {
+              "id": "plain-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Skate-style sneakers",
+              "description": "Skate-style sneakers in black and white. The image illustrates this style."
+            },
+            {
+              "id": "plain-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver watch",
+              "description": "Silver watch in silver. The image illustrates this style."
+            },
+            {
+              "id": "plain-piece-5",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Dark belt",
+              "description": "Dark belt in black. The image illustrates this style."
+            },
+            {
+              "id": "plain-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "look-21",
+          "title": "Polo Shirts × Baggy Jeans",
+          "name": "Navy Graphic Polo",
+          "reference": 21,
+          "sourceReferences": [
+            21
+          ],
+          "description": "Navy graphic polo, dark wide jeans, black sneakers, watch, cross pendant and ornate belt.",
+          "pieces": [
+            {
+              "id": "look-21-top",
+              "shape": "graphicpolo",
+              "type": "Polo shirts",
+              "colors": [
+                "navy",
+                "white"
+              ],
+              "name": "Graphic polo",
+              "description": "Graphic polo in navy and white. The image illustrates this style."
+            },
+            {
+              "id": "look-21-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "indigo"
+              ],
+              "name": "Dark wide denim",
+              "description": "Dark wide denim in indigo. The image illustrates this style."
+            },
+            {
+              "id": "look-21-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "black"
+              ],
+              "name": "Black sneakers",
+              "description": "Black sneakers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-21-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-21-piece-5",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Cross pendant",
+              "description": "Cross pendant in silver. The image illustrates this style.",
+              "artworkKey": "chain-cross"
+            },
+            {
+              "id": "look-21-piece-6",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "black"
+              ],
+              "name": "Ornate belt",
+              "description": "Ornate belt in black. The image illustrates this style.",
+              "artworkKey": "belt-ornate"
+            }
+          ]
+        },
+        {
+          "id": "look-22",
+          "title": "Polo Shirts × Baggy Jeans",
+          "name": "White Polo & Faded Denim",
+          "reference": 22,
+          "sourceReferences": [
+            22
+          ],
+          "description": "Contrast-collar graphic polo, Faded baggy jeans and grey sneakers.",
+          "pieces": [
+            {
+              "id": "look-22-top",
+              "shape": "graphicpolo",
+              "type": "Polo shirts",
+              "colors": [
+                "white",
+                "black"
+              ],
+              "name": "Contrast-collar graphic polo",
+              "description": "Contrast-collar graphic polo in white and black. The image illustrates this style."
+            },
+            {
+              "id": "look-22-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "washedblack"
+              ],
+              "name": "Faded baggy jeans",
+              "description": "Faded baggy jeans in washedblack. The image illustrates this style."
+            },
+            {
+              "id": "look-22-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "grey"
+              ],
+              "name": "Grey sneakers",
+              "description": "Grey sneakers in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-22-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-22-piece-6",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Chain",
+              "description": "Chain in silver. The image illustrates this style."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plain",
+      "title": "Plain Outfits for Men",
+      "short": "Plain Outfits",
+      "categoryReferences": [
+        18
+      ],
+      "looks": [
+        {
+          "id": "look-27",
+          "title": "Plain Outfits for Men",
+          "name": "Dark Crewneck & White Shoes",
+          "reference": 27,
+          "sourceReferences": [
+            27
+          ],
+          "description": "Dark crewneck knit and white hem, black wide trousers and white low-tops.",
+          "pieces": [
+            {
+              "id": "look-27-top",
+              "shape": "knit",
+              "type": "Knitwear",
+              "colors": [
+                "black"
+              ],
+              "name": "Dark crewneck knit",
+              "description": "Dark crewneck knit in black. The image illustrates this style."
+            },
+            {
+              "id": "look-27-piece-2",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "White underlayer",
+              "description": "White underlayer in white. The image illustrates this style."
+            },
+            {
+              "id": "look-27-bottom",
+              "shape": "wide",
+              "type": "Trousers",
+              "colors": [
+                "black"
+              ],
+              "name": "Wide trousers",
+              "description": "Wide trousers in black. The image illustrates this style."
+            },
+            {
+              "id": "look-27-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "White low-top sneakers",
+              "description": "White low-top sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "look-27-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-27-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lounge",
+      "title": "Lounging Outfits",
+      "short": "Lounging",
+      "categoryReferences": [
+        14
+      ],
+      "looks": [
+        {
+          "id": "lounge",
+          "title": "Lounging Outfits",
+          "name": "Soft Check",
+          "reference": 10,
+          "sourceReferences": [
+            10
+          ],
+          "description": "Heather-grey tee, black-and-white plaid lounge pants and beige open-toe slides.",
+          "pieces": [
+            {
+              "id": "lounge-top",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "grey"
+              ],
+              "name": "Heather crewneck tee",
+              "description": "Heather crewneck tee in grey. The image illustrates this style."
+            },
+            {
+              "id": "lounge-bottom",
+              "shape": "plaidpants",
+              "type": "Trousers",
+              "colors": [
+                "black",
+                "white"
+              ],
+              "name": "Checked lounge trousers",
+              "description": "Checked lounge trousers in black and white. The image illustrates this style."
+            },
+            {
+              "id": "lounge-shoes",
+              "shape": "slide",
+              "type": "Slides",
+              "colors": [
+                "cream"
+              ],
+              "name": "Open-toe slides",
+              "description": "Open-toe slides in cream. The image illustrates this style."
+            },
+            {
+              "id": "lounge-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "lounge-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-6",
+          "title": "Lounging Outfits",
+          "name": "Heather Set",
+          "reference": 6,
+          "sourceReferences": [
+            6
+          ],
+          "description": "Zip hoodie and knee-length shorts in heather grey, white tee, crew socks and silver-white sneakers.",
+          "pieces": [
+            {
+              "id": "look-6-top",
+              "shape": "hoodie",
+              "type": "Hoodies",
+              "colors": [
+                "grey"
+              ],
+              "name": "Zip hoodie",
+              "description": "Zip hoodie in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-6-piece-2",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "Underlayer tee",
+              "description": "Underlayer tee in white. The image illustrates this style."
+            },
+            {
+              "id": "look-6-bottom",
+              "shape": "shorts",
+              "type": "Shorts",
+              "colors": [
+                "grey"
+              ],
+              "name": "Knee-length sweat shorts",
+              "description": "Knee-length sweat shorts in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-6-piece-4",
+              "shape": "socks",
+              "type": "Socks",
+              "colors": [
+                "white"
+              ],
+              "name": "Crew socks",
+              "description": "Crew socks in white. The image illustrates this style."
+            },
+            {
+              "id": "look-6-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "silver"
+              ],
+              "name": "Running sneakers",
+              "description": "Running sneakers in white and silver. The image illustrates this style."
+            },
+            {
+              "id": "look-6-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-6-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-7",
+          "title": "Lounging Outfits",
+          "name": "Off-White Lounge",
+          "reference": 7,
+          "sourceReferences": [
+            7
+          ],
+          "description": "Loose white tee, off-white wide sweatpants and black rounded clogs.",
+          "pieces": [
+            {
+              "id": "look-7-top",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "Loose T-shirt",
+              "description": "Loose T-shirt in white. The image illustrates this style."
+            },
+            {
+              "id": "look-7-bottom",
+              "shape": "sweat",
+              "type": "Sweatpants",
+              "colors": [
+                "cream"
+              ],
+              "name": "Wide sweatpants",
+              "description": "Wide sweatpants in cream. The image illustrates this style."
+            },
+            {
+              "id": "look-7-shoes",
+              "shape": "clog",
+              "type": "Clogs",
+              "colors": [
+                "black"
+              ],
+              "name": "Rounded clogs",
+              "description": "Rounded clogs in black. The image illustrates this style."
+            },
+            {
+              "id": "look-7-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-7-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-9",
+          "title": "Lounging Outfits",
+          "name": "Navy & Heather",
+          "reference": 9,
+          "sourceReferences": [
+            9
+          ],
+          "description": "Dark navy hoodie over white hem, light-grey cuffed sweatpants and grey-white sneakers.",
+          "pieces": [
+            {
+              "id": "look-9-top",
+              "shape": "hoodie",
+              "type": "Hoodies",
+              "colors": [
+                "navy"
+              ],
+              "name": "Pullover hoodie",
+              "description": "Pullover hoodie in navy. The image illustrates this style."
+            },
+            {
+              "id": "look-9-piece-2",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "Underlayer tee",
+              "description": "Underlayer tee in white. The image illustrates this style."
+            },
+            {
+              "id": "look-9-bottom",
+              "shape": "cuffed",
+              "type": "Sweatpants",
+              "colors": [
+                "grey"
+              ],
+              "name": "Cuffed sweatpants",
+              "description": "Cuffed sweatpants in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-9-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white",
+                "grey"
+              ],
+              "name": "Running sneakers",
+              "description": "Running sneakers in white and grey. The image illustrates this style."
+            },
+            {
+              "id": "look-9-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "look-9-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-11",
+          "title": "Lounging Outfits",
+          "name": "White & Taupe",
+          "reference": 11,
+          "sourceReferences": [
+            11
+          ],
+          "description": "Cropped white tee, light-grey wide pants, taupe clogs; necklace and watch on figure.",
+          "pieces": [
+            {
+              "id": "look-11-top",
+              "shape": "croptop",
+              "type": "T-shirts",
+              "colors": [
+                "white"
+              ],
+              "name": "Cropped T-shirt",
+              "description": "Cropped T-shirt in white. The image illustrates this style."
+            },
+            {
+              "id": "look-11-bottom",
+              "shape": "sweat",
+              "type": "Sweatpants",
+              "colors": [
+                "grey"
+              ],
+              "name": "Wide pants",
+              "description": "Wide pants in grey. The image illustrates this style."
+            },
+            {
+              "id": "look-11-shoes",
+              "shape": "clog",
+              "type": "Clogs",
+              "colors": [
+                "taupe"
+              ],
+              "name": "Rounded clogs",
+              "description": "Rounded clogs in taupe. The image illustrates this style."
+            },
+            {
+              "id": "look-11-piece-4",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-11-piece-5",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "title": "Date Night Outfits",
+      "short": "Date Night",
+      "categoryReferences": [
+        8
+      ],
+      "looks": [
+        {
+          "id": "date",
+          "title": "Date Night Outfits",
+          "name": "After Dark",
+          "reference": 2,
+          "sourceReferences": [
+            2
+          ],
+          "description": "Navy open-collar short-sleeve shirt, light baggy jeans, black loafers and visible wristwatch.",
+          "pieces": [
+            {
+              "id": "date-top",
+              "shape": "shirt",
+              "type": "Shirts",
+              "colors": [
+                "navy"
+              ],
+              "name": "Open-collar shirt",
+              "description": "Open-collar shirt in navy. The image illustrates this style."
+            },
+            {
+              "id": "date-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "lightblue"
+              ],
+              "name": "Baggy light-wash jeans",
+              "description": "Baggy light-wash jeans in lightblue. The image illustrates this style."
+            },
+            {
+              "id": "date-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Loafers",
+              "description": "Loafers in black. The image illustrates this style."
+            },
+            {
+              "id": "date-piece-4",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Wristwatch",
+              "description": "Wristwatch in silver. The image illustrates this style."
+            },
+            {
+              "id": "date-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            }
+          ]
+        },
+        {
+          "id": "clean-grey",
+          "title": "Date Night Outfits",
+          "name": "Grey & Black",
+          "reference": 3,
+          "sourceReferences": [
+            3
+          ],
+          "description": "Grey long-sleeve button shirt, black baggy full-length jeans, white sneakers; figure holds a dark cup.",
+          "pieces": [
+            {
+              "id": "clean-grey-top",
+              "shape": "longshirt",
+              "type": "Shirts",
+              "colors": [
+                "grey"
+              ],
+              "name": "Long-sleeve button-up",
+              "description": "Long-sleeve button-up in grey. The image illustrates this style."
+            },
+            {
+              "id": "clean-grey-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "black"
+              ],
+              "name": "Baggy jeans",
+              "description": "Baggy jeans in black. The image illustrates this style."
+            },
+            {
+              "id": "clean-grey-shoes",
+              "shape": "sneaker",
+              "type": "Sneakers",
+              "colors": [
+                "white"
+              ],
+              "name": "Low-top sneakers",
+              "description": "Low-top sneakers in white. The image illustrates this style."
+            },
+            {
+              "id": "clean-grey-styling-chain",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Fine silver chain",
+              "description": "A slim silver-tone chain for the neckline.",
+              "artworkKey": "chain-fine"
+            },
+            {
+              "id": "clean-grey-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        },
+        {
+          "id": "look-5",
+          "title": "Date Night Outfits",
+          "name": "Black Layers",
+          "reference": 5,
+          "sourceReferences": [
+            5
+          ],
+          "description": "Black zip jacket, black tee, loose dark jeans and dark shoes; black bag, belt and necklace visible.",
+          "pieces": [
+            {
+              "id": "look-5-top",
+              "shape": "jacket",
+              "type": "Jackets",
+              "colors": [
+                "black"
+              ],
+              "name": "Zip jacket",
+              "description": "Zip jacket in black. The image illustrates this style."
+            },
+            {
+              "id": "look-5-piece-2",
+              "shape": "tee",
+              "type": "T-shirts",
+              "colors": [
+                "black"
+              ],
+              "name": "T-shirt",
+              "description": "T-shirt in black. The image illustrates this style."
+            },
+            {
+              "id": "look-5-bottom",
+              "shape": "jeans",
+              "type": "Jeans",
+              "colors": [
+                "black"
+              ],
+              "name": "Loose jeans",
+              "description": "Loose jeans in black. The image illustrates this style."
+            },
+            {
+              "id": "look-5-shoes",
+              "shape": "loafer",
+              "type": "Loafers",
+              "colors": [
+                "black"
+              ],
+              "name": "Dark shoes",
+              "description": "Dark shoes in black. The image illustrates this style."
+            },
+            {
+              "id": "look-5-piece-5",
+              "shape": "bag",
+              "type": "Bags",
+              "colors": [
+                "black"
+              ],
+              "name": "Handbag",
+              "description": "Handbag in black. The image illustrates this style."
+            },
+            {
+              "id": "look-5-piece-6",
+              "shape": "belt",
+              "type": "Belts",
+              "colors": [
+                "brown"
+              ],
+              "name": "Dark belt",
+              "description": "Dark belt in brown. The image illustrates this style."
+            },
+            {
+              "id": "look-5-piece-7",
+              "shape": "chain",
+              "type": "Jewellery",
+              "colors": [
+                "silver"
+              ],
+              "name": "Necklace",
+              "description": "Necklace in silver. The image illustrates this style."
+            },
+            {
+              "id": "look-5-styling-watch",
+              "shape": "watch",
+              "type": "Watches",
+              "colors": [
+                "silver"
+              ],
+              "name": "Silver wristwatch",
+              "description": "A classic silver-tone wristwatch.",
+              "artworkKey": "watch-silver"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

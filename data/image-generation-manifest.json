@@ -1,0 +1,122 @@
+[
+  {
+    "fitSlug": "ivory",
+    "assetRole": "model-editorial",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19 (1).jpeg",
+    "destination": "/generated/ivory/model.jpg",
+    "prompt": "Original head-to-toe studio fashion editorial with a new adult model wearing ivory open-collar shirt, black wide-leg trousers, white low-top sneakers. No brand marks or copied likeness.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "ivory",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19 (1).jpeg",
+    "destination": "/generated/ivory/top.jpg",
+    "prompt": "Original isolated catalog view of ivory open-collar shirt from Ivory & Ink, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "ivory",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19 (1).jpeg",
+    "destination": "/generated/ivory/bottom.jpg",
+    "prompt": "Original isolated catalog view of black wide-leg trousers from Ivory & Ink, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "ivory",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19 (1).jpeg",
+    "destination": "/generated/ivory/shoes.jpg",
+    "prompt": "Original isolated catalog view of white low-top sneakers from Ivory & Ink, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "indigo",
+    "assetRole": "model-editorial",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19.jpeg",
+    "destination": "/generated/indigo/model.jpg",
+    "prompt": "Original head-to-toe studio fashion editorial with a new adult model wearing navy button-front shirt, light-blue wide-leg jeans, black loafers. No brand marks or copied likeness.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "indigo",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19.jpeg",
+    "destination": "/generated/indigo/top.jpg",
+    "prompt": "Original isolated catalog view of navy button-front shirt from Indigo in Motion, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "indigo",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19.jpeg",
+    "destination": "/generated/indigo/bottom.jpg",
+    "prompt": "Original isolated catalog view of light-blue wide-leg jeans from Indigo in Motion, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "indigo",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19.jpeg",
+    "destination": "/generated/indigo/shoes.jpg",
+    "prompt": "Original isolated catalog view of black loafers from Indigo in Motion, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "olive",
+    "assetRole": "model-editorial",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.20 (2).jpeg",
+    "destination": "/generated/olive/model.jpg",
+    "prompt": "Original head-to-toe studio fashion editorial with a new adult model wearing olive short-sleeve polo, cream wide-leg trousers, white and black low-top sneakers. No brand marks or copied likeness.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "olive",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.20 (2).jpeg",
+    "destination": "/generated/olive/top.jpg",
+    "prompt": "Original isolated catalog view of olive short-sleeve polo from Olive & Chalk, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "olive",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.20 (2).jpeg",
+    "destination": "/generated/olive/bottom.jpg",
+    "prompt": "Original isolated catalog view of cream wide-leg trousers from Olive & Chalk, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  },
+  {
+    "fitSlug": "olive",
+    "assetRole": "product-cutout",
+    "referencePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.20 (2).jpeg",
+    "destination": "/generated/olive/shoes.jpg",
+    "prompt": "Original isolated catalog view of white and black low-top sneakers from Olive & Chalk, neutral studio, no logos.",
+    "status": "generated",
+    "provenance": "Original OpenAI ImageGen editorial, generated as a four-panel composition and cropped; owner review required before public launch",
+    "requiresHumanReview": true
+  }
+]

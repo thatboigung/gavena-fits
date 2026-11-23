@@ -1,0 +1,1286 @@
+{
+  "fits": [
+    {
+      "referenceId": "ref-01",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19 (1).jpeg",
+      "fitSlug": "ivory",
+      "categorySlug": "clean-outfits",
+      "category": "Clean Outfits for Men",
+      "title": "Ivory & Ink",
+      "description": "A soft open collar against the clean line of wide black trousers.",
+      "observedPalette": [
+        "ivory",
+        "black",
+        "white"
+      ],
+      "modelComposition": {
+        "pose": "standing with head turned",
+        "framing": "full-body figure with separate garment views",
+        "background": "plain gray studio-style background",
+        "lighting": "soft, diffuse rendering"
+      },
+      "modelImagePath": "/generated/ivory/model.jpg",
+      "pieces": [
+        {
+          "slug": "ivory-top",
+          "type": "shirt",
+          "displayName": "ivory open-collar shirt",
+          "description": "Ivory open-collar shirt as shown in the style reference.",
+          "visibleColors": [
+            "ivory"
+          ],
+          "position": "upper body",
+          "needsReview": false,
+          "imagePath": "/generated/ivory/top.jpg"
+        },
+        {
+          "slug": "ivory-bottom",
+          "type": "trousers",
+          "displayName": "black wide-leg trousers",
+          "description": "Black wide-leg trousers as shown in the style reference.",
+          "visibleColors": [
+            "black"
+          ],
+          "position": "lower body",
+          "needsReview": false,
+          "imagePath": "/generated/ivory/bottom.jpg"
+        },
+        {
+          "slug": "ivory-shoes",
+          "type": "shoes",
+          "displayName": "white low-top sneakers",
+          "description": "White low-top sneakers as shown in the style reference.",
+          "visibleColors": [
+            "white"
+          ],
+          "position": "feet",
+          "needsReview": false,
+          "imagePath": "/generated/ivory/shoes.jpg"
+        }
+      ],
+      "needsHumanReview": true
+    },
+    {
+      "referenceId": "ref-02",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19.jpeg",
+      "fitSlug": "indigo",
+      "categorySlug": "minimal-streetwear",
+      "category": "Minimal Streetwear",
+      "title": "Indigo in Motion",
+      "description": "A deep navy shirt and washed denim, balanced by a dark shoe.",
+      "observedPalette": [
+        "navy",
+        "light blue",
+        "black"
+      ],
+      "modelComposition": {
+        "pose": "standing with head turned",
+        "framing": "full-body figure with separate garment views",
+        "background": "plain gray studio-style background",
+        "lighting": "soft, diffuse rendering"
+      },
+      "modelImagePath": "/generated/indigo/model.jpg",
+      "pieces": [
+        {
+          "slug": "indigo-top",
+          "type": "shirt",
+          "displayName": "navy button-front shirt",
+          "description": "Navy button-front shirt as shown in the style reference.",
+          "visibleColors": [
+            "navy"
+          ],
+          "position": "upper body",
+          "needsReview": false,
+          "imagePath": "/generated/indigo/top.jpg"
+        },
+        {
+          "slug": "indigo-bottom",
+          "type": "denim",
+          "displayName": "light-blue wide-leg jeans",
+          "description": "Light-blue wide-leg jeans as shown in the style reference.",
+          "visibleColors": [
+            "light blue"
+          ],
+          "position": "lower body",
+          "needsReview": false,
+          "imagePath": "/generated/indigo/bottom.jpg"
+        },
+        {
+          "slug": "indigo-shoes",
+          "type": "shoes",
+          "displayName": "black loafers",
+          "description": "Black loafers as shown in the style reference.",
+          "visibleColors": [
+            "black"
+          ],
+          "position": "feet",
+          "needsReview": false,
+          "imagePath": "/generated/indigo/shoes.jpg"
+        }
+      ],
+      "needsHumanReview": true
+    },
+    {
+      "referenceId": "ref-04",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.20 (2).jpeg",
+      "fitSlug": "olive",
+      "categorySlug": "smart-casual",
+      "category": "Smart Casual",
+      "title": "Olive & Chalk",
+      "description": "Muted olive and light trousers give a relaxed silhouette a sharper edge.",
+      "observedPalette": [
+        "olive",
+        "cream",
+        "white",
+        "black"
+      ],
+      "modelComposition": {
+        "pose": "standing with head turned",
+        "framing": "full-body figure with separate garment views",
+        "background": "plain gray studio-style background",
+        "lighting": "soft, diffuse rendering"
+      },
+      "modelImagePath": "/generated/olive/model.jpg",
+      "pieces": [
+        {
+          "slug": "olive-top",
+          "type": "polo",
+          "displayName": "olive short-sleeve polo",
+          "description": "Olive short-sleeve polo as shown in the style reference.",
+          "visibleColors": [
+            "olive"
+          ],
+          "position": "upper body",
+          "needsReview": false,
+          "imagePath": "/generated/olive/top.jpg"
+        },
+        {
+          "slug": "olive-bottom",
+          "type": "trousers",
+          "displayName": "cream wide-leg trousers",
+          "description": "Cream wide-leg trousers as shown in the style reference.",
+          "visibleColors": [
+            "cream"
+          ],
+          "position": "lower body",
+          "needsReview": false,
+          "imagePath": "/generated/olive/bottom.jpg"
+        },
+        {
+          "slug": "olive-shoes",
+          "type": "shoes",
+          "displayName": "white and black low-top sneakers",
+          "description": "White and black low-top sneakers as shown in the style reference.",
+          "visibleColors": [
+            "white and black"
+          ],
+          "position": "feet",
+          "needsReview": false,
+          "imagePath": "/generated/olive/shoes.jpg"
+        }
+      ],
+      "needsHumanReview": true
+    }
+  ],
+  "references": [
+    {
+      "referenceId": "ref-01",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19 (1).jpeg",
+      "observation": "Standing three-quarter figure on grey; ivory open collar, wide black pants, white low-tops and a wristwatch.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits for Men",
+        "lookId": "clean"
+      }
+    },
+    {
+      "referenceId": "ref-02",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.19.jpeg",
+      "observation": "Navy open-collar short-sleeve shirt, light baggy jeans, black loafers and visible wristwatch.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Date Night Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Date Night Outfits",
+        "lookId": "date"
+      }
+    },
+    {
+      "referenceId": "ref-03",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.20 (1).jpeg",
+      "observation": "Grey long-sleeve button shirt, black baggy full-length jeans, white sneakers; figure holds a dark cup.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Date Night Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Date Night Outfits",
+        "lookId": "clean-grey"
+      }
+    },
+    {
+      "referenceId": "ref-04",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.20 (2).jpeg",
+      "observation": "Olive button-front camp shirt over a white tee, wide cream trousers and grey/black sneakers.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Date Night Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits for Men",
+        "lookId": "look-4"
+      }
+    },
+    {
+      "referenceId": "ref-05",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.20.jpeg",
+      "observation": "Black zip jacket, black tee, loose dark jeans and dark shoes; black bag, belt and necklace visible.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Date Night Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Date Night Outfits",
+        "lookId": "look-5"
+      }
+    },
+    {
+      "referenceId": "ref-06",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.21 (1).jpeg",
+      "observation": "Zip hoodie and knee-length shorts in heather grey, white tee, crew socks and silver-white sneakers.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Lounging Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Lounging Outfits",
+        "lookId": "look-6"
+      }
+    },
+    {
+      "referenceId": "ref-07",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.21 (2).jpeg",
+      "observation": "Loose white tee, off-white wide sweatpants and black rounded clogs.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Lounging Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Lounging Outfits",
+        "lookId": "look-7"
+      }
+    },
+    {
+      "referenceId": "ref-08",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.21.jpeg",
+      "observation": "White title card with silhouetted forearm and tray. Text: “date night outfits”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Date Night Outfits",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Date Night Outfits"
+      }
+    },
+    {
+      "referenceId": "ref-09",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.22 (1).jpeg",
+      "observation": "Dark navy hoodie over white hem, light-grey cuffed sweatpants and grey-white sneakers.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Lounging Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Lounging Outfits",
+        "lookId": "look-9"
+      }
+    },
+    {
+      "referenceId": "ref-10",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.22 (2).jpeg",
+      "observation": "Heather-grey tee, black-and-white plaid lounge pants and beige open-toe slides.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Lounging Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Lounging Outfits",
+        "lookId": "lounge"
+      }
+    },
+    {
+      "referenceId": "ref-11",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.22.jpeg",
+      "observation": "Cropped white tee, light-grey wide pants, taupe clogs; necklace and watch on figure.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Lounging Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Lounging Outfits",
+        "lookId": "look-11"
+      }
+    },
+    {
+      "referenceId": "ref-12",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.23 (1).jpeg",
+      "observation": "Grid end card reading “FOLLOW FOR MORE outfit inspo”; no outfit inventory.",
+      "needsHumanReview": false,
+      "kind": "end card",
+      "collection": null,
+      "collectionBasis": null,
+      "exhibition": {
+        "use": "end card"
+      }
+    },
+    {
+      "referenceId": "ref-13",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.23 (2).jpeg",
+      "observation": "Titled mannequin board. Dark green contrast-trim polo, beige pleated trousers, black loafers and green-faced watch.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Minimal Essentials",
+      "collectionBasis": "printed heading",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Minimal Streetwear Fits",
+        "lookId": "minimal"
+      }
+    },
+    {
+      "referenceId": "ref-14",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.23.jpeg",
+      "observation": "White title card with forearm/tray. Text: “lounging outfits”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Lounging Outfits",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Lounging Outfits"
+      }
+    },
+    {
+      "referenceId": "ref-15",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.24 (1).jpeg",
+      "observation": "Titled mannequin board. Light-grey collared knit with vertical texture, dark wide-leg trousers, black loafers and silver watch.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Minimal Essentials",
+      "collectionBasis": "printed heading",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Minimal Streetwear Fits",
+        "lookId": "look-15"
+      }
+    },
+    {
+      "referenceId": "ref-16",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.24 (2).jpeg",
+      "observation": "Titled board. Dark brown/burgundy collared short-sleeve top, charcoal pleated trousers, black boots. Separate fragrance bottle.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Modern Streetwear",
+      "collectionBasis": "printed heading",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Minimal Streetwear Fits",
+        "lookId": "streetwear"
+      }
+    },
+    {
+      "referenceId": "ref-17",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.24.jpeg",
+      "observation": "Titled mannequin board. Navy polo, dark striped/pleated trousers, white sneakers and silver watch; separate bottle.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Minimal Essentials",
+      "collectionBasis": "printed heading",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Minimal Streetwear Fits",
+        "lookId": "look-17"
+      }
+    },
+    {
+      "referenceId": "ref-18",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.25 (1).jpeg",
+      "observation": "Grid title card reading “PLAIN OUTFIT FOR MEN”; black silhouette with hand near face.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Plain Outfit for Men",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Plain Outfits for Men"
+      }
+    },
+    {
+      "referenceId": "ref-19",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.25 (2).jpeg",
+      "observation": "Light-grey polo, dark blue baggy denim, black-and-white skate-style sneakers, silver watch and dark belt.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Polo Shirt × Baggy Jeans Fit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Polo Shirts × Baggy Jeans",
+        "lookId": "plain"
+      }
+    },
+    {
+      "referenceId": "ref-20",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.25.jpeg",
+      "observation": "Grid end card reading “FOLLOW FOR MORE outfit inspo” with showcase mark.",
+      "needsHumanReview": false,
+      "kind": "end card",
+      "collection": null,
+      "collectionBasis": null,
+      "exhibition": {
+        "use": "end card"
+      }
+    },
+    {
+      "referenceId": "ref-21",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.26 (1).jpeg",
+      "observation": "Navy graphic polo, dark wide jeans, black sneakers, watch, cross pendant and ornate belt.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Polo Shirt × Baggy Jeans Fit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Polo Shirts × Baggy Jeans",
+        "lookId": "look-21"
+      }
+    },
+    {
+      "referenceId": "ref-22",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.26 (2).jpeg",
+      "observation": "White contrast-collar graphic polo, faded dark baggy jeans, grey sneakers, glasses, watch and chain.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Polo Shirt × Baggy Jeans Fit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Polo Shirts × Baggy Jeans",
+        "lookId": "look-22"
+      }
+    },
+    {
+      "referenceId": "ref-23",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.26.jpeg",
+      "observation": "Yellow football jersey, dark baggy jeans, white sneakers and socks; illustrated bracelet and digital watch.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Polo Shirt × Baggy Jeans Fit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jersey Outfits",
+        "lookId": "look-23"
+      }
+    },
+    {
+      "referenceId": "ref-24",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.27 (1).jpeg",
+      "observation": "Grid cover with leaning grey-polo figure. Text: “POLO SHIRT X BAGGY JEANS FIT FOR MEN”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Polo Shirt × Baggy Jeans Fit for Men",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Polo Shirts × Baggy Jeans"
+      }
+    },
+    {
+      "referenceId": "ref-25",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.27 (2).jpeg",
+      "observation": "Charcoal knit over visible white hem, black wide trousers and dark dress shoes.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Clean Black Trousers Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Black Trousers Outfits",
+        "lookId": "look-25"
+      }
+    },
+    {
+      "referenceId": "ref-26",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.27 (3).jpeg",
+      "observation": "Black long-sleeve button-neck top, black wide dress trousers and black loafers.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Clean Black Trousers Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Black Trousers Outfits",
+        "lookId": "look-26"
+      }
+    },
+    {
+      "referenceId": "ref-27",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.27.jpeg",
+      "observation": "Dark crewneck knit and white hem, black wide trousers and white low-tops.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Clean Black Trousers Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Plain Outfits for Men",
+        "lookId": "look-27"
+      }
+    },
+    {
+      "referenceId": "ref-28",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.28 (1).jpeg",
+      "observation": "Oversized white tee, black wide dress trousers, white/black low-tops and wristwatch.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Clean Black Trousers Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Black Trousers Outfits",
+        "lookId": "black-trousers"
+      }
+    },
+    {
+      "referenceId": "ref-29",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.28.jpeg",
+      "observation": "Oversized black tee, black wide dress trousers and white/black low-tops.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Clean Black Trousers Outfits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Black Trousers Outfits",
+        "lookId": "look-29"
+      }
+    },
+    {
+      "referenceId": "ref-30",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.29 (1).jpeg",
+      "observation": "Flat-lay screenshot, striped navy polo, dark roomy denim, black loafers, cap, wallet and wrist accessories.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-30"
+      }
+    },
+    {
+      "referenceId": "ref-31",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.29 (2).jpeg",
+      "observation": "White football-style jersey with black/red/yellow chest stripes, black baggy denim and yellow/black low-tops.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jersey Outfits Pt. 3",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jersey Outfits",
+        "lookId": "look-31"
+      }
+    },
+    {
+      "referenceId": "ref-32",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.29.jpeg",
+      "observation": "White title card with forearm/tray. Text: “clean black trousers outfits”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Clean Black Trousers Outfits",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Clean Black Trousers Outfits"
+      }
+    },
+    {
+      "referenceId": "ref-33",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.30 (1).jpeg",
+      "observation": "Flat-lay screenshot. Black graphic tee, washed grey baggy pants, green-striped sneakers, cap and jewellery. Interface obscures some pieces.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits",
+        "lookId": "look-33"
+      }
+    },
+    {
+      "referenceId": "ref-34",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.30 (2).jpeg",
+      "observation": "Red football jersey, blue jorts and red sneakers; crossbody strap, pendant and hanging key detail.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jersey Outfits Pt. 3",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jersey Outfits",
+        "lookId": "look-34"
+      }
+    },
+    {
+      "referenceId": "ref-35",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.30.jpeg",
+      "observation": "White football jersey with red front stripe, light-wash baggy jeans and white low-tops.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jersey Outfits Pt. 3",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jersey Outfits",
+        "lookId": "look-35"
+      }
+    },
+    {
+      "referenceId": "ref-36",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.31 (1).jpeg",
+      "observation": "Cobalt blue football jersey with white collar, pale blue baggy jeans and blue/white low-tops.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jersey Outfits Pt. 3",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jersey Outfits",
+        "lookId": "jersey"
+      }
+    },
+    {
+      "referenceId": "ref-37",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.31 (2).jpeg",
+      "observation": "White title card with forearm/tray. Text: “jersey outfits pt. 3”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Jersey Outfits Pt. 3",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Jersey Outfits"
+      }
+    },
+    {
+      "referenceId": "ref-38",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.31.jpeg",
+      "observation": "White patterned football jersey with red/blue accents, loose black trousers and white low-tops.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jersey Outfits Pt. 3",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jersey Outfits",
+        "lookId": "jersey-white"
+      }
+    },
+    {
+      "referenceId": "ref-39",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.32 (1).jpeg",
+      "observation": "Screenshot of white tee, washed-grey wide jeans and black/white sneakers, with glasses, watch, cap and wallet.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits",
+        "lookId": "look-39"
+      }
+    },
+    {
+      "referenceId": "ref-40",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.32 (2).jpeg",
+      "observation": "Grid end card reading “FOLLOW FOR MORE outfit inspo”.",
+      "needsHumanReview": false,
+      "kind": "end card",
+      "collection": null,
+      "collectionBasis": null,
+      "exhibition": {
+        "use": "end card"
+      }
+    },
+    {
+      "referenceId": "ref-41",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.32.jpeg",
+      "observation": "Flat-lay screenshot. Burgundy cropped button shirt, roomy black jeans, two-tone dark loafers, glasses, watch, wallet and jewellery.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits",
+        "lookId": "look-41"
+      }
+    },
+    {
+      "referenceId": "ref-42",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.33 (1).jpeg",
+      "observation": "Flat-lay screenshot. Boxy black hoodie, light-wash wide denim and white sneakers, with glasses and jewellery.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits",
+        "lookId": "look-42"
+      }
+    },
+    {
+      "referenceId": "ref-43",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.33 (2).jpeg",
+      "observation": "Tilted mannequin, grey/brown plaid overshirt with pale inner layer, charcoal denim Bermuda shorts, white/black sneakers, watch and key hardware.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-43"
+      }
+    },
+    {
+      "referenceId": "ref-44",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.33.jpeg",
+      "observation": "Phone screenshot of silhouetted server/tray. Text: “CLEAN OUTFITS”; no piece callouts.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Clean Outfits"
+      }
+    },
+    {
+      "referenceId": "ref-45",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.34 (1).jpeg",
+      "observation": "Black tank, dark denim jorts, dark stripe sneakers, and illustrated watch, necklace and key hardware.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-45"
+      }
+    },
+    {
+      "referenceId": "ref-46",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.34 (2).jpeg",
+      "observation": "Grid title card with leaning silhouette. Text: “JORTS OUTFIT FOR MEN”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Jorts Outfits"
+      }
+    },
+    {
+      "referenceId": "ref-47",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.34.jpeg",
+      "observation": "Pale khaki/grey tee, blue denim Bermuda jorts and tan work-style boots. Small watch and key hardware separately pictured.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "jorts"
+      }
+    },
+    {
+      "referenceId": "ref-48",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.35 (1).jpeg",
+      "observation": "White vintage-print tee, light-blue denim jorts, white/black sneakers and small wrist/key accessories.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-48"
+      }
+    },
+    {
+      "referenceId": "ref-49",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.35.jpeg",
+      "observation": "Yellow/green football jersey, blue denim jorts and yellow/dark sneakers. Key and watch details shown.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-49"
+      }
+    },
+    {
+      "referenceId": "ref-50",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.36 (1).jpeg",
+      "observation": "White graphic tee, light-blue denim jorts and yellow retro low-tops; small watch shown.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-50"
+      }
+    },
+    {
+      "referenceId": "ref-51",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.36 (2).jpeg",
+      "observation": "Red racing-style jersey, blue denim jorts and black stripe sneakers; small necklace and watch shown.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-51"
+      }
+    },
+    {
+      "referenceId": "ref-52",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.36.jpeg",
+      "observation": "Grid end card reading “FOLLOW FOR MORE outfit inspo”.",
+      "needsHumanReview": false,
+      "kind": "end card",
+      "collection": null,
+      "collectionBasis": null,
+      "exhibition": {
+        "use": "end card"
+      }
+    },
+    {
+      "referenceId": "ref-53",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.37 (1).jpeg",
+      "observation": "White graphic tee, grey denim Bermuda jorts, white/black sneakers and illustrated watch.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-53"
+      }
+    },
+    {
+      "referenceId": "ref-54",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.37 (2).jpeg",
+      "observation": "Blue graphic boxy tee, blue denim Bermuda jorts, black stripe sneakers and illustrated watch/necklace.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-54"
+      }
+    },
+    {
+      "referenceId": "ref-55",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.37.jpeg",
+      "observation": "Black/grey plaid boxy polo, black denim Bermuda jorts and tan work-style boots; watch shown.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Jorts Outfits",
+        "lookId": "look-55"
+      }
+    },
+    {
+      "referenceId": "ref-56",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.38 (1).jpeg",
+      "observation": "Flat lay of navy striped cropped polo, vintage-wash wide jeans and navy low sneakers, with glasses, jewellery and belt.",
+      "needsHumanReview": true,
+      "kind": "flat lay",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-56"
+      }
+    },
+    {
+      "referenceId": "ref-57",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.38 (2).jpeg",
+      "observation": "Grid cover with arms-out silhouette. Text: “JORTS OUTFIT”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Jorts Outfit for Men",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Jorts Outfits"
+      }
+    },
+    {
+      "referenceId": "ref-58",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.38.jpeg",
+      "observation": "White cropped tee, dark-brown wide pleated trousers and brown loafers, with glasses, jewellery, watch and belt.",
+      "needsHumanReview": true,
+      "kind": "flat lay",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-58"
+      }
+    },
+    {
+      "referenceId": "ref-59",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.39 (1).jpeg",
+      "observation": "White ringer tee with black neck/cuffs, charcoal striped pleated trousers and dark loafers; glasses, watch, jewellery and belt.",
+      "needsHumanReview": true,
+      "kind": "flat lay",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-59"
+      }
+    },
+    {
+      "referenceId": "ref-60",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.39 (2).jpeg",
+      "observation": "Grey short-sleeve button-neck top, charcoal denim and dark loafers; glasses, watch, jewellery and belt.",
+      "needsHumanReview": true,
+      "kind": "flat lay",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-60"
+      }
+    },
+    {
+      "referenceId": "ref-61",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.39 (3).jpeg",
+      "observation": "Screenshot with grey overshirt and sweatshirt, grey wide trousers and white sneakers; cap, headphones and bag visible.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits",
+        "lookId": "look-61"
+      }
+    },
+    {
+      "referenceId": "ref-62",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.39.jpeg",
+      "observation": "White tee with green raglan sleeves, light-blue wide jeans and black loafers; glasses, watch, jewellery and belt.",
+      "needsHumanReview": true,
+      "kind": "flat lay",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-62"
+      }
+    },
+    {
+      "referenceId": "ref-63",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.40 (1).jpeg",
+      "observation": "White title card with kneeling silhouette. Text: “clean outfits for men”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Clean Outfits for Men"
+      }
+    },
+    {
+      "referenceId": "ref-64",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.40 (2).jpeg",
+      "observation": "Screenshot with black crewneck over visible white button shirt, dark relaxed jeans and white sneakers; cap and headphones.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits for Men",
+        "lookId": "look-64"
+      }
+    },
+    {
+      "referenceId": "ref-65",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.40.jpeg",
+      "observation": "Screenshot of light utility vest, light tee, stone cargo shorts, white socks and off-white sneakers. Sunglasses and metal accessories shown.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits for Men",
+        "lookId": "look-65"
+      }
+    },
+    {
+      "referenceId": "ref-66",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.41 (1).jpeg",
+      "observation": "Screenshot of white sleeveless top, brown wide trousers and white sneakers; tote, sunglasses and silver-toned jewellery shown.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits for Men",
+        "lookId": "look-66"
+      }
+    },
+    {
+      "referenceId": "ref-67",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.41 (2).jpeg",
+      "observation": "Screenshot of dark numbered jersey and light-grey sweatpants with dark sneakers; visible sunglasses and silver-tone accessories.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Sweatpants Fits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Sweatpants Fits",
+        "lookId": "look-67"
+      }
+    },
+    {
+      "referenceId": "ref-68",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.41.jpeg",
+      "observation": "Screenshot of oversized black tee and black shorts, white socks and white/green sneakers; beanie, glasses and watch shown.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits",
+        "lookId": "look-68"
+      }
+    },
+    {
+      "referenceId": "ref-69",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.42 (1).jpeg",
+      "observation": "Screenshot of oversized white tee, grey wide shorts, white socks and white shoes, with beanie, sunglasses, watch.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Clean Outfits for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Clean Outfits",
+        "lookId": "look-69"
+      }
+    },
+    {
+      "referenceId": "ref-70",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.42 (2).jpeg",
+      "observation": "Screenshot of white ribbed tank, light-grey wide sweatpants and black/white low-tops; cream tote and silver-tone jewellery pictured.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Sweatpants Fits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Sweatpants Fits",
+        "lookId": "sweats"
+      }
+    },
+    {
+      "referenceId": "ref-71",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.42.jpeg",
+      "observation": "Screenshot of white tank, grey sweatpants and tan boots; black cap, sunglasses, crossbody bag and jewellery.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Sweatpants Fits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Sweatpants Fits",
+        "lookId": "look-71"
+      }
+    },
+    {
+      "referenceId": "ref-72",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.43 (1).jpeg",
+      "observation": "Screenshot of white/red piped top, light-grey sweatpants and white chunky sneakers; white cap and jewellery. Share overlay obscures left.",
+      "needsHumanReview": true,
+      "kind": "outfit screenshot",
+      "collection": "Sweatpants Fits",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Sweatpants Fits",
+        "lookId": "look-72"
+      }
+    },
+    {
+      "referenceId": "ref-73",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.43 (2).jpeg",
+      "observation": "Paper-texture screenshot title reading “SWEATPANTS FITS”; no garment breakdown.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Sweatpants Fits",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Sweatpants Fits"
+      }
+    },
+    {
+      "referenceId": "ref-74",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.43 (3).jpeg",
+      "observation": "Grid end card reading “FOLLOW FOR MORE outfit inspo” with showcase mark.",
+      "needsHumanReview": false,
+      "kind": "end card",
+      "collection": null,
+      "collectionBasis": null,
+      "exhibition": {
+        "use": "end card"
+      }
+    },
+    {
+      "referenceId": "ref-75",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.43.jpeg",
+      "observation": "Second screenshot of artwork in Ref 72, with white/red piped top, grey sweatpants, white sneakers, cap and jewellery and without share overlay.",
+      "needsHumanReview": true,
+      "kind": "duplicate screenshot",
+      "collection": "Sweatpants Fits",
+      "collectionBasis": "editorial grouping",
+      "duplicateOf": "ref-72",
+      "exhibition": {
+        "use": "duplicate view of the same outfit",
+        "collection": "Sweatpants Fits",
+        "lookId": "look-72"
+      }
+    },
+    {
+      "referenceId": "ref-76",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.44 (1).jpeg",
+      "observation": "Brown open-collar shirt, white wide trousers and brown casual shoes. Necklace, bracelet and dark wristwatch shown.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "casual"
+      }
+    },
+    {
+      "referenceId": "ref-77",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.44 (2).jpeg",
+      "observation": "Black polo with contrast collar, washed black baggy denim and dark stripe sneakers. Watch, chain and belt shown.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-77"
+      }
+    },
+    {
+      "referenceId": "ref-78",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.44.jpeg",
+      "observation": "Black open-collar shirt, black baggy wide-leg jeans and black/white sneakers. Glasses, watch and belt illustrated.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-78"
+      }
+    },
+    {
+      "referenceId": "ref-79",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.45 (1).jpeg",
+      "observation": "Grid title card with backward-leaning silhouette. Text: “CASUAL OUTFIT FOR MEN”.",
+      "needsHumanReview": false,
+      "kind": "title card",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "title card",
+      "exhibition": {
+        "use": "collection heading",
+        "collection": "Casual Outfits for Men"
+      }
+    },
+    {
+      "referenceId": "ref-80",
+      "sourcePath": "/reference-fits/WhatsApp Image 2026-11-19 at 22.22.45.jpeg",
+      "observation": "Black open-collar shirt, light blue baggy jeans and light stripe sneakers. Necklace and watch illustrated.",
+      "needsHumanReview": true,
+      "kind": "outfit board",
+      "collection": "Casual Outfit for Men",
+      "collectionBasis": "editorial grouping",
+      "exhibition": {
+        "use": "selectable outfit",
+        "collection": "Casual Outfits for Men",
+        "lookId": "look-80"
+      }
+    }
+  ]
+}

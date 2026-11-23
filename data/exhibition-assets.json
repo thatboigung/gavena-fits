@@ -1,0 +1,4714 @@
+[
+  {
+    "look": "casual",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-76"
+    ],
+    "destination": "/exhibition/casual/model.webp",
+    "sourceRender": "exec-1f718889-5d19-4511-b1b9-37bc9611f69c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "casual",
+    "itemId": "casual-top",
+    "sourceReferences": [
+      "ref-76"
+    ],
+    "destination": "/exhibition/casual/top.webp",
+    "sourceRender": "exec-1f718889-5d19-4511-b1b9-37bc9611f69c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "casual",
+    "itemId": "casual-bottom",
+    "sourceReferences": [
+      "ref-76"
+    ],
+    "destination": "/exhibition/casual/bottom.webp",
+    "sourceRender": "exec-1f718889-5d19-4511-b1b9-37bc9611f69c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "casual",
+    "itemId": "casual-shoes",
+    "sourceReferences": [
+      "ref-76"
+    ],
+    "destination": "/exhibition/casual/shoes.webp",
+    "sourceRender": "exec-1f718889-5d19-4511-b1b9-37bc9611f69c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "casual",
+    "itemId": "casual-piece-4",
+    "sourceReferences": [
+      "ref-76"
+    ],
+    "destination": "/exhibition/items/chain-fine.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "casual",
+    "itemId": "casual-piece-5",
+    "sourceReferences": [
+      "ref-76"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "casual",
+    "itemId": "casual-piece-6",
+    "sourceReferences": [
+      "ref-76"
+    ],
+    "destination": "/exhibition/items/watch-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-77",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-77"
+    ],
+    "destination": "/exhibition/look-77/model.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-77",
+    "itemId": "look-77-top",
+    "sourceReferences": [
+      "ref-77"
+    ],
+    "destination": "/exhibition/look-77/top.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-77",
+    "itemId": "look-77-bottom",
+    "sourceReferences": [
+      "ref-77"
+    ],
+    "destination": "/exhibition/look-77/bottom.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-77",
+    "itemId": "look-77-shoes",
+    "sourceReferences": [
+      "ref-77"
+    ],
+    "destination": "/exhibition/look-77/shoes.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-77",
+    "itemId": "look-77-piece-4",
+    "sourceReferences": [
+      "ref-77"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-77",
+    "itemId": "look-77-piece-5",
+    "sourceReferences": [
+      "ref-77"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-77",
+    "itemId": "look-77-piece-6",
+    "sourceReferences": [
+      "ref-77"
+    ],
+    "destination": "/exhibition/items/belt-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-78",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-78"
+    ],
+    "destination": "/exhibition/look-78/model.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-78",
+    "itemId": "look-78-top",
+    "sourceReferences": [
+      "ref-78"
+    ],
+    "destination": "/exhibition/look-78/top.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-78",
+    "itemId": "look-78-bottom",
+    "sourceReferences": [
+      "ref-78"
+    ],
+    "destination": "/exhibition/look-78/bottom.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-78",
+    "itemId": "look-78-shoes",
+    "sourceReferences": [
+      "ref-78"
+    ],
+    "destination": "/exhibition/look-78/shoes.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-78",
+    "itemId": "look-78-piece-4",
+    "sourceReferences": [
+      "ref-78"
+    ],
+    "destination": "/exhibition/items/glasses-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-78",
+    "itemId": "look-78-piece-5",
+    "sourceReferences": [
+      "ref-78"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-78",
+    "itemId": "look-78-piece-6",
+    "sourceReferences": [
+      "ref-78"
+    ],
+    "destination": "/exhibition/items/belt-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-80",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-80"
+    ],
+    "destination": "/exhibition/look-80/model.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-80",
+    "itemId": "look-80-top",
+    "sourceReferences": [
+      "ref-80"
+    ],
+    "destination": "/exhibition/look-80/top.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-80",
+    "itemId": "look-80-bottom",
+    "sourceReferences": [
+      "ref-80"
+    ],
+    "destination": "/exhibition/look-80/bottom.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-80",
+    "itemId": "look-80-shoes",
+    "sourceReferences": [
+      "ref-80"
+    ],
+    "destination": "/exhibition/look-80/shoes.webp",
+    "sourceRender": "exec-85bc6508-712f-481a-94e0-6b4e5a60458d.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-80",
+    "itemId": "look-80-piece-4",
+    "sourceReferences": [
+      "ref-80"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-80",
+    "itemId": "look-80-piece-5",
+    "sourceReferences": [
+      "ref-80"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-30",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-30"
+    ],
+    "destination": "/exhibition/look-30/model.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-30",
+    "itemId": "look-30-top",
+    "sourceReferences": [
+      "ref-30"
+    ],
+    "destination": "/exhibition/look-30/top.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-30",
+    "itemId": "look-30-bottom",
+    "sourceReferences": [
+      "ref-30"
+    ],
+    "destination": "/exhibition/look-30/bottom.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-30",
+    "itemId": "look-30-shoes",
+    "sourceReferences": [
+      "ref-30"
+    ],
+    "destination": "/exhibition/look-30/shoes.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-30",
+    "itemId": "look-30-piece-4",
+    "sourceReferences": [
+      "ref-30"
+    ],
+    "destination": "/exhibition/items/cap-navy.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-30",
+    "itemId": "look-30-piece-5",
+    "sourceReferences": [
+      "ref-30"
+    ],
+    "destination": "/exhibition/items/wallet-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-30",
+    "itemId": "look-30-piece-6",
+    "sourceReferences": [
+      "ref-30"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-30",
+    "itemId": "look-30-piece-7",
+    "sourceReferences": [
+      "ref-30"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-56",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-56"
+    ],
+    "destination": "/exhibition/look-56/model.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-56",
+    "itemId": "look-56-top",
+    "sourceReferences": [
+      "ref-56"
+    ],
+    "destination": "/exhibition/look-56/top.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-56",
+    "itemId": "look-56-bottom",
+    "sourceReferences": [
+      "ref-56"
+    ],
+    "destination": "/exhibition/look-56/bottom.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-56",
+    "itemId": "look-56-shoes",
+    "sourceReferences": [
+      "ref-56"
+    ],
+    "destination": "/exhibition/look-56/shoes.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-56",
+    "itemId": "look-56-piece-4",
+    "sourceReferences": [
+      "ref-56"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-56",
+    "itemId": "look-56-piece-5",
+    "sourceReferences": [
+      "ref-56"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-56",
+    "itemId": "look-56-piece-6",
+    "sourceReferences": [
+      "ref-56"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-56",
+    "itemId": "look-56-piece-7",
+    "sourceReferences": [
+      "ref-56"
+    ],
+    "destination": "/exhibition/items/belt-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-58",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-58"
+    ],
+    "destination": "/exhibition/look-58/model.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-58",
+    "itemId": "look-58-top",
+    "sourceReferences": [
+      "ref-58"
+    ],
+    "destination": "/exhibition/look-58/top.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-58",
+    "itemId": "look-58-bottom",
+    "sourceReferences": [
+      "ref-58"
+    ],
+    "destination": "/exhibition/look-58/bottom.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-58",
+    "itemId": "look-58-shoes",
+    "sourceReferences": [
+      "ref-58"
+    ],
+    "destination": "/exhibition/look-58/shoes.webp",
+    "sourceRender": "exec-63c1a5b4-b0af-4fdf-916d-1f9fa7c566c9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-58",
+    "itemId": "look-58-piece-4",
+    "sourceReferences": [
+      "ref-58"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-58",
+    "itemId": "look-58-piece-5",
+    "sourceReferences": [
+      "ref-58"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-58",
+    "itemId": "look-58-piece-6",
+    "sourceReferences": [
+      "ref-58"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-58",
+    "itemId": "look-58-piece-7",
+    "sourceReferences": [
+      "ref-58"
+    ],
+    "destination": "/exhibition/items/belt-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-59",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-59"
+    ],
+    "destination": "/exhibition/look-59/model.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-59",
+    "itemId": "look-59-top",
+    "sourceReferences": [
+      "ref-59"
+    ],
+    "destination": "/exhibition/look-59/top.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-59",
+    "itemId": "look-59-bottom",
+    "sourceReferences": [
+      "ref-59"
+    ],
+    "destination": "/exhibition/look-59/bottom.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-59",
+    "itemId": "look-59-shoes",
+    "sourceReferences": [
+      "ref-59"
+    ],
+    "destination": "/exhibition/look-59/shoes.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-59",
+    "itemId": "look-59-piece-4",
+    "sourceReferences": [
+      "ref-59"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-59",
+    "itemId": "look-59-piece-5",
+    "sourceReferences": [
+      "ref-59"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-59",
+    "itemId": "look-59-piece-6",
+    "sourceReferences": [
+      "ref-59"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-59",
+    "itemId": "look-59-piece-7",
+    "sourceReferences": [
+      "ref-59"
+    ],
+    "destination": "/exhibition/items/belt-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-60",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-60"
+    ],
+    "destination": "/exhibition/look-60/model.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-60",
+    "itemId": "look-60-top",
+    "sourceReferences": [
+      "ref-60"
+    ],
+    "destination": "/exhibition/look-60/top.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-60",
+    "itemId": "look-60-bottom",
+    "sourceReferences": [
+      "ref-60"
+    ],
+    "destination": "/exhibition/look-60/bottom.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-60",
+    "itemId": "look-60-shoes",
+    "sourceReferences": [
+      "ref-60"
+    ],
+    "destination": "/exhibition/look-60/shoes.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-60",
+    "itemId": "look-60-piece-4",
+    "sourceReferences": [
+      "ref-60"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-60",
+    "itemId": "look-60-piece-5",
+    "sourceReferences": [
+      "ref-60"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-60",
+    "itemId": "look-60-piece-6",
+    "sourceReferences": [
+      "ref-60"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-60",
+    "itemId": "look-60-piece-7",
+    "sourceReferences": [
+      "ref-60"
+    ],
+    "destination": "/exhibition/items/belt-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-62",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-62"
+    ],
+    "destination": "/exhibition/look-62/model.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-62",
+    "itemId": "look-62-top",
+    "sourceReferences": [
+      "ref-62"
+    ],
+    "destination": "/exhibition/look-62/top.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-62",
+    "itemId": "look-62-bottom",
+    "sourceReferences": [
+      "ref-62"
+    ],
+    "destination": "/exhibition/look-62/bottom.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-62",
+    "itemId": "look-62-shoes",
+    "sourceReferences": [
+      "ref-62"
+    ],
+    "destination": "/exhibition/look-62/shoes.webp",
+    "sourceRender": "exec-b5216a43-9609-439f-a5bd-0ca70bd5f7d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-62",
+    "itemId": "look-62-piece-4",
+    "sourceReferences": [
+      "ref-62"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-62",
+    "itemId": "look-62-piece-5",
+    "sourceReferences": [
+      "ref-62"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-62",
+    "itemId": "look-62-piece-6",
+    "sourceReferences": [
+      "ref-62"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-62",
+    "itemId": "look-62-piece-7",
+    "sourceReferences": [
+      "ref-62"
+    ],
+    "destination": "/exhibition/items/belt-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "sweats",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-70"
+    ],
+    "destination": "/exhibition/sweats/model.webp",
+    "sourceRender": "exec-b48e4801-2f36-4b7e-b7ea-022a90f1d721.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "sweats",
+    "itemId": "sweats-top",
+    "sourceReferences": [
+      "ref-70"
+    ],
+    "destination": "/exhibition/sweats/top.webp",
+    "sourceRender": "exec-b48e4801-2f36-4b7e-b7ea-022a90f1d721.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "sweats",
+    "itemId": "sweats-bottom",
+    "sourceReferences": [
+      "ref-70"
+    ],
+    "destination": "/exhibition/sweats/bottom.webp",
+    "sourceRender": "exec-b48e4801-2f36-4b7e-b7ea-022a90f1d721.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "sweats",
+    "itemId": "sweats-shoes",
+    "sourceReferences": [
+      "ref-70"
+    ],
+    "destination": "/exhibition/sweats/shoes.webp",
+    "sourceRender": "exec-b48e4801-2f36-4b7e-b7ea-022a90f1d721.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "sweats",
+    "itemId": "sweats-piece-4",
+    "sourceReferences": [
+      "ref-70"
+    ],
+    "destination": "/exhibition/items/tote-cream.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "sweats",
+    "itemId": "sweats-piece-5",
+    "sourceReferences": [
+      "ref-70"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "sweats",
+    "itemId": "sweats-piece-6",
+    "sourceReferences": [
+      "ref-70"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "sweats",
+    "itemId": "sweats-piece-7",
+    "sourceReferences": [
+      "ref-70"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-67",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-67"
+    ],
+    "destination": "/exhibition/look-67/model.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-67",
+    "itemId": "look-67-top",
+    "sourceReferences": [
+      "ref-67"
+    ],
+    "destination": "/exhibition/look-67/top.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-67",
+    "itemId": "look-67-bottom",
+    "sourceReferences": [
+      "ref-67"
+    ],
+    "destination": "/exhibition/look-67/bottom.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-67",
+    "itemId": "look-67-shoes",
+    "sourceReferences": [
+      "ref-67"
+    ],
+    "destination": "/exhibition/look-67/shoes.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-67",
+    "itemId": "look-67-piece-4",
+    "sourceReferences": [
+      "ref-67"
+    ],
+    "destination": "/exhibition/items/sunglasses-black.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-67",
+    "itemId": "look-67-piece-5",
+    "sourceReferences": [
+      "ref-67"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-67",
+    "itemId": "look-67-piece-6",
+    "sourceReferences": [
+      "ref-67"
+    ],
+    "destination": "/exhibition/items/chain-layered.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-67",
+    "itemId": "look-67-piece-7",
+    "sourceReferences": [
+      "ref-67"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/look-71/model.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-top",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/look-71/top.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-bottom",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/look-71/bottom.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-shoes",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/look-71/shoes.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-piece-4",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/items/cap-black.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-piece-5",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/items/sunglasses-black.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-piece-6",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/items/crossbody-black.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-piece-7",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-piece-8",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-71",
+    "itemId": "look-71-piece-9",
+    "sourceReferences": [
+      "ref-71"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-72",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-72",
+      "ref-75"
+    ],
+    "destination": "/exhibition/look-72/model.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-72",
+    "itemId": "look-72-top",
+    "sourceReferences": [
+      "ref-72",
+      "ref-75"
+    ],
+    "destination": "/exhibition/look-72/top.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-72",
+    "itemId": "look-72-bottom",
+    "sourceReferences": [
+      "ref-72",
+      "ref-75"
+    ],
+    "destination": "/exhibition/look-72/bottom.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-72",
+    "itemId": "look-72-shoes",
+    "sourceReferences": [
+      "ref-72",
+      "ref-75"
+    ],
+    "destination": "/exhibition/look-72/shoes.webp",
+    "sourceRender": "exec-c321e4db-1f5d-4270-9dbb-0fda615754f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-72",
+    "itemId": "look-72-piece-4",
+    "sourceReferences": [
+      "ref-72",
+      "ref-75"
+    ],
+    "destination": "/exhibition/items/cap-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-72",
+    "itemId": "look-72-piece-5",
+    "sourceReferences": [
+      "ref-72",
+      "ref-75"
+    ],
+    "destination": "/exhibition/items/chain-layered.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-72",
+    "itemId": "look-72-piece-6",
+    "sourceReferences": [
+      "ref-72",
+      "ref-75"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-72",
+    "itemId": "look-72-piece-7",
+    "sourceReferences": [
+      "ref-72",
+      "ref-75"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "minimal",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-13"
+    ],
+    "destination": "/exhibition/minimal/model.webp",
+    "sourceRender": "exec-0952dee2-b062-453c-9e47-c0fe3ca487ac.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "minimal",
+    "itemId": "minimal-top",
+    "sourceReferences": [
+      "ref-13"
+    ],
+    "destination": "/exhibition/minimal/top.webp",
+    "sourceRender": "exec-0952dee2-b062-453c-9e47-c0fe3ca487ac.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "minimal",
+    "itemId": "minimal-bottom",
+    "sourceReferences": [
+      "ref-13"
+    ],
+    "destination": "/exhibition/minimal/bottom.webp",
+    "sourceRender": "exec-0952dee2-b062-453c-9e47-c0fe3ca487ac.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "minimal",
+    "itemId": "minimal-shoes",
+    "sourceReferences": [
+      "ref-13"
+    ],
+    "destination": "/exhibition/minimal/shoes.webp",
+    "sourceRender": "exec-0952dee2-b062-453c-9e47-c0fe3ca487ac.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "minimal",
+    "itemId": "minimal-piece-4",
+    "sourceReferences": [
+      "ref-13"
+    ],
+    "destination": "/exhibition/items/watch-forest.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-15",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-15"
+    ],
+    "destination": "/exhibition/look-15/model.webp",
+    "sourceRender": "exec-4532b26f-b671-4aa7-b2c8-b135b5abb52f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-15",
+    "itemId": "look-15-top",
+    "sourceReferences": [
+      "ref-15"
+    ],
+    "destination": "/exhibition/look-15/top.webp",
+    "sourceRender": "exec-4532b26f-b671-4aa7-b2c8-b135b5abb52f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-15",
+    "itemId": "look-15-bottom",
+    "sourceReferences": [
+      "ref-15"
+    ],
+    "destination": "/exhibition/look-15/bottom.webp",
+    "sourceRender": "exec-4532b26f-b671-4aa7-b2c8-b135b5abb52f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-15",
+    "itemId": "look-15-shoes",
+    "sourceReferences": [
+      "ref-15"
+    ],
+    "destination": "/exhibition/look-15/shoes.webp",
+    "sourceRender": "exec-4532b26f-b671-4aa7-b2c8-b135b5abb52f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-15",
+    "itemId": "look-15-piece-4",
+    "sourceReferences": [
+      "ref-15"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "streetwear",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-16"
+    ],
+    "destination": "/exhibition/streetwear/model.webp",
+    "sourceRender": "exec-c22e024e-1270-43ce-ae24-7114c1c7720f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "streetwear",
+    "itemId": "streetwear-top",
+    "sourceReferences": [
+      "ref-16"
+    ],
+    "destination": "/exhibition/streetwear/top.webp",
+    "sourceRender": "exec-c22e024e-1270-43ce-ae24-7114c1c7720f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "streetwear",
+    "itemId": "streetwear-bottom",
+    "sourceReferences": [
+      "ref-16"
+    ],
+    "destination": "/exhibition/streetwear/bottom.webp",
+    "sourceRender": "exec-c22e024e-1270-43ce-ae24-7114c1c7720f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "streetwear",
+    "itemId": "streetwear-shoes",
+    "sourceReferences": [
+      "ref-16"
+    ],
+    "destination": "/exhibition/streetwear/shoes.webp",
+    "sourceRender": "exec-c22e024e-1270-43ce-ae24-7114c1c7720f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-17",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-17"
+    ],
+    "destination": "/exhibition/look-17/model.webp",
+    "sourceRender": "exec-f3cccd62-2525-4fae-ace6-ca371b9f67a4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-17",
+    "itemId": "look-17-top",
+    "sourceReferences": [
+      "ref-17"
+    ],
+    "destination": "/exhibition/look-17/top.webp",
+    "sourceRender": "exec-f3cccd62-2525-4fae-ace6-ca371b9f67a4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-17",
+    "itemId": "look-17-bottom",
+    "sourceReferences": [
+      "ref-17"
+    ],
+    "destination": "/exhibition/look-17/bottom.webp",
+    "sourceRender": "exec-f3cccd62-2525-4fae-ace6-ca371b9f67a4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-17",
+    "itemId": "look-17-shoes",
+    "sourceReferences": [
+      "ref-17"
+    ],
+    "destination": "/exhibition/look-17/shoes.webp",
+    "sourceRender": "exec-f3cccd62-2525-4fae-ace6-ca371b9f67a4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-17",
+    "itemId": "look-17-piece-4",
+    "sourceReferences": [
+      "ref-17"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "clean",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-01"
+    ],
+    "destination": "/exhibition/clean/model.webp",
+    "sourceRender": "exec-1c67238d-2dd2-4299-9fd1-cdd98500f0fd.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "clean",
+    "itemId": "clean-top",
+    "sourceReferences": [
+      "ref-01"
+    ],
+    "destination": "/exhibition/clean/top.webp",
+    "sourceRender": "exec-1c67238d-2dd2-4299-9fd1-cdd98500f0fd.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "clean",
+    "itemId": "clean-bottom",
+    "sourceReferences": [
+      "ref-01"
+    ],
+    "destination": "/exhibition/clean/bottom.webp",
+    "sourceRender": "exec-1c67238d-2dd2-4299-9fd1-cdd98500f0fd.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "clean",
+    "itemId": "clean-shoes",
+    "sourceReferences": [
+      "ref-01"
+    ],
+    "destination": "/exhibition/clean/shoes.webp",
+    "sourceRender": "exec-1c67238d-2dd2-4299-9fd1-cdd98500f0fd.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "clean",
+    "itemId": "clean-piece-4",
+    "sourceReferences": [
+      "ref-01"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-4",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-04"
+    ],
+    "destination": "/exhibition/look-4/model.webp",
+    "sourceRender": "exec-df8e887e-88e2-4012-82f3-ead0677457a6.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-4",
+    "itemId": "look-4-top",
+    "sourceReferences": [
+      "ref-04"
+    ],
+    "destination": "/exhibition/look-4/top.webp",
+    "sourceRender": "exec-df8e887e-88e2-4012-82f3-ead0677457a6.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-4",
+    "itemId": "look-4-piece-2",
+    "sourceReferences": [
+      "ref-04"
+    ],
+    "destination": "/exhibition/items/tee-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-4",
+    "itemId": "look-4-bottom",
+    "sourceReferences": [
+      "ref-04"
+    ],
+    "destination": "/exhibition/look-4/bottom.webp",
+    "sourceRender": "exec-df8e887e-88e2-4012-82f3-ead0677457a6.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-4",
+    "itemId": "look-4-shoes",
+    "sourceReferences": [
+      "ref-04"
+    ],
+    "destination": "/exhibition/look-4/shoes.webp",
+    "sourceRender": "exec-df8e887e-88e2-4012-82f3-ead0677457a6.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-64",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-64"
+    ],
+    "destination": "/exhibition/look-64/model.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-64",
+    "itemId": "look-64-top",
+    "sourceReferences": [
+      "ref-64"
+    ],
+    "destination": "/exhibition/look-64/top.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-64",
+    "itemId": "look-64-piece-2",
+    "sourceReferences": [
+      "ref-64"
+    ],
+    "destination": "/exhibition/items/longshirt-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-64",
+    "itemId": "look-64-bottom",
+    "sourceReferences": [
+      "ref-64"
+    ],
+    "destination": "/exhibition/look-64/bottom.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-64",
+    "itemId": "look-64-shoes",
+    "sourceReferences": [
+      "ref-64"
+    ],
+    "destination": "/exhibition/look-64/shoes.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-64",
+    "itemId": "look-64-piece-5",
+    "sourceReferences": [
+      "ref-64"
+    ],
+    "destination": "/exhibition/items/cap-black.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-64",
+    "itemId": "look-64-piece-6",
+    "sourceReferences": [
+      "ref-64"
+    ],
+    "destination": "/exhibition/items/headphones-silver.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/look-65/model.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-top",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/look-65/top.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-piece-2",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/items/tee-ivory.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-bottom",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/look-65/bottom.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-piece-4",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/items/socks-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-shoes",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/look-65/shoes.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-piece-6",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/items/sunglasses-black.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-piece-7",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-piece-8",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-65",
+    "itemId": "look-65-piece-9",
+    "sourceReferences": [
+      "ref-65"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/look-66/model.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": "look-66-top",
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/look-66/top.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": "look-66-bottom",
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/look-66/bottom.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": "look-66-shoes",
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/look-66/shoes.webp",
+    "sourceRender": "exec-818052b2-7a80-4f45-a4f0-815e7db75fe2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": "look-66-piece-4",
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/items/tote-brown.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": "look-66-piece-5",
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/items/sunglasses-black.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": "look-66-piece-6",
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": "look-66-piece-7",
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-66",
+    "itemId": "look-66-piece-8",
+    "sourceReferences": [
+      "ref-66"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "jorts",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-47"
+    ],
+    "destination": "/exhibition/jorts/model.webp",
+    "sourceRender": "exec-3a68cc8d-aaa0-4077-9713-e98de2f9da33.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jorts",
+    "itemId": "jorts-top",
+    "sourceReferences": [
+      "ref-47"
+    ],
+    "destination": "/exhibition/jorts/top.webp",
+    "sourceRender": "exec-3a68cc8d-aaa0-4077-9713-e98de2f9da33.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jorts",
+    "itemId": "jorts-bottom",
+    "sourceReferences": [
+      "ref-47"
+    ],
+    "destination": "/exhibition/jorts/bottom.webp",
+    "sourceRender": "exec-3a68cc8d-aaa0-4077-9713-e98de2f9da33.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jorts",
+    "itemId": "jorts-shoes",
+    "sourceReferences": [
+      "ref-47"
+    ],
+    "destination": "/exhibition/jorts/shoes.webp",
+    "sourceRender": "exec-3a68cc8d-aaa0-4077-9713-e98de2f9da33.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jorts",
+    "itemId": "jorts-piece-4",
+    "sourceReferences": [
+      "ref-47"
+    ],
+    "destination": "/exhibition/items/watch-small.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "jorts",
+    "itemId": "jorts-piece-5",
+    "sourceReferences": [
+      "ref-47"
+    ],
+    "destination": "/exhibition/items/keyring-silver.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-43",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-43"
+    ],
+    "destination": "/exhibition/look-43/model.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-43",
+    "itemId": "look-43-top",
+    "sourceReferences": [
+      "ref-43"
+    ],
+    "destination": "/exhibition/look-43/top.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-43",
+    "itemId": "look-43-piece-2",
+    "sourceReferences": [
+      "ref-43"
+    ],
+    "destination": "/exhibition/items/tee-ivory.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-43",
+    "itemId": "look-43-bottom",
+    "sourceReferences": [
+      "ref-43"
+    ],
+    "destination": "/exhibition/look-43/bottom.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-43",
+    "itemId": "look-43-shoes",
+    "sourceReferences": [
+      "ref-43"
+    ],
+    "destination": "/exhibition/look-43/shoes.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-43",
+    "itemId": "look-43-piece-5",
+    "sourceReferences": [
+      "ref-43"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-43",
+    "itemId": "look-43-piece-6",
+    "sourceReferences": [
+      "ref-43"
+    ],
+    "destination": "/exhibition/items/keyring-silver.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-45",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-45"
+    ],
+    "destination": "/exhibition/look-45/model.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-45",
+    "itemId": "look-45-top",
+    "sourceReferences": [
+      "ref-45"
+    ],
+    "destination": "/exhibition/look-45/top.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-45",
+    "itemId": "look-45-bottom",
+    "sourceReferences": [
+      "ref-45"
+    ],
+    "destination": "/exhibition/look-45/bottom.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-45",
+    "itemId": "look-45-shoes",
+    "sourceReferences": [
+      "ref-45"
+    ],
+    "destination": "/exhibition/look-45/shoes.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-45",
+    "itemId": "look-45-piece-4",
+    "sourceReferences": [
+      "ref-45"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-45",
+    "itemId": "look-45-piece-5",
+    "sourceReferences": [
+      "ref-45"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-45",
+    "itemId": "look-45-piece-6",
+    "sourceReferences": [
+      "ref-45"
+    ],
+    "destination": "/exhibition/items/keyring-silver.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-48",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-48"
+    ],
+    "destination": "/exhibition/look-48/model.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-48",
+    "itemId": "look-48-top",
+    "sourceReferences": [
+      "ref-48"
+    ],
+    "destination": "/exhibition/look-48/top.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-48",
+    "itemId": "look-48-bottom",
+    "sourceReferences": [
+      "ref-48"
+    ],
+    "destination": "/exhibition/look-48/bottom.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-48",
+    "itemId": "look-48-shoes",
+    "sourceReferences": [
+      "ref-48"
+    ],
+    "destination": "/exhibition/look-48/shoes.webp",
+    "sourceRender": "exec-1dc18d60-ce21-4bb2-bf93-185db79d3ef4.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-48",
+    "itemId": "look-48-piece-4",
+    "sourceReferences": [
+      "ref-48"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-48",
+    "itemId": "look-48-piece-5",
+    "sourceReferences": [
+      "ref-48"
+    ],
+    "destination": "/exhibition/items/keyring-silver.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-49",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-49"
+    ],
+    "destination": "/exhibition/look-49/model.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-49",
+    "itemId": "look-49-top",
+    "sourceReferences": [
+      "ref-49"
+    ],
+    "destination": "/exhibition/look-49/top.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-49",
+    "itemId": "look-49-bottom",
+    "sourceReferences": [
+      "ref-49"
+    ],
+    "destination": "/exhibition/look-49/bottom.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-49",
+    "itemId": "look-49-shoes",
+    "sourceReferences": [
+      "ref-49"
+    ],
+    "destination": "/exhibition/look-49/shoes.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-49",
+    "itemId": "look-49-piece-4",
+    "sourceReferences": [
+      "ref-49"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-49",
+    "itemId": "look-49-piece-5",
+    "sourceReferences": [
+      "ref-49"
+    ],
+    "destination": "/exhibition/items/keyring-silver.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-50",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-50"
+    ],
+    "destination": "/exhibition/look-50/model.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-50",
+    "itemId": "look-50-top",
+    "sourceReferences": [
+      "ref-50"
+    ],
+    "destination": "/exhibition/look-50/top.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-50",
+    "itemId": "look-50-bottom",
+    "sourceReferences": [
+      "ref-50"
+    ],
+    "destination": "/exhibition/look-50/bottom.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-50",
+    "itemId": "look-50-shoes",
+    "sourceReferences": [
+      "ref-50"
+    ],
+    "destination": "/exhibition/look-50/shoes.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-50",
+    "itemId": "look-50-piece-4",
+    "sourceReferences": [
+      "ref-50"
+    ],
+    "destination": "/exhibition/items/watch-small.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-51",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-51"
+    ],
+    "destination": "/exhibition/look-51/model.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-51",
+    "itemId": "look-51-top",
+    "sourceReferences": [
+      "ref-51"
+    ],
+    "destination": "/exhibition/look-51/top.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-51",
+    "itemId": "look-51-bottom",
+    "sourceReferences": [
+      "ref-51"
+    ],
+    "destination": "/exhibition/look-51/bottom.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-51",
+    "itemId": "look-51-shoes",
+    "sourceReferences": [
+      "ref-51"
+    ],
+    "destination": "/exhibition/look-51/shoes.webp",
+    "sourceRender": "exec-900d99f1-d007-465d-bb02-3e1016cc376b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-51",
+    "itemId": "look-51-piece-4",
+    "sourceReferences": [
+      "ref-51"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-51",
+    "itemId": "look-51-piece-5",
+    "sourceReferences": [
+      "ref-51"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-53",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-53"
+    ],
+    "destination": "/exhibition/look-53/model.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-53",
+    "itemId": "look-53-top",
+    "sourceReferences": [
+      "ref-53"
+    ],
+    "destination": "/exhibition/look-53/top.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-53",
+    "itemId": "look-53-bottom",
+    "sourceReferences": [
+      "ref-53"
+    ],
+    "destination": "/exhibition/look-53/bottom.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-53",
+    "itemId": "look-53-shoes",
+    "sourceReferences": [
+      "ref-53"
+    ],
+    "destination": "/exhibition/look-53/shoes.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-53",
+    "itemId": "look-53-piece-4",
+    "sourceReferences": [
+      "ref-53"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-54",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-54"
+    ],
+    "destination": "/exhibition/look-54/model.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-54",
+    "itemId": "look-54-top",
+    "sourceReferences": [
+      "ref-54"
+    ],
+    "destination": "/exhibition/look-54/top.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-54",
+    "itemId": "look-54-bottom",
+    "sourceReferences": [
+      "ref-54"
+    ],
+    "destination": "/exhibition/look-54/bottom.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-54",
+    "itemId": "look-54-shoes",
+    "sourceReferences": [
+      "ref-54"
+    ],
+    "destination": "/exhibition/look-54/shoes.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-54",
+    "itemId": "look-54-piece-4",
+    "sourceReferences": [
+      "ref-54"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-54",
+    "itemId": "look-54-piece-5",
+    "sourceReferences": [
+      "ref-54"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-55",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-55"
+    ],
+    "destination": "/exhibition/look-55/model.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-55",
+    "itemId": "look-55-top",
+    "sourceReferences": [
+      "ref-55"
+    ],
+    "destination": "/exhibition/look-55/top.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-55",
+    "itemId": "look-55-bottom",
+    "sourceReferences": [
+      "ref-55"
+    ],
+    "destination": "/exhibition/look-55/bottom.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-55",
+    "itemId": "look-55-shoes",
+    "sourceReferences": [
+      "ref-55"
+    ],
+    "destination": "/exhibition/look-55/shoes.webp",
+    "sourceRender": "exec-111489eb-5b89-46f3-bef1-d2123fcda6e3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-55",
+    "itemId": "look-55-piece-4",
+    "sourceReferences": [
+      "ref-55"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "jersey",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-36"
+    ],
+    "destination": "/exhibition/jersey/model.webp",
+    "sourceRender": "exec-9c6f527d-e799-496d-b91a-b28b92af25d9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jersey",
+    "itemId": "jersey-top",
+    "sourceReferences": [
+      "ref-36"
+    ],
+    "destination": "/exhibition/jersey/top.webp",
+    "sourceRender": "exec-9c6f527d-e799-496d-b91a-b28b92af25d9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jersey",
+    "itemId": "jersey-bottom",
+    "sourceReferences": [
+      "ref-36"
+    ],
+    "destination": "/exhibition/jersey/bottom.webp",
+    "sourceRender": "exec-9c6f527d-e799-496d-b91a-b28b92af25d9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jersey",
+    "itemId": "jersey-shoes",
+    "sourceReferences": [
+      "ref-36"
+    ],
+    "destination": "/exhibition/jersey/shoes.webp",
+    "sourceRender": "exec-9c6f527d-e799-496d-b91a-b28b92af25d9.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-31",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-31"
+    ],
+    "destination": "/exhibition/look-31/model.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-31",
+    "itemId": "look-31-top",
+    "sourceReferences": [
+      "ref-31"
+    ],
+    "destination": "/exhibition/look-31/top.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-31",
+    "itemId": "look-31-bottom",
+    "sourceReferences": [
+      "ref-31"
+    ],
+    "destination": "/exhibition/look-31/bottom.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-31",
+    "itemId": "look-31-shoes",
+    "sourceReferences": [
+      "ref-31"
+    ],
+    "destination": "/exhibition/look-31/shoes.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-34",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-34"
+    ],
+    "destination": "/exhibition/look-34/model.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-34",
+    "itemId": "look-34-top",
+    "sourceReferences": [
+      "ref-34"
+    ],
+    "destination": "/exhibition/look-34/top.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-34",
+    "itemId": "look-34-bottom",
+    "sourceReferences": [
+      "ref-34"
+    ],
+    "destination": "/exhibition/look-34/bottom.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-34",
+    "itemId": "look-34-shoes",
+    "sourceReferences": [
+      "ref-34"
+    ],
+    "destination": "/exhibition/look-34/shoes.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-34",
+    "itemId": "look-34-piece-4",
+    "sourceReferences": [
+      "ref-34"
+    ],
+    "destination": "/exhibition/items/crossbody-strap.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-34",
+    "itemId": "look-34-piece-5",
+    "sourceReferences": [
+      "ref-34"
+    ],
+    "destination": "/exhibition/items/chain-pendant.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-34",
+    "itemId": "look-34-piece-6",
+    "sourceReferences": [
+      "ref-34"
+    ],
+    "destination": "/exhibition/items/keyring-silver.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-35",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-35"
+    ],
+    "destination": "/exhibition/look-35/model.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-35",
+    "itemId": "look-35-top",
+    "sourceReferences": [
+      "ref-35"
+    ],
+    "destination": "/exhibition/look-35/top.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-35",
+    "itemId": "look-35-bottom",
+    "sourceReferences": [
+      "ref-35"
+    ],
+    "destination": "/exhibition/look-35/bottom.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-35",
+    "itemId": "look-35-shoes",
+    "sourceReferences": [
+      "ref-35"
+    ],
+    "destination": "/exhibition/look-35/shoes.webp",
+    "sourceRender": "exec-0ce7dace-1b55-4e09-90a6-7631a496d9f2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jersey-white",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-38"
+    ],
+    "destination": "/exhibition/jersey-white/model.webp",
+    "sourceRender": "exec-46ed4352-6bd1-40a1-b358-c9b6bc2b255f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jersey-white",
+    "itemId": "jersey-white-top",
+    "sourceReferences": [
+      "ref-38"
+    ],
+    "destination": "/exhibition/jersey-white/top.webp",
+    "sourceRender": "exec-46ed4352-6bd1-40a1-b358-c9b6bc2b255f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jersey-white",
+    "itemId": "jersey-white-bottom",
+    "sourceReferences": [
+      "ref-38"
+    ],
+    "destination": "/exhibition/jersey-white/bottom.webp",
+    "sourceRender": "exec-46ed4352-6bd1-40a1-b358-c9b6bc2b255f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "jersey-white",
+    "itemId": "jersey-white-shoes",
+    "sourceReferences": [
+      "ref-38"
+    ],
+    "destination": "/exhibition/jersey-white/shoes.webp",
+    "sourceRender": "exec-46ed4352-6bd1-40a1-b358-c9b6bc2b255f.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-23",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-23"
+    ],
+    "destination": "/exhibition/look-23/model.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-23",
+    "itemId": "look-23-top",
+    "sourceReferences": [
+      "ref-23"
+    ],
+    "destination": "/exhibition/look-23/top.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-23",
+    "itemId": "look-23-bottom",
+    "sourceReferences": [
+      "ref-23"
+    ],
+    "destination": "/exhibition/look-23/bottom.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-23",
+    "itemId": "look-23-shoes",
+    "sourceReferences": [
+      "ref-23"
+    ],
+    "destination": "/exhibition/look-23/shoes.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-23",
+    "itemId": "look-23-piece-4",
+    "sourceReferences": [
+      "ref-23"
+    ],
+    "destination": "/exhibition/items/socks-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-23",
+    "itemId": "look-23-piece-5",
+    "sourceReferences": [
+      "ref-23"
+    ],
+    "destination": "/exhibition/items/bracelet-black.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-23",
+    "itemId": "look-23-piece-6",
+    "sourceReferences": [
+      "ref-23"
+    ],
+    "destination": "/exhibition/items/watch-digital.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-33",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-33"
+    ],
+    "destination": "/exhibition/look-33/model.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-33",
+    "itemId": "look-33-top",
+    "sourceReferences": [
+      "ref-33"
+    ],
+    "destination": "/exhibition/look-33/top.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-33",
+    "itemId": "look-33-bottom",
+    "sourceReferences": [
+      "ref-33"
+    ],
+    "destination": "/exhibition/look-33/bottom.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-33",
+    "itemId": "look-33-shoes",
+    "sourceReferences": [
+      "ref-33"
+    ],
+    "destination": "/exhibition/look-33/shoes.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-33",
+    "itemId": "look-33-piece-4",
+    "sourceReferences": [
+      "ref-33"
+    ],
+    "destination": "/exhibition/items/cap-forest.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-33",
+    "itemId": "look-33-piece-5",
+    "sourceReferences": [
+      "ref-33"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-33",
+    "itemId": "look-33-piece-6",
+    "sourceReferences": [
+      "ref-33"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-39",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-39"
+    ],
+    "destination": "/exhibition/look-39/model.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-39",
+    "itemId": "look-39-top",
+    "sourceReferences": [
+      "ref-39"
+    ],
+    "destination": "/exhibition/look-39/top.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-39",
+    "itemId": "look-39-bottom",
+    "sourceReferences": [
+      "ref-39"
+    ],
+    "destination": "/exhibition/look-39/bottom.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-39",
+    "itemId": "look-39-shoes",
+    "sourceReferences": [
+      "ref-39"
+    ],
+    "destination": "/exhibition/look-39/shoes.webp",
+    "sourceRender": "exec-e0d61da3-b815-4b72-88f9-7033dfb2215a.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-39",
+    "itemId": "look-39-piece-4",
+    "sourceReferences": [
+      "ref-39"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-39",
+    "itemId": "look-39-piece-5",
+    "sourceReferences": [
+      "ref-39"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-39",
+    "itemId": "look-39-piece-6",
+    "sourceReferences": [
+      "ref-39"
+    ],
+    "destination": "/exhibition/items/cap-black.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-39",
+    "itemId": "look-39-piece-7",
+    "sourceReferences": [
+      "ref-39"
+    ],
+    "destination": "/exhibition/items/wallet-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-41",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-41"
+    ],
+    "destination": "/exhibition/look-41/model.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-41",
+    "itemId": "look-41-top",
+    "sourceReferences": [
+      "ref-41"
+    ],
+    "destination": "/exhibition/look-41/top.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-41",
+    "itemId": "look-41-bottom",
+    "sourceReferences": [
+      "ref-41"
+    ],
+    "destination": "/exhibition/look-41/bottom.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-41",
+    "itemId": "look-41-shoes",
+    "sourceReferences": [
+      "ref-41"
+    ],
+    "destination": "/exhibition/look-41/shoes.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-41",
+    "itemId": "look-41-piece-4",
+    "sourceReferences": [
+      "ref-41"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-41",
+    "itemId": "look-41-piece-5",
+    "sourceReferences": [
+      "ref-41"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-41",
+    "itemId": "look-41-piece-6",
+    "sourceReferences": [
+      "ref-41"
+    ],
+    "destination": "/exhibition/items/wallet-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-41",
+    "itemId": "look-41-piece-7",
+    "sourceReferences": [
+      "ref-41"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-42",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-42"
+    ],
+    "destination": "/exhibition/look-42/model.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-42",
+    "itemId": "look-42-top",
+    "sourceReferences": [
+      "ref-42"
+    ],
+    "destination": "/exhibition/look-42/top.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-42",
+    "itemId": "look-42-bottom",
+    "sourceReferences": [
+      "ref-42"
+    ],
+    "destination": "/exhibition/look-42/bottom.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-42",
+    "itemId": "look-42-shoes",
+    "sourceReferences": [
+      "ref-42"
+    ],
+    "destination": "/exhibition/look-42/shoes.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-42",
+    "itemId": "look-42-piece-4",
+    "sourceReferences": [
+      "ref-42"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-42",
+    "itemId": "look-42-piece-5",
+    "sourceReferences": [
+      "ref-42"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-42",
+    "itemId": "look-42-piece-6",
+    "sourceReferences": [
+      "ref-42"
+    ],
+    "destination": "/exhibition/items/bracelet-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-61",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-61"
+    ],
+    "destination": "/exhibition/look-61/model.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-61",
+    "itemId": "look-61-top",
+    "sourceReferences": [
+      "ref-61"
+    ],
+    "destination": "/exhibition/look-61/top.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-61",
+    "itemId": "look-61-piece-2",
+    "sourceReferences": [
+      "ref-61"
+    ],
+    "destination": "/exhibition/items/knit-grey.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-61",
+    "itemId": "look-61-bottom",
+    "sourceReferences": [
+      "ref-61"
+    ],
+    "destination": "/exhibition/look-61/bottom.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-61",
+    "itemId": "look-61-shoes",
+    "sourceReferences": [
+      "ref-61"
+    ],
+    "destination": "/exhibition/look-61/shoes.webp",
+    "sourceRender": "exec-b5e29722-612b-4910-8ac0-aa860061a462.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-61",
+    "itemId": "look-61-piece-5",
+    "sourceReferences": [
+      "ref-61"
+    ],
+    "destination": "/exhibition/items/cap-black.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-61",
+    "itemId": "look-61-piece-6",
+    "sourceReferences": [
+      "ref-61"
+    ],
+    "destination": "/exhibition/items/headphones-silver.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-61",
+    "itemId": "look-61-piece-7",
+    "sourceReferences": [
+      "ref-61"
+    ],
+    "destination": "/exhibition/items/bag-black.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-68",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-68"
+    ],
+    "destination": "/exhibition/look-68/model.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-68",
+    "itemId": "look-68-top",
+    "sourceReferences": [
+      "ref-68"
+    ],
+    "destination": "/exhibition/look-68/top.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-68",
+    "itemId": "look-68-bottom",
+    "sourceReferences": [
+      "ref-68"
+    ],
+    "destination": "/exhibition/look-68/bottom.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-68",
+    "itemId": "look-68-piece-3",
+    "sourceReferences": [
+      "ref-68"
+    ],
+    "destination": "/exhibition/items/socks-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-68",
+    "itemId": "look-68-shoes",
+    "sourceReferences": [
+      "ref-68"
+    ],
+    "destination": "/exhibition/look-68/shoes.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-68",
+    "itemId": "look-68-piece-5",
+    "sourceReferences": [
+      "ref-68"
+    ],
+    "destination": "/exhibition/items/beanie-black.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-68",
+    "itemId": "look-68-piece-6",
+    "sourceReferences": [
+      "ref-68"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-68",
+    "itemId": "look-68-piece-7",
+    "sourceReferences": [
+      "ref-68"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-69",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-69"
+    ],
+    "destination": "/exhibition/look-69/model.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-69",
+    "itemId": "look-69-top",
+    "sourceReferences": [
+      "ref-69"
+    ],
+    "destination": "/exhibition/look-69/top.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-69",
+    "itemId": "look-69-bottom",
+    "sourceReferences": [
+      "ref-69"
+    ],
+    "destination": "/exhibition/look-69/bottom.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-69",
+    "itemId": "look-69-piece-3",
+    "sourceReferences": [
+      "ref-69"
+    ],
+    "destination": "/exhibition/items/socks-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-69",
+    "itemId": "look-69-shoes",
+    "sourceReferences": [
+      "ref-69"
+    ],
+    "destination": "/exhibition/look-69/shoes.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-69",
+    "itemId": "look-69-piece-5",
+    "sourceReferences": [
+      "ref-69"
+    ],
+    "destination": "/exhibition/items/beanie-grey.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-69",
+    "itemId": "look-69-piece-6",
+    "sourceReferences": [
+      "ref-69"
+    ],
+    "destination": "/exhibition/items/sunglasses-black.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-69",
+    "itemId": "look-69-piece-7",
+    "sourceReferences": [
+      "ref-69"
+    ],
+    "destination": "/exhibition/items/watch-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "black-trousers",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-28"
+    ],
+    "destination": "/exhibition/black-trousers/model.webp",
+    "sourceRender": "exec-6e6da947-42aa-493e-b5bc-bfffed6798a0.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "black-trousers",
+    "itemId": "black-trousers-top",
+    "sourceReferences": [
+      "ref-28"
+    ],
+    "destination": "/exhibition/black-trousers/top.webp",
+    "sourceRender": "exec-6e6da947-42aa-493e-b5bc-bfffed6798a0.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "black-trousers",
+    "itemId": "black-trousers-bottom",
+    "sourceReferences": [
+      "ref-28"
+    ],
+    "destination": "/exhibition/black-trousers/bottom.webp",
+    "sourceRender": "exec-6e6da947-42aa-493e-b5bc-bfffed6798a0.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "black-trousers",
+    "itemId": "black-trousers-shoes",
+    "sourceReferences": [
+      "ref-28"
+    ],
+    "destination": "/exhibition/black-trousers/shoes.webp",
+    "sourceRender": "exec-6e6da947-42aa-493e-b5bc-bfffed6798a0.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "black-trousers",
+    "itemId": "black-trousers-piece-4",
+    "sourceReferences": [
+      "ref-28"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-25",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-25"
+    ],
+    "destination": "/exhibition/look-25/model.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-25",
+    "itemId": "look-25-top",
+    "sourceReferences": [
+      "ref-25"
+    ],
+    "destination": "/exhibition/look-25/top.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-25",
+    "itemId": "look-25-piece-2",
+    "sourceReferences": [
+      "ref-25"
+    ],
+    "destination": "/exhibition/items/tee-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-25",
+    "itemId": "look-25-bottom",
+    "sourceReferences": [
+      "ref-25"
+    ],
+    "destination": "/exhibition/look-25/bottom.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-25",
+    "itemId": "look-25-shoes",
+    "sourceReferences": [
+      "ref-25"
+    ],
+    "destination": "/exhibition/look-25/shoes.webp",
+    "sourceRender": "exec-c25edd1c-39c3-4768-abe6-25cd60d4ebda.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-26",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-26"
+    ],
+    "destination": "/exhibition/look-26/model.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-26",
+    "itemId": "look-26-top",
+    "sourceReferences": [
+      "ref-26"
+    ],
+    "destination": "/exhibition/look-26/top.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-26",
+    "itemId": "look-26-bottom",
+    "sourceReferences": [
+      "ref-26"
+    ],
+    "destination": "/exhibition/look-26/bottom.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-26",
+    "itemId": "look-26-shoes",
+    "sourceReferences": [
+      "ref-26"
+    ],
+    "destination": "/exhibition/look-26/shoes.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-29",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-29"
+    ],
+    "destination": "/exhibition/look-29/model.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-29",
+    "itemId": "look-29-top",
+    "sourceReferences": [
+      "ref-29"
+    ],
+    "destination": "/exhibition/look-29/top.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-29",
+    "itemId": "look-29-bottom",
+    "sourceReferences": [
+      "ref-29"
+    ],
+    "destination": "/exhibition/look-29/bottom.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-29",
+    "itemId": "look-29-shoes",
+    "sourceReferences": [
+      "ref-29"
+    ],
+    "destination": "/exhibition/look-29/shoes.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "plain",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-19"
+    ],
+    "destination": "/exhibition/plain/model.webp",
+    "sourceRender": "exec-d4071ae3-503d-4ff4-9e9a-20b5cb091b78.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "plain",
+    "itemId": "plain-top",
+    "sourceReferences": [
+      "ref-19"
+    ],
+    "destination": "/exhibition/plain/top.webp",
+    "sourceRender": "exec-d4071ae3-503d-4ff4-9e9a-20b5cb091b78.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "plain",
+    "itemId": "plain-bottom",
+    "sourceReferences": [
+      "ref-19"
+    ],
+    "destination": "/exhibition/plain/bottom.webp",
+    "sourceRender": "exec-d4071ae3-503d-4ff4-9e9a-20b5cb091b78.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "plain",
+    "itemId": "plain-shoes",
+    "sourceReferences": [
+      "ref-19"
+    ],
+    "destination": "/exhibition/plain/shoes.webp",
+    "sourceRender": "exec-d4071ae3-503d-4ff4-9e9a-20b5cb091b78.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "plain",
+    "itemId": "plain-piece-4",
+    "sourceReferences": [
+      "ref-19"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "plain",
+    "itemId": "plain-piece-5",
+    "sourceReferences": [
+      "ref-19"
+    ],
+    "destination": "/exhibition/items/belt-black.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-21",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-21"
+    ],
+    "destination": "/exhibition/look-21/model.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-21",
+    "itemId": "look-21-top",
+    "sourceReferences": [
+      "ref-21"
+    ],
+    "destination": "/exhibition/look-21/top.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-21",
+    "itemId": "look-21-bottom",
+    "sourceReferences": [
+      "ref-21"
+    ],
+    "destination": "/exhibition/look-21/bottom.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-21",
+    "itemId": "look-21-shoes",
+    "sourceReferences": [
+      "ref-21"
+    ],
+    "destination": "/exhibition/look-21/shoes.webp",
+    "sourceRender": "exec-94548320-0dad-4416-820a-e4121a5f05e2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-21",
+    "itemId": "look-21-piece-4",
+    "sourceReferences": [
+      "ref-21"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-21",
+    "itemId": "look-21-piece-5",
+    "sourceReferences": [
+      "ref-21"
+    ],
+    "destination": "/exhibition/items/chain-cross.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-21",
+    "itemId": "look-21-piece-6",
+    "sourceReferences": [
+      "ref-21"
+    ],
+    "destination": "/exhibition/items/belt-ornate.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-22",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-22"
+    ],
+    "destination": "/exhibition/look-22/model.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-22",
+    "itemId": "look-22-top",
+    "sourceReferences": [
+      "ref-22"
+    ],
+    "destination": "/exhibition/look-22/top.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-22",
+    "itemId": "look-22-bottom",
+    "sourceReferences": [
+      "ref-22"
+    ],
+    "destination": "/exhibition/look-22/bottom.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-22",
+    "itemId": "look-22-shoes",
+    "sourceReferences": [
+      "ref-22"
+    ],
+    "destination": "/exhibition/look-22/shoes.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-22",
+    "itemId": "look-22-piece-4",
+    "sourceReferences": [
+      "ref-22"
+    ],
+    "destination": "/exhibition/items/glasses-clear.webp",
+    "sourceRender": "exec-39248801-2425-42bd-8c2a-9450a295119c.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-22",
+    "itemId": "look-22-piece-5",
+    "sourceReferences": [
+      "ref-22"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-22",
+    "itemId": "look-22-piece-6",
+    "sourceReferences": [
+      "ref-22"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-27",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-27"
+    ],
+    "destination": "/exhibition/look-27/model.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-27",
+    "itemId": "look-27-top",
+    "sourceReferences": [
+      "ref-27"
+    ],
+    "destination": "/exhibition/look-27/top.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-27",
+    "itemId": "look-27-piece-2",
+    "sourceReferences": [
+      "ref-27"
+    ],
+    "destination": "/exhibition/items/tee-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-27",
+    "itemId": "look-27-bottom",
+    "sourceReferences": [
+      "ref-27"
+    ],
+    "destination": "/exhibition/look-27/bottom.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-27",
+    "itemId": "look-27-shoes",
+    "sourceReferences": [
+      "ref-27"
+    ],
+    "destination": "/exhibition/look-27/shoes.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "lounge",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-10"
+    ],
+    "destination": "/exhibition/lounge/model.webp",
+    "sourceRender": "exec-2c211776-e53b-4b79-aebd-4b614d607053.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "lounge",
+    "itemId": "lounge-top",
+    "sourceReferences": [
+      "ref-10"
+    ],
+    "destination": "/exhibition/lounge/top.webp",
+    "sourceRender": "exec-2c211776-e53b-4b79-aebd-4b614d607053.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "lounge",
+    "itemId": "lounge-bottom",
+    "sourceReferences": [
+      "ref-10"
+    ],
+    "destination": "/exhibition/lounge/bottom.webp",
+    "sourceRender": "exec-2c211776-e53b-4b79-aebd-4b614d607053.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "lounge",
+    "itemId": "lounge-shoes",
+    "sourceReferences": [
+      "ref-10"
+    ],
+    "destination": "/exhibition/lounge/shoes.webp",
+    "sourceRender": "exec-2c211776-e53b-4b79-aebd-4b614d607053.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-6",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-06"
+    ],
+    "destination": "/exhibition/look-6/model.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-6",
+    "itemId": "look-6-top",
+    "sourceReferences": [
+      "ref-06"
+    ],
+    "destination": "/exhibition/look-6/top.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-6",
+    "itemId": "look-6-piece-2",
+    "sourceReferences": [
+      "ref-06"
+    ],
+    "destination": "/exhibition/items/tee-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-6",
+    "itemId": "look-6-bottom",
+    "sourceReferences": [
+      "ref-06"
+    ],
+    "destination": "/exhibition/look-6/bottom.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-6",
+    "itemId": "look-6-piece-4",
+    "sourceReferences": [
+      "ref-06"
+    ],
+    "destination": "/exhibition/items/socks-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-6",
+    "itemId": "look-6-shoes",
+    "sourceReferences": [
+      "ref-06"
+    ],
+    "destination": "/exhibition/look-6/shoes.webp",
+    "sourceRender": "exec-72db91b6-4038-4649-9056-ac755bfc3bb5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-7",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-07"
+    ],
+    "destination": "/exhibition/look-7/model.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-7",
+    "itemId": "look-7-top",
+    "sourceReferences": [
+      "ref-07"
+    ],
+    "destination": "/exhibition/look-7/top.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-7",
+    "itemId": "look-7-bottom",
+    "sourceReferences": [
+      "ref-07"
+    ],
+    "destination": "/exhibition/look-7/bottom.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-7",
+    "itemId": "look-7-shoes",
+    "sourceReferences": [
+      "ref-07"
+    ],
+    "destination": "/exhibition/look-7/shoes.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-9",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-09"
+    ],
+    "destination": "/exhibition/look-9/model.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-9",
+    "itemId": "look-9-top",
+    "sourceReferences": [
+      "ref-09"
+    ],
+    "destination": "/exhibition/look-9/top.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-9",
+    "itemId": "look-9-piece-2",
+    "sourceReferences": [
+      "ref-09"
+    ],
+    "destination": "/exhibition/items/tee-white.webp",
+    "sourceRender": "exec-2f3633f2-3a70-4fcd-94d1-303e7ca137b3.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-9",
+    "itemId": "look-9-bottom",
+    "sourceReferences": [
+      "ref-09"
+    ],
+    "destination": "/exhibition/look-9/bottom.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-9",
+    "itemId": "look-9-shoes",
+    "sourceReferences": [
+      "ref-09"
+    ],
+    "destination": "/exhibition/look-9/shoes.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-11",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-11"
+    ],
+    "destination": "/exhibition/look-11/model.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-11",
+    "itemId": "look-11-top",
+    "sourceReferences": [
+      "ref-11"
+    ],
+    "destination": "/exhibition/look-11/top.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-11",
+    "itemId": "look-11-bottom",
+    "sourceReferences": [
+      "ref-11"
+    ],
+    "destination": "/exhibition/look-11/bottom.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-11",
+    "itemId": "look-11-shoes",
+    "sourceReferences": [
+      "ref-11"
+    ],
+    "destination": "/exhibition/look-11/shoes.webp",
+    "sourceRender": "exec-ae131ad7-7804-4bb0-9c48-eb0d97d4fb6b.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-11",
+    "itemId": "look-11-piece-4",
+    "sourceReferences": [
+      "ref-11"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-11",
+    "itemId": "look-11-piece-5",
+    "sourceReferences": [
+      "ref-11"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "date",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-02"
+    ],
+    "destination": "/exhibition/date/model.webp",
+    "sourceRender": "exec-b677942a-0c5f-41d9-b114-11334ed97df5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "date",
+    "itemId": "date-top",
+    "sourceReferences": [
+      "ref-02"
+    ],
+    "destination": "/exhibition/date/top.webp",
+    "sourceRender": "exec-b677942a-0c5f-41d9-b114-11334ed97df5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "date",
+    "itemId": "date-bottom",
+    "sourceReferences": [
+      "ref-02"
+    ],
+    "destination": "/exhibition/date/bottom.webp",
+    "sourceRender": "exec-b677942a-0c5f-41d9-b114-11334ed97df5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "date",
+    "itemId": "date-shoes",
+    "sourceReferences": [
+      "ref-02"
+    ],
+    "destination": "/exhibition/date/shoes.webp",
+    "sourceRender": "exec-b677942a-0c5f-41d9-b114-11334ed97df5.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "date",
+    "itemId": "date-piece-4",
+    "sourceReferences": [
+      "ref-02"
+    ],
+    "destination": "/exhibition/items/watch-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "clean-grey",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-03"
+    ],
+    "destination": "/exhibition/clean-grey/model.webp",
+    "sourceRender": "exec-078eec60-8934-4d00-ab3d-3b5f00d9de75.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "clean-grey",
+    "itemId": "clean-grey-top",
+    "sourceReferences": [
+      "ref-03"
+    ],
+    "destination": "/exhibition/clean-grey/top.webp",
+    "sourceRender": "exec-078eec60-8934-4d00-ab3d-3b5f00d9de75.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "clean-grey",
+    "itemId": "clean-grey-bottom",
+    "sourceReferences": [
+      "ref-03"
+    ],
+    "destination": "/exhibition/clean-grey/bottom.webp",
+    "sourceRender": "exec-078eec60-8934-4d00-ab3d-3b5f00d9de75.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "clean-grey",
+    "itemId": "clean-grey-shoes",
+    "sourceReferences": [
+      "ref-03"
+    ],
+    "destination": "/exhibition/clean-grey/shoes.webp",
+    "sourceRender": "exec-078eec60-8934-4d00-ab3d-3b5f00d9de75.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-5",
+    "itemId": null,
+    "sourceReferences": [
+      "ref-05"
+    ],
+    "destination": "/exhibition/look-5/model.webp",
+    "sourceRender": "exec-c9a9955c-2286-4ff0-bf3d-7e00d5e3c523.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-5",
+    "itemId": "look-5-top",
+    "sourceReferences": [
+      "ref-05"
+    ],
+    "destination": "/exhibition/look-5/top.webp",
+    "sourceRender": "exec-c9a9955c-2286-4ff0-bf3d-7e00d5e3c523.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-5",
+    "itemId": "look-5-piece-2",
+    "sourceReferences": [
+      "ref-05"
+    ],
+    "destination": "/exhibition/items/tee-black.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-5",
+    "itemId": "look-5-bottom",
+    "sourceReferences": [
+      "ref-05"
+    ],
+    "destination": "/exhibition/look-5/bottom.webp",
+    "sourceRender": "exec-c9a9955c-2286-4ff0-bf3d-7e00d5e3c523.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-5",
+    "itemId": "look-5-shoes",
+    "sourceReferences": [
+      "ref-05"
+    ],
+    "destination": "/exhibition/look-5/shoes.webp",
+    "sourceRender": "exec-c9a9955c-2286-4ff0-bf3d-7e00d5e3c523.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": false,
+    "status": "generated"
+  },
+  {
+    "look": "look-5",
+    "itemId": "look-5-piece-5",
+    "sourceReferences": [
+      "ref-05"
+    ],
+    "destination": "/exhibition/items/bag-black.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-5",
+    "itemId": "look-5-piece-6",
+    "sourceReferences": [
+      "ref-05"
+    ],
+    "destination": "/exhibition/items/belt-brown.webp",
+    "sourceRender": "exec-e84e6c82-d5a9-4141-8cdc-e2a41e3938d2.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  },
+  {
+    "look": "look-5",
+    "itemId": "look-5-piece-7",
+    "sourceReferences": [
+      "ref-05"
+    ],
+    "destination": "/exhibition/items/chain-silver.webp",
+    "sourceRender": "exec-29035f33-96a6-4b1c-82e6-bc63f64f42f1.png",
+    "provenance": "Original generated editorial style illustration, transparent WebP",
+    "sharedStyle": true,
+    "status": "generated"
+  }
+]

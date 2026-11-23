@@ -1,0 +1,16 @@
+{
+  "name": "gavena-fits-legacy-marketplace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/verify.mjs",
+    "test": "node --test",
+    "db:seed": "node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.13.17",
+    "sharp": "^0.35.5"
+  }
+}
