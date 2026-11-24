@@ -3,19 +3,56 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Gavena Fits — clothes with character. Approved outfits for men and women from the best dealers in town. Order by WhatsApp.">
+    <meta name="description" content="Gavena Fits is a fashion store and style culture. Explore outfits, build a wardrobe you love, and order directly on WhatsApp.">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="theme-color" content="#FFFFFF">
     <title>Gavena Fits · The everyday edit</title>
+    <style>
+      .page-skeleton { --skeleton: #deddd3; --skeleton-shine: #efeee5; min-height: 100svh; background: #f6f5ef }
+      .black-theme .page-skeleton { --skeleton: #333530; --skeleton-shine: #494c44; background: #171817 }
+      .skeleton-nav, .skeleton-layout { display: flex; gap: 1.5rem; width: min(92%, 1240px); margin-inline: auto }
+      .skeleton-nav { min-height: 68px; align-items: center; justify-content: space-between }
+      .skeleton-nav span:first-child { width: 8rem; height: 1.5rem }
+      .skeleton-nav span:last-child { width: min(35%, 15rem); height: 1.1rem }
+      .skeleton-layout { align-items: center; gap: clamp(1.5rem, 5vw, 4rem); padding-block: clamp(2rem, 8vw, 6rem) }
+      .skeleton-copy { flex: 1; display: grid; gap: .85rem }
+      .skeleton-copy span:first-child { width: 88%; height: clamp(2rem, 6vw, 5rem) }
+      .skeleton-copy span:nth-child(2) { width: 75%; height: 1rem }
+      .skeleton-copy span:last-child { width: 9rem; height: 2.6rem; margin-top: .4rem; border-radius: 999px }
+      .skeleton-feature { flex: 1; aspect-ratio: 5 / 4; min-width: 0 }
+      .page-skeleton span {
+        background-color: var(--skeleton, #d9d8cc);
+        background-image: linear-gradient(105deg, transparent 30%, var(--skeleton-shine, #eeede3) 50%, transparent 70%);
+        background-size: 250% 100%;
+        animation: skeleton-shimmer 1.65s ease-in-out infinite;
+      }
+      .page-skeleton span { display: block; border-radius: 1rem }
+      @keyframes skeleton-shimmer { from { background-position: 100% 0 } to { background-position: 0 0 } }
+      @media (max-width: 700px) {
+        .skeleton-layout { flex-direction: column; align-items: stretch }
+        .skeleton-feature { flex: none }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .page-skeleton span { animation: none; background-image: none }
+      }
+    </style>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Cpath d=%27M24 3c10 0 21 6 21 19 0 14-9 23-21 23S3 37 3 24 13 3 24 3Z%27 fill=%27%23A6A6A6%27/%3E%3Ccircle cx=%2720%27 cy=%2729%27 r=%272%27/%3E%3Ccircle cx=%2728%27 cy=%2729%27 r=%272%27/%3E%3Cpath d=%27M19 34q5 4 10 0%27 fill=%27none%27 stroke=%27%23000%27 stroke-width=%272.2%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@0,400;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="page-skeleton" role="status" aria-label="Loading page">
+        <div class="skeleton-nav" aria-hidden="true"><span></span><span></span></div>
+        <div class="skeleton-layout" aria-hidden="true">
+          <div class="skeleton-copy"><span></span><span></span><span></span></div>
+          <span class="skeleton-feature"></span>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

@@ -8,13 +8,14 @@
   },
   "scripts": {
     "dev": "vite",
-    "start": "node --env-file-if-exists=.env server.mjs",
+    "start": "node server.mjs",
     "build": "vite build",
     "catalog:scan": "node scripts/catalog.mjs",
     "preview": "vite preview",
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
+    "qrcode": "^1.5.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

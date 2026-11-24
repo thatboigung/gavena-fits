@@ -1,16 +1,18 @@
 import { collections as inventory } from '../data/exhibition.json'
-import sellers from '../data/seller-catalogue.json'
+import { naiaPieceById } from './naia/collection.js'
+import { signaturePieces } from './signature-data.js'
+import { blackPhoto } from './black-data.js'
+import { getAssetUrl as naiaPhoto } from './naia/lib/assets.ts'
 import wardrobeExpansion from '../data/wardrobe-expansion.json'
 import femaleEdit from '../data/female-edit.json'
-import { matchingSellers } from './seller-matches.mjs'
 import { expandWardrobe } from './wardrobe-expansion.mjs'
 import { buildFemaleEdit } from './female-edit.mjs'
 
 const artwork = import.meta.glob(['../public/exhibition/**/*.webp', '!../public/exhibition/**/model.webp'], { eager: true, query: '?url', import: 'default' })
-const footwearArtwork = import.meta.glob('./assets/editorial/shoe-*.png', { eager: true, query: '?url', import: 'default' })
-const femaleItemArtwork = import.meta.glob('./assets/editorial/female-piece-*.png', { eager: true, query: '?url', import: 'default' })
-const modelArtwork = import.meta.glob('./assets/editorial/fit-*.png', { eager: true, query: '?url', import: 'default' })
-export const modelAsset = (id, mode = 'male') => modelArtwork['./assets/editorial/fit-' + id + '-' + mode + '.png']
+const footwearArtwork = import.meta.glob('./assets/editorial/shoe-*.webp', { eager: true, query: '?url', import: 'default' })
+const femaleItemArtwork = import.meta.glob('./assets/editorial/female-piece-*.webp', { eager: true, query: '?url', import: 'default' })
+const modelArtwork = import.meta.glob('./assets/editorial/fit-*.webp', { eager: true, query: '?url', import: 'default' })
+export const modelAsset = (id, mode = 'male') => modelArtwork['./assets/editorial/fit-' + id + '-' + mode + '.webp']
 export const asset = (id, role) => role === 'model'
   ? modelAsset(id)
   : artwork['../public/exhibition/' + id + '/' + role + '.webp']
@@ -50,20 +52,20 @@ export const lookById = id => looks.find(l => l.id === id)
 export const collectionById = id => collections.find(c => c.id === id)
 
 export function pieceAsset(piece) {
-  if (piece.femaleItemKey) return femaleItemArtwork['./assets/editorial/female-piece-' + piece.femaleItemKey + '.png']
-  if (piece.footwearKey) return footwearArtwork['./assets/editorial/shoe-' + piece.footwearKey + '.png']
+  if (piece.blackEdition) return blackPhoto(piece.blackEdition)
+  if (piece.id.startsWith('signature-')) return piece.signatureImage
+  if (piece.id.startsWith('naia-')) return naiaPhoto(piece.images[0])
+  if (piece.femaleItemKey) return femaleItemArtwork['./assets/editorial/female-piece-' + piece.femaleItemKey + '.webp']
+  if (piece.footwearKey) return footwearArtwork['./assets/editorial/shoe-' + piece.footwearKey + '.webp']
   const lookId = piece.sourceLookId ?? piece.look.id
   const exact = (piece.sourcePieceId ?? piece.id).slice(lookId.length + 1)
   return asset(lookId, exact) || asset('items', piece.artworkKey || piece.shape + '-' + piece.colors[0])
 }
 
 export const pieces = looks.flatMap(look => look.pieces.map(p => ({ ...p, look })))
-export const pieceById = id => pieces.find(p => p.id === id)
+export const pieceById = id => naiaPieceById(id) ?? signaturePieces.find(piece => piece.id === id) ?? pieces.find(p => p.id === id)
 export const pieceTypes = [...new Set(pieces.map(p => p.type))].sort()
 export const pieceColors = [...new Set(pieces.flatMap(p => p.colors))].sort()
-
-export const dealersFor = pieceId => matchingSellers(sellers, pieceId)
-export const dealerCount = sellers.length
 
 export function cleanDescription(look) {
   if (look.id === 'clean') return 'An ivory open-collar shirt, wide black trousers and white sneakers. A simple palette gives each piece room to stand out.'

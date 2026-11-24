@@ -3,6 +3,8 @@ import { cleanDescription, collections, lookById, pieceAsset, pieceById } from '
 import { BagItemStatus, Cutout } from '../ui.jsx'
 import { ModelModeSwitch } from '../model-mode.jsx'
 import OutfitCarousel from './OutfitCarousel.jsx'
+import { NaiaMoodPreview } from './NaiaPreview.jsx'
+import { BlackMoodPreview } from './BlackPreview.jsx'
 
 const edits = [
   { id: 'unisex', label: 'Unisex', collections: collections.filter(collection => collection.audience !== 'female') },
@@ -16,22 +18,30 @@ function initialSelections() {
 export default function MoodShop({ onOpenLook, onOpenPiece, stock }) {
   const [audience, setAudience] = useState('unisex')
   const [selections, setSelections] = useState(initialSelections)
+  const [brand, setBrand] = useState(null)
   const edit = edits.find(option => option.id === audience)
   const selection = selections[audience]
   const mood = edit.collections.find(collection => collection.id === selection.mood)
   const look = lookById(selection.look)
   const pieces = look.pieces.map(piece => pieceById(piece.id))
   const fullFitSelected = stock && pieces.every(stock.has)
+  const target = stock?.target ?? 'profile'
 
   function choose(moodId, lookId) {
+    setBrand(null)
     setSelections(current => ({ ...current, [audience]: { mood: moodId, look: lookId } }))
+  }
+
+  function chooseAudience(id) {
+    setBrand(null)
+    setAudience(id)
   }
 
   function navigateTabs(event, index) {
     const next = { ArrowLeft: 1 - index, ArrowRight: 1 - index, Home: 0, End: 1 }[event.key]
     if (next === undefined) return
     event.preventDefault()
-    setAudience(edits[next].id)
+    chooseAudience(edits[next].id)
     event.currentTarget.parentElement.children[next].focus()
   }
 
@@ -45,19 +55,23 @@ export default function MoodShop({ onOpenLook, onOpenPiece, stock }) {
         {edits.map(({ id, label }, index) => <button key={id} type="button" role="tab"
           id={'mood-tab-' + id} aria-controls="mood-edit-panel" aria-selected={id === audience}
           tabIndex={id === audience ? 0 : -1} className={id === audience ? 'on' : ''}
-          onClick={() => setAudience(id)} onKeyDown={event => navigateTabs(event, index)}>{label}</button>)}
+          onClick={() => chooseAudience(id)} onKeyDown={event => navigateTabs(event, index)}>{label}</button>)}
       </div>
       <div role="tabpanel" id="mood-edit-panel" aria-labelledby={'mood-tab-' + audience}>
         <div className="mood-picker" role="group" aria-label="Choose a mood">
+          {!stock && <>
+            <button type="button" className="mood-choice" aria-pressed={brand === 'naia'} onClick={() => setBrand('naia')}>Naia Crochet</button>
+            <button type="button" className="mood-choice" aria-pressed={brand === 'black'} onClick={() => setBrand('black')}>BlACK</button>
+          </>}
           {edit.collections.map(collection => <button
             key={collection.id}
             className="mood-choice"
-            aria-pressed={mood.id === collection.id}
+            aria-pressed={!brand && mood.id === collection.id}
             onClick={() => choose(collection.id, collection.looks[0].id)}
           >{collection.short}</button>)}
         </div>
   
-        <div className="mood-showcase" style={{ '--tone': mood.tone }}>
+        {brand === 'naia' ? <NaiaMoodPreview /> : brand === 'black' ? <BlackMoodPreview /> : <div className="mood-showcase" style={{ '--tone': mood.tone }}>
           <div className="mood-showcase-head">
             <h3>{mood.title}</h3>
             <p>{mood.mood}</p>
@@ -77,21 +91,21 @@ export default function MoodShop({ onOpenLook, onOpenPiece, stock }) {
                 {pieces.map(piece => <li key={piece.id}>
                   <button type="button" aria-haspopup={stock ? undefined : 'dialog'}
                     aria-pressed={stock ? stock.has(piece) : undefined}
-                    aria-label={stock ? (stock.has(piece) ? 'Remove from profile: ' : 'Add to profile: ') + piece.name : undefined}
+                    aria-label={stock ? (stock.has(piece) ? 'Remove from ' : 'Add to ') + target + ': ' + piece.name : undefined}
                     disabled={stock?.pending} onClick={() => stock ? stock.toggle(piece) : onOpenPiece(piece)}>
                     <span className="mood-piece-image"><Cutout src={pieceAsset(piece)} /></span>
                     <span className="mood-piece-name">{piece.name}<span className="kicker">{piece.type}</span>
-                      {stock ? <span className={stock.has(piece) ? 'item-in-bag' : 'muted'}>{stock.has(piece) ? 'In profile' : 'Add to profile'}</span> : <BagItemStatus piece={piece} />}
+                      {stock ? <span className={stock.has(piece) ? 'item-in-bag' : 'muted'}>{stock.has(piece) ? 'In ' + target : 'Add to ' + target}</span> : <BagItemStatus piece={piece} />}
                     </span>
                   </button>
                 </li>)}
               </ul>
               {stock ? <button type="button" className="btn" disabled={fullFitSelected || stock.pending} onClick={() => stock.add(pieces)}>
-                {fullFitSelected ? 'Full fit in profile' : 'Add full fit to profile'}
+                {fullFitSelected ? 'Full fit in ' + target : 'Add full fit to ' + target}
               </button> : <button type="button" className="btn" aria-haspopup="dialog" onClick={() => onOpenLook(look)}>Shop this outfit</button>}
             </div>
           </article>
-        </div>
+        </div>}
       </div>
     </div>
   </section>

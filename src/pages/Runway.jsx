@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react'
-import ivoryPose from '../assets/editorial/runway-ivory.png'
-import denimPose from '../assets/editorial/runway-denim.png'
+import ivoryPose from '../assets/editorial/runway-ivory.webp'
+import denimPose from '../assets/editorial/runway-denim.webp'
 import { Cutout } from '../ui.jsx'
 
 const words = ['GAvEna', 'FIts']
@@ -17,13 +17,15 @@ export default function Runway({ onBrowse }) {
     const stage = stageRef.current
     const title = stage.querySelector('.runway-title')
     const caption = stage.querySelector('.runway-caption')
-    const longestWord = title.firstElementChild
+    const firstWord = title.firstElementChild
+    const secondWord = title.lastElementChild
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
     const mobile = window.matchMedia('(max-width: 700px)')
     const models = stage.querySelectorAll('.runway-model')
     const letters = stage.querySelectorAll('.runway-letter')
     let frame = 0
     let active = true
+    let lastProgress
 
     function fitTitle() {
       if (!active) return
@@ -31,12 +33,13 @@ export default function Runway({ onBrowse }) {
         title.style.removeProperty('--runway-title-size')
         return
       }
-      if (!longestWord.offsetHeight || !title.offsetWidth) return
+      if (!firstWord.offsetHeight || !secondWord.offsetHeight || !title.offsetWidth) return
       const fontSize = Number.parseFloat(getComputedStyle(title).fontSize)
       const availableHeight = Math.max(1, caption.offsetTop - title.offsetTop - 16)
-      const heightRatio = availableHeight / longestWord.offsetHeight
-      const widthRatio = stage.clientWidth * .55 / title.offsetWidth
-      const fittedSize = fontSize * Math.min(heightRatio, widthRatio)
+      const firstWordRatio = availableHeight / firstWord.offsetHeight
+      const secondWordRatio = Math.max(1, availableHeight - secondWord.offsetTop) / secondWord.offsetHeight
+      const widthRatio = stage.clientWidth * .78 / title.offsetWidth
+      const fittedSize = fontSize * Math.min(firstWordRatio, secondWordRatio, widthRatio)
       title.style.setProperty('--runway-title-size', fittedSize + 'px')
     }
 
@@ -44,6 +47,8 @@ export default function Runway({ onBrowse }) {
       frame = 0
       const { top, height } = stage.getBoundingClientRect()
       const progress = motion.matches || !height ? 0 : clamp(-top / height)
+      if (progress === lastProgress) return
+      lastProgress = progress
 
       models.forEach((model, index) => {
         const walk = clamp((progress - .18 - index * .055) / .82)
@@ -88,7 +93,7 @@ export default function Runway({ onBrowse }) {
       </div>)}
     </div>
     <div className="runway-caption">
-      <p>Wear it like you mean it.</p>
+      <p>Fit goes hard. Feels like you.</p>
       <a className="btn" href="#edit" onClick={onBrowse}>Explore the fits</a>
     </div>
   </section>

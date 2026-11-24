@@ -5,7 +5,11 @@ import Runway from './Runway.jsx'
 import FeaturedOutfit from './FeaturedOutfit.jsx'
 import MoodShop from './MoodShop.jsx'
 import WardrobeStaples from './WardrobeStaples.jsx'
-import closingMannequin from '../assets/editorial/noir-female.jpg'
+import { NaiaLandingSection } from './NaiaPreview.jsx'
+import { BlackLandingSection } from './BlackPreview.jsx'
+import { StoryCard } from './JournalCard.jsx'
+import { posts } from '../journal-data.js'
+import closingMannequin from '../assets/editorial/noir-female.webp'
 
 const scrollTo = id => e => {
   e.preventDefault()
@@ -17,8 +21,8 @@ function Story() {
     <div className="wrap story-grid">
       <h2>About</h2>
       <div className="story-copy">
-        <p>Gavena Fits is a guide to building a wardrobe you’ll actually wear. We style complete looks with pieces from trusted local dealers, so you can see how the clothes, shoes and accessories work together before you decide what to buy.</p>
-        <p>Start with a mood, an occasion or a piece you already own. The lookbook helps you put an outfit together, and Wardrobe Staples helps you spot the pieces you’ll reach for again and again.</p>
+        <p>Gavena Fits is a store and a style culture. We want everyone to have the tools to dress well, feel like themselves and show up as the best version of who they are, whatever their budget.</p>
+        <p>Clothes can change how ready you feel for the day and shape the first impression someone forms of you. We think of style as a way to express your energy, from the comfort of a familiar outfit to the intention behind getting dressed for something important.</p>
         <details className="story-details">
           <summary>
             <span className="story-more">Read more</span>
@@ -26,6 +30,8 @@ function Story() {
             <Icon name="plus" size={16} />
           </summary>
           <div className="story-extra">
+            <h3>Dress with intention</h3>
+            <p>Think of getting dressed as a small ritual. Decide how you want to feel, then choose a texture, colour or familiar piece that puts you in that frame of mind. We explore how clothing, identity and first impressions meet in the <a href="#/journal">Gavena Journal</a>.</p>
             <h3>Build around the clothes you already wear</h3>
             <p>Think about a typical week. What do you wear to class, to work, on weekends or when you go out? A black or white T-shirt, jeans you like the fit of and shoes you can comfortably wear all day are a good place to start. Add the pieces that make sense for your plans, like a smarter shirt, a skirt you can style a few ways or a layer you can throw on when it gets cool.</p>
             <h3>Figure out what’s worth buying</h3>
@@ -41,11 +47,41 @@ function Story() {
   </section>
 }
 
+const budgetPosts = ['the-100-dollar-start', 'rotating-monthly-purchases', 'shop-with-three-outfits']
+  .map(slug => posts.find(post => post.slug === slug))
+
+function BudgetWardrobe() {
+  return <section className="section budget-wardrobe" aria-labelledby="budget-title">
+    <div className="wrap budget-layout">
+      <div>
+        <h2 id="budget-title">Build a wardrobe on $100</h2>
+        <p>Start with the clothes you already reach for. Use your first $100 to fill the gaps that keep you from putting outfits together, like a plain tee, bottoms that fit well or shoes you can wear with several looks.</p>
+        <p>Gavena Fits helps you see how a piece works in a whole outfit before you spend. You deserve to look and feel like yourself, whatever your budget.</p>
+        <a className="btn btn-light" href="#edit" onClick={scrollTo('edit')}>Find outfits by mood</a>
+      </div>
+      <ol className="budget-steps">
+        <li><h3>Set aside $20–$40 a month</h3><p>Put it towards one piece you’ll wear often, or carry it over when the item you want costs more. Pick something that works with at least three outfits you can already put together.</p></li>
+        <li><h3>Rotate what you buy</h3><p>Try a top one month, bottoms the next, then save towards shoes or a layer. Let your week decide what comes first. If your shoes already work for most outfits, spend where you have a real gap.</p></li>
+        <li><h3>Plan a few outfits before you shop</h3><p>Use the weekly looks and Wardrobe Staples to pair your next purchase with what you own. A short list saves time and helps you skip impulse buys that end up sitting in the wardrobe.</p></li>
+      </ol>
+    </div>
+    <section className="wrap budget-journal" aria-labelledby="budget-journal-title">
+      <div className="budget-journal-heading">
+        <h3 id="budget-journal-title">From the Gavena Journal</h3>
+        <a className="btn btn-light" href="#/journal">More from the Journal</a>
+      </div>
+      <div className="journal-grid">
+        {budgetPosts.map(post => <StoryCard key={post.slug} post={post} heading="h4" />)}
+      </div>
+    </section>
+  </section>
+}
+
 function Standard() {
   const rules = [
     ['It works as a whole', 'Colours, shapes and pieces chosen to go together — not just to look nice alone.'],
     ['It fits real life', 'Styled for real people and real days in town, not just for photos.'],
-    ['It comes from the best', 'Every piece is sourced through dealers we’ve checked for quality and honesty.'],
+    ['It has a place in your wardrobe', 'We pick pieces you can wear across several looks and order directly from Gavena Fits.'],
     ['It’s wearable now', 'Practical, available looks you can actually put on this week.']
   ]
   return <section className="section standard">
@@ -59,8 +95,8 @@ function Standard() {
 function Order() {
   const steps = [
     ['Pick your pieces', 'Browse looks and add single pieces — or the whole outfit — to your bag.'],
-    ['Choose a seller', 'Open your bag and select a seller who lists all your items. WhatsApp opens with the pieces and their links already filled in.'],
-    ['Confirm with your seller', 'Send the draft to ask the seller about prices, sizes, availability and delivery.'],
+    ['Send your bag to Gavena Fits', 'Open WhatsApp from your bag. Your items, links and any sizes you entered are already in the draft.'],
+    ['Confirm your order', 'Send the draft and we’ll confirm prices, sizes, availability and delivery with you in the chat.'],
     ['Look good', 'Pick up or get it delivered. Then go out and enjoy the compliments.']
   ]
   return <section id="order" className="section order">
@@ -77,10 +113,10 @@ function Order() {
 
 function FAQ() {
   const qs = [
-    ['Do I need an account?', 'Only sellers need an account. Shoppers can add pieces to their bag, pick a matching seller and message them on WhatsApp.'],
-    ['Why can’t I pay on the site?', 'Your seller confirms stock, sizes, payment and delivery directly with you on WhatsApp.'],
-    ['What does “approved” mean?', 'Every look is styled and checked: it has to work as a whole outfit, fit real life, be wearable now, and use pieces we can source from trusted dealers.'],
-    ['Where do the clothes come from?', 'From the best dealers in town — shops we’ve vetted for quality, fair prices and good service. We bring their best pieces into one place.'],
+    ['Do I need an account?', 'No account is needed. Add pieces to your bag and send your order enquiry directly to Gavena Fits on WhatsApp.'],
+    ['Why can’t I pay on the site?', 'Gavena Fits confirms stock, sizes, payment and delivery directly with you on WhatsApp.'],
+    ['What does “approved” mean?', 'Every look is styled and checked: it has to work as a whole outfit, fit real life, be wearable now, and use pieces you can enquire about with Gavena Fits.'],
+    ['Where do the clothes come from?', 'You order directly from Gavena Fits. We coordinate sourcing and availability before you pay.'],
     ['Do you deliver?', 'Yes, around town, or you can collect. We’ll agree what works best when we confirm your bag.'],
     ['Can women shop these looks?', 'Yes. Switch to the female mannequin view to see another way to wear the outfit. We’ll help you confirm sizes on WhatsApp.']
   ]
@@ -121,7 +157,7 @@ export default function Landing() {
 
     <Runway onBrowse={scrollTo('edit')} />
     <Header links={links} />
-    <main><FeaturedOutfit dialogOpen={!!(look || piece)} onBrowse={scrollTo('edit')} onOpenLook={setLook} onOpenPiece={setPiece} /><MoodShop onOpenLook={setLook} onOpenPiece={setPiece} /><Story /><WardrobeStaples onOpenLook={setLook} onOpenPiece={setPiece} /><Standard /><Order /><FAQ /><Finale /></main>
+    <main><FeaturedOutfit dialogOpen={!!(look || piece)} onBrowse={scrollTo('edit')} onOpenLook={setLook} onOpenPiece={setPiece} /><MoodShop onOpenLook={setLook} onOpenPiece={setPiece} /><NaiaLandingSection /><BlackLandingSection /><Story /><WardrobeStaples onOpenLook={setLook} onOpenPiece={setPiece} /><BudgetWardrobe /><Standard /><Order /><FAQ /><Finale /></main>
     <Footer />
     <LookModal look={look} onClose={() => setLook(null)} onOpenPiece={p => { setLook(null); setPiece(p) }} />
     <PieceModal piece={piece} onClose={() => setPiece(null)} onOpenLook={l => { setPiece(null); setLook(l) }} />

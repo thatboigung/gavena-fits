@@ -3,10 +3,8 @@ import { stat } from 'node:fs/promises'
 import { createServer } from 'node:http'
 import { extname, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { sellerApi } from './lib/seller-api.mjs'
 
 const dist = fileURLToPath(new URL('./dist', import.meta.url))
-const api = sellerApi()
 const types = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml',
@@ -39,5 +37,5 @@ async function serve(req, res) {
 
 createServer((req, res) => {
   res.setHeader('X-Content-Type-Options', 'nosniff')
-  api(req, res, () => serve(req, res))
+  serve(req, res)
 }).listen(Number(process.env.PORT || 3000))
