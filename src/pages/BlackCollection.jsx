@@ -16,7 +16,7 @@ const outfitIdeas = [
 ]
 const blackQuestions = [
   ['What can I link to?', 'Use a public web address for something you want others to open, like a portfolio, song, website or social profile. Preview the code and scan it on another phone to check the destination before ordering.'],
-  ['Which editions have the QR?', 'BlACK, GRAY and WHYT are available with a custom QR on the back. The other six tee colours, the plain hoodies and the sweatpants have no QR.'],
+  ['Which editions have the QR?', 'BlACK, GRAY and WHYT are available with a custom QR on the back. The other six tee colours, the Signature tops and sweatpants have no QR.'],
   ['What happens if my link changes?', 'The QR stores the address you provide. If you want to change where people land later, use a page you control and update what that page shows, or set up a redirect at that address.'],
   ['How do I order?', 'Choose an edition and sleeve cut, add your link if you are ordering a QR tee, then open the WhatsApp draft. For Signature pieces, use the Gavena Fits bag. We confirm sizing, availability and the total in the chat.']
 ]
@@ -162,15 +162,6 @@ export default function BlackCollection({ pieceId, edition }) {
           </div>
         </div>
       </section>
-      <div className="black-brand-band">
-        <div className="black-brand-ribbon">
-          <div className="black-brand-track">
-            {[false, true].map(duplicate => <ul key={String(duplicate)} aria-label="Footwear brands" aria-hidden={duplicate || undefined}>
-              {['Nike', 'Dior', 'Adidas', 'Vans', 'Converse', 'Timberland'].map(brand => <li key={brand}>{brand}</li>)}
-            </ul>)}
-          </div>
-        </div>
-      </div>
       <SignatureCollection />
       <section className="wrap black-outfits" aria-labelledby="black-outfits-title">
         <h2 id="black-outfits-title">Three ways to wear it</h2>

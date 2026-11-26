@@ -450,13 +450,21 @@ p { text-wrap: pretty }
 
 /* footer */
 .black-page { background: #171817; color: #f6f5ee; padding-bottom: clamp(2rem, 6vw, 5rem) }
-.black-hero { padding-block: clamp(1.5rem, 5vw, 4rem); background: #202020 }
-.black-intro { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; gap: clamp(1.2rem, 5vw, 4rem) }
-.black-intro h1 { font-size: clamp(4.6rem, 13vw, 11rem); text-transform: none; line-height: .85 }
-.black-intro p { max-width: 30ch; color: #dbddd4; margin-block: 1rem 1.25rem }
-.black-intro > img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 1.5rem }
-.black-intro-links { gap: .6rem 1rem }
+.black-hero { position: relative; isolation: isolate; overflow: hidden; background: #141414 }
+.black-intro { display: flex; align-items: end; min-height: 100svh; min-height: 100dvh; padding-block: max(6rem, 12vh) clamp(3rem, 7vw, 6rem) }
+.black-intro > div { position: relative; z-index: 2 }
+.black-intro > img { position: absolute; z-index: -1; inset: 0 0 0 auto; width: 82%; height: 100%; object-fit: cover; object-position: 60% 48% }
+.black-hero::after { position: absolute; z-index: 1; inset: 0; content: ""; pointer-events: none; background: linear-gradient(90deg, #141414 8%, rgb(20 20 20 / .96) 20%, rgb(20 20 20 / .65) 37%, transparent 63%), linear-gradient(0deg, rgb(20 20 20 / .48), transparent 42%) }
+.black-intro h1 { margin-left: -.045em; font-size: clamp(6rem, 16vw, 15rem); letter-spacing: -.055em; text-transform: none; line-height: .82 }
+.black-intro p { max-width: 30ch; color: #eeeee7; margin-block: 1.1rem 1.5rem; font-size: clamp(1rem, 1.5vw, 1.2rem) }
+.black-intro-links { gap: .75rem 1.25rem }
 .black-intro-links .link { color: #e8f2ca }
+@media (max-width: 700px) {
+  .black-intro { padding-block: clamp(12rem, 45svh, 27rem) max(2rem, env(safe-area-inset-bottom)) }
+  .black-intro > img { width: 100%; height: 83%; object-position: center top }
+  .black-hero::after { background: linear-gradient(0deg, #141414 15%, rgb(20 20 20 / .95) 24%, rgb(20 20 20 / .3) 52%, transparent 74%) }
+  .black-intro h1 { font-size: clamp(4.1rem, 22vw, 8rem) }
+}
 .black-configure { margin-top: clamp(2rem, 6vw, 4.5rem); scroll-margin-top: 1rem }
 .black-builder-heading { margin-bottom: 1.1rem }
 .black-builder-heading h2 { font-size: clamp(2.4rem, 5.5vw, 4rem); line-height: 1 }
@@ -502,41 +510,6 @@ p { text-wrap: pretty }
 .black-story-copy { display: grid; gap: .65rem }
 .black-story-copy h3 { margin-top: .55rem; color: #e8f2ca }
 .black-story p { color: #dbddd4 }
-.black-brand-band {
-  overflow: clip;
-  padding-block: 3vw;
-}
-.black-brand-ribbon {
-  overflow: hidden;
-  transform: skewY(-3deg);
-  color: #dce5cd;
-  font-size: clamp(.88rem, 2.15vw, 1.25rem);
-  font-weight: 800;
-  text-transform: uppercase;
-}
-.black-brand-track {
-  display: flex;
-  width: max-content;
-  animation: black-brand-scroll 19s linear infinite;
-}
-.black-brand-track ul {
-  display: flex;
-  justify-content: space-evenly;
-  align-items: center;
-  min-width: 100vw;
-  gap: clamp(2rem, 5vw, 5rem);
-  margin: 0;
-  padding: clamp(.8rem, 2vw, 1.35rem) clamp(1rem, 2.5vw, 2.5rem);
-  list-style: none;
-}
-.black-brand-ribbon:hover .black-brand-track { animation-play-state: paused }
-@keyframes black-brand-scroll { to { transform: translateX(-50%) } }
-@media (prefers-reduced-motion: reduce) {
-  .black-brand-track { width: 100%; animation: none }
-  .black-brand-track ul { min-width: 0; width: 100%; flex-wrap: wrap; gap: .5rem 1rem }
-  .black-brand-track ul[aria-hidden] { display: none }
-}
-.black-brand-band + .signature-section { margin-top: 0 }
 .black-outfits, .black-questions { margin-top: clamp(2.25rem, 6vw, 5rem) }
 .black-outfits > h2, .black-questions > h2 { font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: 1rem }
 .black-outfit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem }
@@ -554,27 +527,15 @@ p { text-wrap: pretty }
 .black-styling .editorial-masonry {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-template-areas: "a a b c" "a a b d" "e f g g" "e h g g";
-  grid-auto-rows: clamp(8rem, 17vw, 14rem);
   gap: clamp(.55rem, 1.5vw, 1rem);
 }
-.black-styling .editorial-masonry figure { margin: 0; background: #272c24 }
-.black-styling .editorial-masonry figure:nth-child(1) { grid-area: a }
-.black-styling .editorial-masonry figure:nth-child(2) { grid-area: b }
-.black-styling .editorial-masonry figure:nth-child(3) { grid-area: c }
-.black-styling .editorial-masonry figure:nth-child(4) { grid-area: d }
-.black-styling .editorial-masonry figure:nth-child(5) { grid-area: e }
-.black-styling .editorial-masonry figure:nth-child(6) { grid-area: f }
-.black-styling .editorial-masonry figure:nth-child(7) { grid-area: g }
-.black-styling .editorial-masonry figure:nth-child(8) { grid-area: h }
+.black-styling .editorial-masonry figure { margin: 0; aspect-ratio: 3 / 4; background: #272c24 }
 .black-styling .editorial-masonry a { display: block; height: 100% }
 .black-styling .editorial-masonry a:focus-visible { outline-offset: -4px }
 .black-styling .editorial-masonry img { height: 100%; object-fit: cover; object-position: center 25% }
 @media (max-width: 700px) {
   .black-styling .editorial-masonry {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "a a" "a a" "b c" "b d" "e f" "e f" "g g" "g g" "h h";
-    grid-auto-rows: clamp(7rem, 26vw, 11rem);
   }
 }
 .naia-worn { background: var(--paper-2) }
@@ -608,7 +569,7 @@ p { text-wrap: pretty }
 .signature-card .add.in:hover { color: #fff }
 .signature-model { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; margin-top: 1.25rem }
 @media (max-width: 720px) {
-  .black-intro, .black-builder, .black-details, .black-outfit-grid, .black-question-list { grid-template-columns: 1fr }
+  .black-builder, .black-details, .black-outfit-grid, .black-question-list { grid-template-columns: 1fr }
   .editorial-masonry { columns: 2; column-gap: .65rem }
   .editorial-masonry figure { margin-bottom: .65rem }
   .signature-sweats { grid-template-columns: repeat(3, minmax(0, 1fr)) }
@@ -1698,7 +1659,20 @@ h1 em, h2 em { color: inherit; font-style: normal }
   background: var(--paper);
   color: var(--ink);
 }
+.black-theme { display: grid; grid-template-columns: minmax(0, 1fr) }
+.black-theme > :is(.header, .black-page) { grid-area: 1 / 1 }
+.black-theme > .header { align-self: start }
+.black-theme > .header:not(.scrolled) { background: transparent; box-shadow: none }
 .black-theme > .header.scrolled { box-shadow: 0 1px 0 var(--line) }
+.black-theme .black-hero::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0 0 auto;
+  height: 8rem;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(rgb(12 12 12 / .72), transparent);
+}
 .black-theme .header-actions button { color: var(--ink) }
 .black-theme .bag-btn, .black-theme .menu-btn:hover { background: #30322e }
 .black-theme .bag-count { background: #dce5cd; color: #232822 }
@@ -1735,3 +1709,27 @@ img[data-image-loading] {
 @media (prefers-reduced-motion: reduce) {
   img[data-image-loading] { animation: none; background-image: none }
 }
+
+.signature-bottom { position: relative; min-width: 0 }
+.signature-bottom > span[id] { position: absolute; top: 0; scroll-margin-top: 6rem }
+.signature-bottom-card { display: grid; gap: .4rem; width: 100%; height: 100%; align-content: start; padding: .65rem; border: 0; border-radius: .65rem; background: transparent; color: #f6f5ee; text-align: left; cursor: pointer }
+.signature-bottom-card:hover { background: #292929 }
+.signature-bottom-card img { display: block; width: 100%; aspect-ratio: 1 / 2; object-fit: contain; border-radius: .35rem }
+.signature-bottom-card img.signature-bottom-editorial { object-fit: cover }
+.signature-bottom-card span { color: #c2c2be; font-size: .9rem }
+.signature-bottom-modal { width: min(34rem, calc(100% - 2rem)); padding: 1.5rem; border: 0; background: #202020; color: #f6f5ee }
+.signature-bottom-modal fieldset { padding: 0; border: 0; margin: 1rem 0 }
+.signature-bottom-modal legend { margin-bottom: .6rem }
+.signature-bottom-action { display: grid }
+
+.signature-bottom-modal:has(.signature-variant-grid) { width: min(47rem, calc(100% - 2rem)) }
+.signature-bottom-modal .modal-close { border: 0 }
+.signature-variant-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem }
+.signature-variant { position: relative; display: grid; gap: .15rem; min-width: 0; padding: .4rem; border: 0; border-radius: .6rem; background: transparent; color: inherit; text-align: left; cursor: pointer }
+.signature-variant:hover { background: #313131 }
+.signature-variant[aria-pressed="true"] { background: #424441 }
+.signature-variant-image { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .35rem }
+.signature-variant span { font-weight: 700 }
+.signature-variant small { color: #d3d3cd; text-transform: capitalize }
+.signature-colour-filter { position: absolute; pointer-events: none }
+.signature-variant-cutout { object-fit: contain; background: #303030 }
