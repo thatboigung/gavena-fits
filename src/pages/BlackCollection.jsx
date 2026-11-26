@@ -101,7 +101,7 @@ export default function BlackCollection({ pieceId, edition }) {
         <div>
           <div className={'black-preview' + (showBack && glow ? ' glow' : '')}>
             <LoadingImage className="black-garment" src={photo} alt={shirt.name + ' tee, ' + sleeves[sleeve].toLowerCase() + ', ' + (showBack ? 'back' : 'front') + ' view'} loading="lazy" />
-            {showBack && qrImage && <div className="black-qr"><img src={qrImage} alt={destination ? 'Scannable QR code for your custom link' : 'Scannable sample QR code'} /></div>}
+            {showBack && qrImage && <div className="black-qr"><LoadingImage src={qrImage} alt={destination ? 'Scannable QR code for your custom link' : 'Scannable sample QR code'} /></div>}
           </div>
           {shirt.qr && <div className="black-preview-controls">
             <div className="switch" role="group" aria-label="Shirt view">

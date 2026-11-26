@@ -10,12 +10,57 @@ import trapPortraits from '../assets/black-editorial/gmg-trap.png'
 
 const closingSlides = [zimbabwePortraits, internationalPortraits, trapPortraits]
 
-const tracks = [
+export const tracks = [
   ['5Foid7T3KbQ', 'City in Motion', 'Melodic trap'],
   ['qDGHTV0l6VY', 'Off the Grid', 'Bounce and bass'],
   ['xr65J6XplsQ', 'Concrete Stories', 'Boom bap'],
   ['EigrUZuBOQ8', 'Pages from Home', 'Soulful hip-hop'],
-  ['IbFkyBtio4A', 'Last Light', 'Late-night R&B and trap']
+  ['IbFkyBtio4A', 'Last Light', 'Late-night R&B and trap'],
+  ["lX076p_PcOA","Eastbound","Melodic trap"],
+  ["tUouGmuIPfc","Open Lanes","Melodic trap"],
+  ["jUB8woRY6Ug","Backstep","Trap"],
+  ["9dcQkDRJI1I","Corner Lights","Trap"],
+  ["vhjU3FS2rcw","Brick Dust","Boom bap"],
+  ["0FVknzC7QvM","Underlined","Soulful hip-hop"],
+  ["rhILAGy8huU","Warm Tape","Soulful hip-hop"],
+  ["y02E5wQVVcE","Low Ceiling","R&B trap"],
+  ["YjnRUAEt0_c","Sunday Smoke","R&B trap"],
+  ["UlfBS7F47Xw","Home Frequency","Zimbabwean hip-hop"],
+  ["o78zpbGpnfQ","Street Current","Afro trap"],
+  ["alByNYR0GcM","Palm Lines","Afro trap"],
+  ["A_liro3Y_zc","Margin Notes","Storytelling hip-hop"],
+  ["KduCoJxFi5I","Voice Memo","Storytelling hip-hop"],
+  ["AQqnTesRFkk","Blacktop","Dark trap"],
+  ["0oCkgt6NFbI","Night Shift","Dark trap"],
+  ["kIT_eOobZpc","Easy Pace","Laid-back hip-hop"],
+  ["WAFB516OD2M","Windows Down","Laid-back hip-hop"],
+  ["7szRY0fWNZI","Six Strings","Guitar trap"],
+  ["p0K-uOP8G5o","Long Way Round","Guitar trap"],
+  ["oY2CtnSRhyM","Ivory Steps","Piano trap"],
+  ["lxzpFUmNAgw","Keys After Five","Piano trap"],
+  ["nYEIohmVy_g","Soft Static","Lo-fi boom bap"],
+  ["-VX2Y36PKAo","Dust on Wax","Lo-fi boom bap"],
+  ["BxGuaC8Oq4k","Pressure Drop","Hard trap"],
+  ["p1Rtqt0jdQg","Pacific Bend","West Coast hip-hop"],
+  ["lEYASizW-Mk","Westward","West Coast hip-hop"],
+  ["dY2U_0sr0Gc","Blue Concrete","UK drill"],
+  ["tqCxjjq0Yq8","Steel Steps","UK drill"],
+  ["LoOVbSc4fL8","Crosswind","Afro drill"],
+  ["HFvlCKZ95oY","Night Crossing","Afro drill"],
+  ["mlbpY3M3eYA","Coastal Drum","Afro trap"],
+  ["TYMUwlA5eNQ","Sundown Bounce","Afro trap"],
+  ["ZvOgxeLgPgw","Hotel Lights","R&B trap"],
+  ["Ynix5PUJiQU","Small Hours","R&B trap"],
+  ["xbqGwPRwJFc","Break in the Clouds","Boom bap"],
+  ["PyV0ZT0StG0","Golden Crate","Boom bap"],
+  ["mpxL8DOwaBM","Bare Keys","Piano hip-hop"],
+  ["91lmb_3Cfso","Rain on Glass","Piano hip-hop"],
+  ["BfOhCx1pt4c","String Theory","Guitar trap"],
+  ["2Ugw5AmaFJA","Porch Session","Guitar trap"],
+  ["NufJXljtUmQ","Blue Note Alley","Jazz rap"],
+  ["eiGUpEiGOGM","Smoke on Vinyl","Jazz rap"],
+  ["Fkg2BWty5-I","Slow Corners","Slow hip-hop"],
+  ["ktVWCD4Uzms","Empty Avenue","Slow hip-hop"]
 ]
 
 const influences = [
@@ -30,9 +75,9 @@ function Listen() {
   const [active, setActive] = useState(null)
   return <section id="gmg-listen" className="gmg-section wrap" aria-labelledby="gmg-listen-title">
     <h2 id="gmg-listen-title">The sound</h2>
-    <p>Five instrumentals from YouTube producers that give you a feel for the GMG sound.</p>
+    <p>Five instrumentals from YouTube producers that give you a feel for the GMG sound. <a className="link" href="#/music/lyrics">Browse all 50 beats</a></p>
     <div className="gmg-tracks">
-      {tracks.map(([id, name, mood]) => <article key={id} className="gmg-track">
+      {tracks.slice(0, 5).map(([id, name, mood]) => <article key={id} className="gmg-track">
         <button type="button" aria-expanded={active === id} onClick={() => setActive(active === id ? null : id)}>
           <span className="gmg-play" aria-hidden="true">{active === id ? '−' : '▶'}</span>
           <span><strong>{name}</strong><small>{mood}</small></span>
@@ -78,7 +123,7 @@ export default function MusicGroup() {
             <p>Music that feels like yours. From Zimbabwe, for wherever you are.</p>
             <div className="editorial-actions black-intro-links">
               <button type="button" className="btn btn-light" onClick={() => jump('gmg-listen')}>Hear the sound</button>
-              <button type="button" className="link" onClick={() => jump('gmg-studio')}>Work with GMG</button>
+              <button type="button" className="link" onClick={() => jump('gmg-studio')}>Work with GMG</button><a className="link" href="#/music/courses">Courses &amp; practice</a>
             </div>
           </div>
           <LoadingImage src={studioImage} alt="A performer at a studio microphone under purple light" fetchPriority="high" />
@@ -87,6 +132,14 @@ export default function MusicGroup() {
       <section className="gmg-section gmg-manifesto wrap" aria-labelledby="gmg-mission">
         <h2 id="gmg-mission">Feel good. Feel yourself.</h2>
         <p>Gavena Fits goes beyond fashion. Through Gavena Music Group, we’re amplifying hip-hop culture in Zimbabwe and across Africa. We want to make music you can live with, music that helps you know yourself a little better and discover something new about who you are.</p>
+      </section>
+      <section className="gmg-section wrap" aria-labelledby="gmg-learn-title">
+        <h2 id="gmg-learn-title">Learn the craft</h2>
+        <p>Find your pocket, sharpen your delivery and write a verse you can perform. Practice in English or Shona over the GMG reference beats.</p>
+        <div className="editorial-actions">
+          <a className="btn btn-light" href="#/music/courses">Explore the lessons</a>
+          <a className="link" href="#/music/lyrics">Open lyrics practice</a><a className="link" href="#/music/writing">Open the writing room</a>
+        </div>
       </section>
       <Listen />
       <div id="gmg-studio" className="gmg-section gmg-work wrap">

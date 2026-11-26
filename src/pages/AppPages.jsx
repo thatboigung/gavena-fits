@@ -1,3 +1,4 @@
+import { LoadingImage } from '../loading.jsx'
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { Icon, Logo, Cutout, LookCard, PieceCard, PieceSheet, SaveButton, Empty, swatch } from '../ui.jsx'
 import { asset, collections, looks, pieces, pieceTypes, pieceColors, lookById, collectionById, pieceById, pieceAsset, cleanDescription, lookOfTheDay } from '../data.js'
@@ -303,7 +304,7 @@ function Studio({ user }) {
         </div>
         <label className="field"><span className="field-label">Condition</span><div className="segmented">{['New', 'Like new', 'Used'].map(c => <button key={c} type="button" className={f.condition === c ? 'on' : ''} onClick={() => setF({ ...f, condition: c })}>{c}</button>)}</div></label>
         <label className={'upload' + (err.photo ? ' has-error' : '')}>
-          {f.photo ? <img src={f.photo} alt="Your item" /> : <><Icon name="upload" size={24} /><span><strong>Upload a real photo</strong><small>JPG or PNG, under 4 MB</small></span></>}
+          {f.photo ? <LoadingImage src={f.photo} alt="Your item" /> : <><Icon name="upload" size={24} /><span><strong>Upload a real photo</strong><small>JPG or PNG, under 4 MB</small></span></>}
           <input type="file" accept="image/*" onChange={onPhoto} />
         </label>{err.photo && <span className="field-error">{err.photo}</span>}
         <label className="field"><span className="field-label">Note for shoppers (optional)</span><textarea rows="2" maxLength="200" value={f.note} onChange={e => setF({ ...f, note: e.target.value })} /></label>
@@ -312,7 +313,7 @@ function Studio({ user }) {
       <section className="panel">
         <div className="panel-head"><h2>Your listings</h2><span className="count">{subs.length}</span></div>
         {subs.length ? <ul className="listing-list">{subs.map(s => { const p = pieceById(s.pieceId); return <li key={s.id}>
-          <span className="listing-art">{s.photo ? <img src={s.photo} alt="" /> : <Cutout src={p && pieceAsset(p)} />}</span>
+          <span className="listing-art">{s.photo ? <LoadingImage src={s.photo} alt="" /> : <Cutout src={p && pieceAsset(p)} />}</span>
           <div><strong>{p?.name || 'Piece'}</strong><small>{s.currency} {s.price}{s.size && ' · ' + s.size} · {s.condition}</small><span className="status review">Pending review</span></div>
           <button className="icon-btn" aria-label="Withdraw listing" onClick={() => withdrawListing(s.id)}><Icon name="close" size={18} /></button>
         </li> })}</ul> : <Empty icon="store" title="No listings yet.">Your submitted listings and their review status will show here.</Empty>}
