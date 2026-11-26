@@ -143,6 +143,16 @@ function Finale() {
   </section>
 }
 
+function MusicLandingSection() {
+  return <section className="gmg-landing">
+    <div className="wrap">
+      <h2>Gavena Music Group</h2>
+      <p>Gavena Fits goes beyond fashion. Hear the sound of GMG and meet BlACK.</p>
+      <a className="btn btn-light" href="#/music">Explore GMG</a>
+    </div>
+  </section>
+}
+
 export default function Landing() {
   const [look, setLook] = useState(null)
   const [piece, setPiece] = useState(null)
@@ -157,7 +167,7 @@ export default function Landing() {
 
     <Runway onBrowse={scrollTo('edit')} />
     <Header links={links} />
-    <main><FeaturedOutfit dialogOpen={!!(look || piece)} onBrowse={scrollTo('edit')} onOpenLook={setLook} onOpenPiece={setPiece} /><MoodShop onOpenLook={setLook} onOpenPiece={setPiece} /><NaiaLandingSection /><BlackLandingSection /><Story /><WardrobeStaples onOpenLook={setLook} onOpenPiece={setPiece} /><BudgetWardrobe /><Standard /><Order /><FAQ /><Finale /></main>
+    <main><FeaturedOutfit dialogOpen={!!(look || piece)} onBrowse={scrollTo('edit')} onOpenLook={setLook} onOpenPiece={setPiece} /><MoodShop onOpenLook={setLook} onOpenPiece={setPiece} /><NaiaLandingSection /><BlackLandingSection /><MusicLandingSection /><Story /><WardrobeStaples onOpenLook={setLook} onOpenPiece={setPiece} /><BudgetWardrobe /><Standard /><Order /><FAQ /><Finale /></main>
     <Footer />
     <LookModal look={look} onClose={() => setLook(null)} onOpenPiece={p => { setLook(null); setPiece(p) }} />
     <PieceModal piece={piece} onClose={() => setPiece(null)} onOpenLook={l => { setPiece(null); setLook(l) }} />

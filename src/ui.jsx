@@ -120,7 +120,7 @@ export function Header({ links = [] }) {
     <div className="wrap header-inner">
       <Logo showMark={false} current={path === '/'} />
       <nav id="main-nav" className={'nav' + (menu ? ' open' : '')} aria-label="Main">
-        {[...links, ['#/geraldin', 'Naia'], ['#/black', 'BlACK'], ['#/investors', 'Investors'], ['#/journal', 'Journal'], ['#/legal/contact', 'Contact']].map(([href, label, onClick]) => {
+        {[...links, ['#/geraldin', 'Naia'], ['#/black', 'BlACK'], ['#/music', 'GMG'], ['#/investors', 'Investors'], ['#/journal', 'Journal'], ['#/legal/contact', 'Contact']].map(([href, label, onClick]) => {
           const target = href.slice(1)
           const active = href.startsWith('#/') && (path === target || (target !== '/' && path.startsWith(target + '/')))
           return <a key={label} href={href} aria-current={active ? 'page' : undefined} onClick={e => { onClick?.(e); setMenu(false) }}>{label}</a>
@@ -140,7 +140,7 @@ export function Footer() {
   return <footer className="footer">
     <div className="wrap footer-top">
       <div className="footer-brand"><Logo /><p>Clothes with character, picked for people who want to look good every day. Style, confidence and culture.</p></div>
-      <div><h4>Visit</h4><a href="#/">Home</a><a href="#/shop">The shop</a><a href="#/shop?view=looks">Full looks</a><a href="#/geraldin">Naia by Geraldin Knife</a><a href="#/black">BlACK</a><a href="#/investors">Investors & partners</a><a href="#/journal">Journal</a></div>
+      <div><h4>Visit</h4><a href="#/">Home</a><a href="#/shop">The shop</a><a href="#/shop?view=looks">Full looks</a><a href="#/geraldin">Naia by Geraldin Knife</a><a href="#/black">BlACK</a><a href="#/music">Gavena Music Group</a><a href="#/investors">Investors & partners</a><a href="#/journal">Journal</a></div>
       <div><h4>Order</h4><span>Add pieces to your bag</span><span>Send your bag to Gavena Fits</span><span>Confirm your order on WhatsApp</span></div>
       <div><h4>Policies</h4>{POLICY_LINKS.map(([href, label]) => <a key={href} href={href}>{label}</a>)}</div>
       <div><h4>Developer</h4><DeveloperLinks /></div>

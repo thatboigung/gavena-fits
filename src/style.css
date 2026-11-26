@@ -1733,3 +1733,59 @@ img[data-image-loading] {
 .signature-variant small { color: #d3d3cd; text-transform: capitalize }
 .signature-colour-filter { position: absolute; pointer-events: none }
 .signature-variant-cutout { object-fit: contain; background: #303030 }
+
+.gmg-page { background: #151219; color: #f8f3fa; padding-bottom: 0 }
+.gmg-hero .black-intro > img { width: 100%; object-position: right center }
+.gmg-hero .black-intro h1 { font-size: clamp(5rem, 15vw, 14rem) }
+.gmg-hero .gmg-label { margin: 0 0 1.1rem; color: #e4bdf6; font-size: .8rem; font-weight: 800; letter-spacing: .17em; text-transform: uppercase }
+.gmg-page .link { color: #efc9ff }
+.gmg-section { padding-block: clamp(2.5rem, 6vw, 5rem); scroll-margin-top: 5rem }
+.gmg-section h2, .gmg-close h2, .gmg-landing h2 { font-size: clamp(2.1rem, 6vw, 5.5rem); line-height: .95; margin-bottom: .8rem }
+.gmg-section p, .gmg-close p, .gmg-landing p { max-width: 61ch; color: #ddd1e2; margin-bottom: 1.2rem }
+.gmg-manifesto, .gmg-work, .gmg-influences { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.3rem, 4vw, 3.2rem); align-items: start }
+.gmg-tracks { display: grid; gap: .6rem }
+.gmg-track { background: #251c2b; border-radius: .85rem; overflow: hidden }
+.gmg-track button { display: flex; align-items: center; gap: 1rem; width: 100%; border: 0; padding: 1rem; background: transparent; color: inherit; text-align: left; cursor: pointer }
+.gmg-track button:hover, .gmg-track button[aria-expanded="true"] { background: #372642 }
+.gmg-track small { display: block; margin-top: .15rem; color: #ded0e5 }
+.gmg-play { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; flex: 0 0 auto; border-radius: 50%; background: #e9befb; color: #24162c }
+.gmg-video { max-width: 48rem; padding: 1rem }
+.gmg-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; margin-bottom: .6rem }
+.gmg-video a { color: #efc9ff; text-decoration: underline }
+.gmg-work > section { height: 100%; padding: clamp(1.2rem, 4vw, 3rem); background: #2a1e32; border-radius: 1.2rem }
+.gmg-work h2 { font-size: clamp(2rem, 4vw, 3.6rem) }
+.gmg-influences h3 { color: #e4bdf6; margin-bottom: .6rem }
+.gmg-influences ul { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; font-size: clamp(1.1rem, 2vw, 1.6rem); font-weight: 700 }
+.gmg-close, .gmg-landing { padding-block: clamp(3rem, 8vw, 7rem); background: linear-gradient(120deg, #25142d, #482958); color: #fff5ff }
+@media (max-width: 700px) {
+  .gmg-hero .black-intro > img { object-position: 68% top }
+  .gmg-manifesto, .gmg-work { grid-template-columns: 1fr }
+}
+
+.gmg-close { position: relative; isolation: isolate; display: grid; align-items: end; overflow: hidden; min-height: 100svh; min-height: 100dvh; background: #17111d }
+.gmg-close-slides, .gmg-close-slides img, .gmg-close::after { position: absolute; inset: 0; width: 100%; height: 100% }
+.gmg-close-slides { z-index: -2 }
+.gmg-close-slides img {
+  object-fit: cover;
+  object-position: 72% center;
+  opacity: 0;
+  --zoom-start: 1;
+  --zoom-end: 1.13;
+  animation: gmg-portrait 24s linear infinite;
+  animation-delay: -1s;
+}
+.gmg-close-slides img:nth-child(2) { animation-delay: 7s; --zoom-start: 1.13; --zoom-end: 1 }
+.gmg-close-slides img:nth-child(3) { animation-delay: 15s }
+.gmg-close-slides[data-paused="true"] img { animation-play-state: paused }
+.gmg-close::after { z-index: -1; content: ""; background: linear-gradient(0deg, rgb(15 10 18 / .97), rgb(15 10 18 / .3) 48%, transparent 76%), linear-gradient(90deg, rgb(15 10 18 / .65), transparent 66%) }
+.gmg-close-content h2 { font-size: clamp(3.2rem, 10vw, 9.5rem) }
+@keyframes gmg-portrait {
+  0% { opacity: 0; transform: scale(var(--zoom-start)) }
+  4%, 33.333% { opacity: 1 }
+  37.333%, 100% { opacity: 0; transform: scale(var(--zoom-end)) }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gmg-close-slides img { animation: none }
+  .gmg-close-slides img:first-child { opacity: 1 }
+  .gmg-slideshow-toggle { display: none }
+}
